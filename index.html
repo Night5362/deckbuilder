@@ -2571,8 +2571,13 @@ try{history.replaceState({t:0,i:-1},'')}catch(e){}
 var _rtEd=false;try{if(sessionStorage.getItem('rb_t2')&&(anyCards()||champ||ld('rb_edn',''))){_rtRep=1;tab(2);_rtRep=0;_rtEd=true}}catch(e){}
 if(!_rtEd&&/^#\/./.test(location.hash))rtStart(location.hash);
 </script>
-<script>(function(){function fx(e){try{var t=(e.getAttribute('type')||'text').toLowerCase();if(t!=='text'&&t!=='search'&&t!=='')return;if(e.hasAttribute('autocomplete')&&e.id!=='un2')return;if(e.id==='un'||e.id==='em'||e.id==='pw')return;e.setAttribute('autocomplete','off');e.setAttribute('autocorrect','off');e.setAttribute('autocapitalize','off');e.setAttribute('spellcheck','false');e.setAttribute('data-lpignore','true');e.setAttribute('data-1p-ignore','true');e.setAttribute('data-bwignore','true');e.setAttribute('data-form-type','other')}catch(x){}}
+<script>(function(){var n=0;function fx(e){try{if(e.__ac)return;var t=(e.getAttribute('type')||'text').toLowerCase();if(t!=='text'&&t!=='search'&&t!=='')return;if(e.id==='un'||e.id==='em'||e.id==='pw')return;e.__ac=1;
+e.setAttribute('autocomplete','off-'+(++n));e.setAttribute('name','f'+Math.random().toString(36).slice(2,8));e.setAttribute('autocorrect','off');e.setAttribute('autocapitalize','off');e.setAttribute('spellcheck','false');e.setAttribute('aria-autocomplete','none');e.setAttribute('enterkeyhint','search');e.setAttribute('data-lpignore','true');e.setAttribute('data-1p-ignore','true');e.setAttribute('data-bwignore','true');e.setAttribute('data-form-type','other');
+if(!e.readOnly){e.setAttribute('readonly','');e.__ro=1}
+var un=function(){if(e.__ro){e.removeAttribute('readonly')}};
+e.addEventListener('touchstart',un,{passive:true,capture:true});e.addEventListener('mousedown',un,true);e.addEventListener('focus',un,true);
+e.addEventListener('blur',function(){if(e.__ro)e.setAttribute('readonly','')},true)}catch(x){}}
 function all(r){var l=(r||document).querySelectorAll?(r||document).querySelectorAll('input'):[];for(var i=0;i<l.length;i++)fx(l[i])}
-all();try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++){var n=a[j];if(n.nodeType!==1)continue;if(n.tagName==='INPUT')fx(n);else all(n)}}}).observe(document.documentElement,{childList:true,subtree:true})}catch(x){}})()</script>
+all();try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++){var q=a[j];if(q.nodeType!==1)continue;if(q.tagName==='INPUT')fx(q);else all(q)}}}).observe(document.documentElement,{childList:true,subtree:true})}catch(x){}})()</script>
 </body>
 </html>
