@@ -60,6 +60,8 @@
   "_kwcolors": {
     "等級": "#96b52a",
     "Level": "#96b52a",
+    "獲得賦能": "#96b52a",
+    "Empowered": "#96b52a",
     "狩獵": "#96b52a",
     "Hunt": "#96b52a",
     "伏擊": "#0f7563",
@@ -4745,8 +4747,8 @@
   "baccai sandspinner": {
     "en": "Baccai Sandspinner",
     "name": "",
-    "en_text": "[Empower][5] This ability costs [3] less if you control 4 or fewer runes. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered]  I have [deflect] and [assault 2]. (Opponents must pay [rune] to choose me with a spell or ability. +2 [might]  if I'm the attacker.)",
-    "text": "[賦能][5] 若你控制4枚以下符文，此技能費用減[3]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[法盾]和[強襲 2]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為進攻方時+2[M]。)"
+    "en_text": "[Empower][5] This ability costs [3] less if you control 4 or fewer runes. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>]  I have [deflect] and [assault 2]. (Opponents must pay [rune] to choose me with a spell or ability. +2 [might]  if I'm the attacker.)",
+    "text": "[賦能][5] 若你控制4枚以下符文，此技能費用減[3]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得[法盾]和[強襲 2]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為進攻方時+2[M]。)"
   },
   "blade twirler": {
     "en": "Blade Twirler",
@@ -4781,8 +4783,8 @@
   "punching poro": {
     "en": "Punching Poro",
     "name": "",
-    "en_text": "[Empower] - Discard 1 (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have +1 [Might].",
-    "text": "[賦能]－棄置1張卡牌(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+1[M]。"
+    "en_text": "[Empower] - Discard 1 (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 [Might].",
+    "text": "[賦能]－棄置1張卡牌(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+1[M]。"
   },
   "ruthless strike": {
     "en": "Ruthless Strike",
@@ -4825,8 +4827,8 @@
   "shadow fiend": {
     "en": "Shadow Fiend",
     "name": "",
-    "en_text": "[empower][2][fury] ([2][fury]: Empower me. Use only if not Empowered.)\n[empowered] I have [assault 3]. (+3[might] while I'm an attacker.)",
-    "text": "[賦能][2][Fury] ([2][Fury]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[強襲 3]。(我為進攻方時+3[M])"
+    "en_text": "[empower][2][fury] ([2][fury]: Empower me. Use only if not Empowered.)\n[empowered][>] I have [assault 3]. (+3[might] while I'm an attacker.)",
+    "text": "[賦能][2][Fury] ([2][Fury]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得[強襲 3]。(我為進攻方時+3[M])"
   },
   "decree of rage": {
     "en": "Decree of Rage",
@@ -4911,8 +4913,8 @@
   "mournful witness": {
     "en": "Mournful Witness",
     "name": "",
-    "en_text": "When a combat that I was in ends, empower me. (I become Empowered if I'm not already.)\n[Empowered] I have +2 [Might]",
-    "text": "當我參與的戰鬥結束，使我獲得賦能。(若我尚未獲得賦能，我獲得賦能。)\n[獲得賦能] 我獲得+2[M]。"
+    "en_text": "When a combat that I was in ends, empower me. (I become Empowered if I'm not already.)\n[Empowered][>] I have +2 [Might]",
+    "text": "當我參與的戰鬥結束，使我獲得賦能。(若我尚未獲得賦能，我獲得賦能。)\n[獲得賦能][>] 我獲得+2[M]。"
   },
   "ol' poro": {
     "en": "Ol' Poro",
@@ -4923,8 +4925,8 @@
   "serene ascetic": {
     "en": "Serene Ascetic",
     "name": "",
-    "en_text": "[empower][3] ([3]: Empower me. Use only if not Empowered.)\n[empowered] I have [deflect] and [shield 3]. (Opponents must pay [rune] to choose me with a spell or ability. +3[might] while I'm a defender.)",
-    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[法盾]和[堅守 3]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為防守方時+3[M]。)"
+    "en_text": "[empower][3] ([3]: Empower me. Use only if not Empowered.)\n[empowered][>] I have [deflect] and [shield 3]. (Opponents must pay [rune] to choose me with a spell or ability. +3[might] while I'm a defender.)",
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得[法盾]和[堅守 3]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為防守方時+3[M]。)"
   },
   "twilight shroud": {
     "en": "Twilight Shroud",
@@ -4935,8 +4937,8 @@
   "frostcoat mother": {
     "en": "Frostcoat Mother",
     "name": "",
-    "en_text": "[Empower] [12] . This ability costs [1] less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have +3 [might] .",
-    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+3[M]。"
+    "en_text": "[Empower] [12] . This ability costs [1] less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 [might] .",
+    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+3[M]。"
   },
   "pakaa protector": {
     "en": "Pakaa Protector",
@@ -5019,8 +5021,8 @@
   "nasus, ascended": {
     "en": "Nasus, Ascended",
     "name": "",
-    "en_text": "[Deflect 2] (Opponents must pay [Rune][Rune] to choose me with a spell or ability.)\n[Empower][8] ([8]: Empower me. Use only if not Empowered.)\n[Empowered] When i conquer, you score 1 point.",
-    "text": "[法盾 2] (對手必須支付[A][A]才能選擇我為法術或技能的目標)\n[賦能][8] ([8]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 當我征服，你得1分。"
+    "en_text": "[Deflect 2] (Opponents must pay [Rune][Rune] to choose me with a spell or ability.)\n[Empower][8] ([8]: Empower me. Use only if not Empowered.)\n[Empowered][>] When i conquer, you score 1 point.",
+    "text": "[法盾 2] (對手必須支付[A][A]才能選擇我為法術或技能的目標)\n[賦能][8] ([8]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 當我征服，你得1分。"
   },
   "apprentice mage": {
     "en": "Apprentice Mage",
@@ -5043,8 +5045,8 @@
   "grumpy rockbear": {
     "en": "Grumpy Rockbear",
     "name": "",
-    "en_text": "[Empower][12] . this ability costs [1] less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have [deflect] and [shield 3]",
-    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[法盾]和[堅守 3]。"
+    "en_text": "[Empower][12] . this ability costs [1] less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [deflect] and [shield 3]",
+    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得[法盾]和[堅守 3]。"
   },
   "iterative design": {
     "en": "Iterative Design",
@@ -5073,8 +5075,8 @@
   "applied researchers": {
     "en": "Applied Researchers",
     "name": "",
-    "en_text": "[Empower][3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered] Your spells cost [1][Rune] less, to a minimum of [1].",
-    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 你的法術費用減[1][A]，最低降至[1]。"
+    "en_text": "[Empower][3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered][>] Your spells cost [1][Rune] less, to a minimum of [1].",
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 你的法術費用減[1][A]，最低降至[1]。"
   },
   "clairvoyance": {
     "en": "Clairvoyance",
@@ -5085,8 +5087,8 @@
   "covert informant": {
     "en": "Covert Informant",
     "name": "",
-    "en_text": "[empower][3] ([3]: Empower me. Use only if not Empowered.)\n[empowered] When I move, draw 1.",
-    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 當我移動，抽1張卡牌。"
+    "en_text": "[empower][3] ([3]: Empower me. Use only if not Empowered.)\n[empowered][>] When I move, draw 1.",
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 當我移動，抽1張卡牌。"
   },
   "patched porobot": {
     "en": "Patched Porobot",
@@ -5157,14 +5159,14 @@
   "mel, newly awakened": {
     "en": "Mel, Newly Awakened",
     "name": "",
-    "en_text": "When you play me, draw 1.\n[Empower][3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered] Your spells and abilities can't be countered. If a spell or ability you control would give -[might] to a unit it chooses, it gives an additional -1[might].",
-    "text": "當你打出我，抽1張卡牌。\n[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 你的法術和技能無法被反制。若你控制的1個法術或技能將給予其所選單位-[M]，額外給予-1[M]。"
+    "en_text": "When you play me, draw 1.\n[Empower][3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered][>] Your spells and abilities can't be countered. If a spell or ability you control would give -[might] to a unit it chooses, it gives an additional -1[might].",
+    "text": "當你打出我，抽1張卡牌。\n[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 你的法術和技能無法被反制。若你控制的1個法術或技能將給予其所選單位-[M]，額外給予-1[M]。"
   },
   "brutal hunter": {
     "en": "Brutal Hunter",
     "name": "",
-    "en_text": "[Empower] [3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered] I have +2 [Might] and [Ganking]. (I can move from battlefield to battlefield.)",
-    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+2[M]和[遊走]。(我能夠在戰場之間移動)"
+    "en_text": "[Empower] [3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 [Might] and [Ganking]. (I can move from battlefield to battlefield.)",
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+2[M]和[遊走]。(我能夠在戰場之間移動)"
   },
   "fretful feline": {
     "en": "Fretful Feline",
@@ -5189,8 +5191,8 @@
   "legion marauder": {
     "en": "Legion Marauder",
     "name": "",
-    "en_text": "[empower] — [1] or [body] (Pay either cost: Empower me. Use only if not Empowered.)\n[empowered] I have +1[might].",
-    "text": "[賦能]－[1]或[Body] (支付任一費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+1[M]。"
+    "en_text": "[empower] — [1] or [body] (Pay either cost: Empower me. Use only if not Empowered.)\n[empowered][>] I have +1[might].",
+    "text": "[賦能]－[1]或[Body] (支付任一費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+1[M]。"
   },
   "platewyrm egg": {
     "en": "Platewyrm Egg",
@@ -5213,14 +5215,14 @@
   "baccai witherclaw": {
     "en": "Baccai Witherclaw",
     "name": "",
-    "en_text": "[Empower] [1] [rune] [rune] ([1] [rune] [rune] : Empower me. Use only if not Empowered.)\n[Empowered] I have +2 [might] .\n[Empowered] [deathknell] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][A][A] ([1][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+2[M]。\n[獲得賦能] [喪鐘]召喚2枚休眠狀態的符文。(當我在獲得賦能時陣亡，獲得此效果。)"
+    "en_text": "[Empower] [1] [rune] [rune] ([1] [rune] [rune] : Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 [might] .\n[Empowered][>] [deathknell] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
+    "text": "[賦能][1][A][A] ([1][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+2[M]。\n[獲得賦能][>] [喪鐘]召喚2枚休眠狀態的符文。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "dame the despoiler": {
     "en": "Dame the Despoiler",
     "name": "",
-    "en_text": "[Empower][5][Body] ([5][Body]: Empower me. Use only if not Empowered.)\n[Empowered] When I attack or defend, choose a unit here. Increase my Might to its Might this turn, then give me +1 [Might] this turn.",
-    "text": "[賦能][5][Body] ([5][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 當我進攻或防守，選擇此處1個單位。本回合將我的戰力提高至與其戰力相同，然後本回合給予我+1[M]。"
+    "en_text": "[Empower][5][Body] ([5][Body]: Empower me. Use only if not Empowered.)\n[Empowered][>] When I attack or defend, choose a unit here. Increase my Might to its Might this turn, then give me +1 [Might] this turn.",
+    "text": "[賦能][5][Body] ([5][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 當我進攻或防守，選擇此處1個單位。本回合將我的戰力提高至與其戰力相同，然後本回合給予我+1[M]。"
   },
   "noxian demolitionist": {
     "en": "Noxian Demolitionist",
@@ -5249,8 +5251,8 @@
   "ambessa, the wolf": {
     "en": "Ambessa, The Wolf",
     "name": "",
-    "en_text": "[Empower][3][Body] ([3][body]: Empower me. Use only if not Empowered.)\n[Empowered] I have +3 [Might] and can't be dealt damage unless I'm in combat.",
-    "text": "[賦能][3][Body] ([3][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+3[M]，且除非我處於戰鬥中，否則無法受到傷害。"
+    "en_text": "[Empower][3][Body] ([3][body]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 [Might] and can't be dealt damage unless I'm in combat.",
+    "text": "[賦能][3][Body] ([3][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+3[M]，且除非我處於戰鬥中，否則無法受到傷害。"
   },
   "decree of strength": {
     "en": "Decree of Strength",
@@ -5261,8 +5263,8 @@
   "gangplank, naval": {
     "en": "Gangplank, Naval",
     "name": "",
-    "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗩𝗲𝗻𝗱𝗲𝘁𝘁𝗮 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Empower] [body][body] ([body][body]: Empower me. Use only if not Empowered.)\n[Empowered] If a spell or ability that chooses me would stun me, give me -[Might], or return me to hand, give me +3 [Might] this turn instead.",
-    "text": "[賦能][Body][Body] ([Body][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 若選擇我的法術或技能將使我[暈眩]、給予我-[M]或將我返回手牌，改為本回合給予我+3[M]。"
+    "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗩𝗲𝗻𝗱𝗲𝘁𝘁𝗮 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Empower] [body][body] ([body][body]: Empower me. Use only if not Empowered.)\n[Empowered][>] If a spell or ability that chooses me would stun me, give me -[Might], or return me to hand, give me +3 [Might] this turn instead.",
+    "text": "[賦能][Body][Body] ([Body][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 若選擇我的法術或技能將使我[暈眩]、給予我-[M]或將我返回手牌，改為本回合給予我+3[M]。"
   },
   "hextech disc": {
     "en": "Hextech Disc",
@@ -5297,8 +5299,8 @@
   "renekton, brute": {
     "en": "Renekton, Brute",
     "name": "",
-    "en_text": "[1]: Give me +1 [Might] this turn.\nWhen my Might becomes 10 or more, empower me.\n[Empower] I have [Deflect] and [Ganking].",
-    "text": "[1]：本回合給予我+1[M]。\n當我的戰力成為10以上，使我獲得賦能。\n[賦能] 我獲得[法盾]和[遊走]。"
+    "en_text": "[1]: Give me +1 [Might] this turn.\nWhen my Might becomes 10 or more, empower me.\n[Empowered][>] I have [Deflect] and [Ganking].",
+    "text": "[1]：本回合給予我+1[M]。\n當我的戰力成為10以上，使我獲得賦能。\n[獲得賦能][>] 我獲得[法盾]和[遊走]。"
   },
   "kinkou lifeblade": {
     "en": "Kinkou Lifeblade",
@@ -5477,8 +5479,8 @@
   "solari sunhawk": {
     "en": "Solari Sunhawk",
     "name": "",
-    "en_text": "[Empower] [2] ( [2] : Empower me. Use only if not Empowered.)\n[Empowered] I have + 1 [might] and [deflect 2] . (Opponents must pay [rune] [rune] to choose me with a spell or ability.)",
-    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+1[M]和[法盾 2]。(對手必須支付[A][A]才能選擇我為法術或技能的目標)"
+    "en_text": "[Empower] [2] ( [2] : Empower me. Use only if not Empowered.)\n[Empowered][>] I have + 1 [might] and [deflect 2] . (Opponents must pay [rune] [rune] to choose me with a spell or ability.)",
+    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+1[M]和[法盾 2]。(對手必須支付[A][A]才能選擇我為法術或技能的目標)"
   },
   "soulspinner": {
     "en": "Soulspinner",
@@ -5489,8 +5491,8 @@
   "escaped grayback": {
     "en": "Escaped Grayback",
     "name": "",
-    "en_text": "[Empower] - Kill a friendly unit (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have +2 [Might]",
-    "text": "[賦能]－擊殺1個友方單位(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+2[M]。"
+    "en_text": "[Empower] - Kill a friendly unit (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 [Might]",
+    "text": "[賦能]－擊殺1個友方單位(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+2[M]。"
   },
   "hungry wolf": {
     "en": "Hungry Wolf",
@@ -5513,8 +5515,8 @@
   "noxian emissary": {
     "en": "Noxian Emissary",
     "name": "",
-    "en_text": "[Empower][1][Order]([1][Order]: Empower me. Use only if not Empowered.)\n[Empowered][Deathknell] Play two 1 [Might] Recruit unit tokens to your base. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][Order] ([1][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] [喪鐘]在你的基地打出2名1[M]“侍從”單位衍生物。(當我在獲得賦能時陣亡，獲得此效果。)"
+    "en_text": "[Empower][1][Order]([1][Order]: Empower me. Use only if not Empowered.)\n[Empowered][>][Deathknell] Play two 1 [Might] Recruit unit tokens to your base. (When I die while Empowered, get the effect.)",
+    "text": "[賦能][1][Order] ([1][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] [喪鐘]在你的基地打出2名1[M]“侍從”單位衍生物。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "sacred protector": {
     "en": "Sacred Protector",
@@ -5641,8 +5643,8 @@
   "jayce, defender of tomorrow": {
     "en": "Jayce, Defender of Tomorrow",
     "name": "「明日守護者」杰西",
-    "en_text": "[Empower][2][Rune][Rune] ([2][Rune][Rune]: Empower me. Use only if not Empowered.)\n[1], [Tap]: Ready a gear.\n[Empowered] [1], [Tap]: Ready 2 gear.",
-    "text": "[賦能][2][A][A] ([2][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能] [1]，[E]：活化2件裝備。"
+    "en_text": "[Empower][2][Rune][Rune] ([2][Rune][Rune]: Empower me. Use only if not Empowered.)\n[1], [Tap]: Ready a gear.\n[Empowered][>] [1], [Tap]: Ready 2 gear.",
+    "text": "[賦能][2][A][A] ([2][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能][>] [1]，[E]：活化2件裝備。"
   },
   "acceleration gate": {
     "en": "Acceleration Gate",
