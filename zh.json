@@ -58,6 +58,30 @@
   },
 
   "_kwcolors": {
+    "等級": "#96b52a",
+    "Level": "#96b52a",
+    "狩獵": "#96b52a",
+    "Hunt": "#96b52a",
+    "伏擊": "#0f7563",
+    "Ambush": "#0f7563",
+    "部署": "#0f7563",
+    "Deploy": "#0f7563",
+    "亮出": "#0f7563",
+    "Show Off": "#0f7563",
+    "後排": "#cf2d6f",
+    "Backline": "#cf2d6f",
+    "繳械": "#cf2d6f",
+    "Disarm": "#cf2d6f",
+    "暈眩": "#757575",
+    "Stun": "#757575",
+    "洞察": "#757575",
+    "Predict": "#757575",
+    "強化": "#757575",
+    "Buff": "#757575",
+    "燃燒": "#757575",
+    "Burn": "#757575",
+    "風湧": "#0f7563",
+    "Flow": "#0f7563",
     "行動": "#0f7563",
     "Action": "#0f7563",
     "反應": "#0f7563",
@@ -100,7 +124,7 @@
 
   "_kwgray": "#7f7f87",
 
-  "_kwgrayList": ["Empower", "賦能", "Equip", "裝配", "Empowered", "獲得賦能"],
+  "_kwgrayList": ["Empower", "賦能", "Equip", "裝配", "Empowered", "獲得賦能", "Flow", "風湧"],
 
   "blazing scorcher": {
     "en": "Blazing Scorcher",
@@ -664,7 +688,7 @@
     "en": "Sprite Call",
     "name": "精靈召喚",
     "en_text": "[HIDDEN] (Hide now for [Rune] to react with later for [0].)\n[ACTION] (Play on your turn or in showdowns.)\n\nPlay a ready 3 [Might] Sprite unit token with [TEMPORARY]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n打出一名活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "stupefy": {
     "en": "Stupefy",
@@ -736,7 +760,7 @@
     "en": "Sprite Mother",
     "name": "精靈之母",
     "en_text": "When you play me, play a ready 3 [Might] Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-  "text": "當你打出我，在此處打出一名活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+  "text": "當你打出我，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "ava achiever": {
     "en": "Ava Achiever",
@@ -1618,7 +1642,7 @@
     "en": "Darius, Hand of Noxus",
     "name": "「諾克薩斯之力」達瑞斯",
     "en_text": "[Tap] [REACTION], [LEGION] – [ADD] [1] (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
-    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。)"
+    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。"
   },
   "noxian guillotine": {
     "en": "Noxian Guillotine",
@@ -3588,7 +3612,7 @@
     "en": "Frisky Hunter",
     "name": "",
     "en_text": "When you play me, play a 1 [Might] Bird unit token with [Deflect] here. (Opponents must pay [Rune] to choose it with a spell or ability.)",
-    "text": "當你打出我，在此處打出一名帶有[法盾]的1[M]“鳥”單位衍生物(對手必須支付[A]才能選擇其為法術或技能的目標)。"
+    "text": "當你打出我，在此處打出一位帶有[法盾]的1[M]“鳥”單位衍生物(對手必須支付[A]才能選擇其為法術或技能的目標)。"
   },
   "herald of spring": {
     "en": "Herald of Spring",
@@ -3680,7 +3704,7 @@
     "en": "Trevor Snoozebottom",
     "name": "",
     "en_text": "[shield] (+1 [Might] while I'm a defender.)\nWhen I hold, play a ready 3 [might] Sprite unit token with [temporary] here. (Kill it at the start of its controller's next Beginning Phase, before scoring.)",
-    "text": "[堅守](我為防守方時+1[M])\n當我據守，在此處打出一名活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+    "text": "[堅守](我為防守方時+1[M])\n當我據守，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "honeyfruit": {
     "en": "Honeyfruit",
@@ -3860,7 +3884,7 @@
     "en": "Sprite Fountain",
     "name": "",
     "en_text": "[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nWhen you play this, play a ready 3 [Might] Sprite unit token with [Temporary] to your base.\n[Deathknell] Repeat this gear's play effect. (When this dies, get the effect.)",
-    "text": "[瞬息](在其控制者的起始階段，計分之前將其摧毀)\n當你打出此牌，在你的基地打出一名活化狀態帶有[瞬息]的3[M]“精靈”。\n[喪鐘]重複此裝備的打出效果。(當此牌陣亡，獲得此效果。)"
+    "text": "[瞬息](在其控制者的起始階段，計分之前將其摧毀)\n當你打出此牌，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”。\n[喪鐘]重複此裝備的打出效果。(當此牌陣亡，獲得此效果。)"
   },
   "diana, lunari": {
     "en": "Diana, Lunari",
@@ -3884,7 +3908,7 @@
     "en": "Lillia, Fae Fawn",
     "name": "",
     "en_text": "[Accelerate] (You may pay [1][Mind] as an additional cost to have me enter ready.)\nWhen I move from a location, play a 3 [Might] Sprite unit token with [Temporary] there. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一名帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
+    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
   },
   "smoke and mirrors": {
     "en": "Smoke and Mirrors",
@@ -3896,7 +3920,7 @@
     "en": "Sprite Queen",
     "name": "",
     "en_text": "When you play me or at the start of your Beginning Phase, play a ready 3 [Might] Sprite unit token with [Temporary] to your base. (Kill them at the start of their controller's next Beginning Phase, before scoring.)",
-    "text": "當你打出我或在你的起始階段開始時，在你的基地打出一名活化狀態帶有[瞬息]的3[M]“精靈”。(在其控制者的下個起始階段，計分之前將其摧毀)"
+    "text": "當你打出我或在你的起始階段開始時，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”。(在其控制者的下個起始階段，計分之前將其摧毀)"
   },
   "sumpworks map": {
     "en": "Sumpworks Map",
@@ -4476,7 +4500,7 @@
     "en": "Jhin, Virtuoso",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent [4] or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚休眠狀態的符文，並抽1張卡牌。"
+    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "curtain call": {
     "en": "Curtain Call",
@@ -4524,7 +4548,7 @@
     "en": "Lillia, Bashful Bloom",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": "[4], [tap]: Play a ready 3[might] Sprite unit Token with [temporary] . This ability costs [1] less for each friendly unit with [temporary] .",
-    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "lilting lullaby": {
     "en": "Lilting Lullaby",
@@ -4978,7 +5002,7 @@
     "en": "Steel Paws",
     "name": "",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\n[Empower][7] ([7]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +7[Might]",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[賦能][7] ([7]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能]> 我獲得+7[M]。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[賦能][7] ([7]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+7[M]。"
   },
   "astral heron": {
     "en": "Astral Heron",
@@ -5280,7 +5304,7 @@
     "en": "Kinkou Lifeblade",
     "name": "",
     "en_text": "[Empower][2] ([2]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 [Might] and [Ganking]. (I can move from battlefield to battlefield.)",
-    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能]> 我獲得+1[M]和[遊走]。(我能夠在戰場之間移動)"
+    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+1[M]和[遊走]。(我能夠在戰場之間移動)"
   },
   "mask mother": {
     "en": "Mask Mother",
@@ -5538,7 +5562,7 @@
     "en": "Ambessa, Respected and Feared",
     "name": "",
     "en_text": "[Empower][1][Order][Order]  ([1][Order][Order]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Assault 2]. (+2 [Might] while I'm an attacker.)\n[Empowered][>] When I attack, kill an enemy unit here with less Might than me.",
-    "text": "[賦能][1][Order][Order] ([1][Order][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能]> 我獲得[強襲 2]。(我為進攻方時+2[M])\n[獲得賦能]> 當我進攻，擊殺此處1個戰力低於我的敵方單位。"
+    "text": "[賦能][1][Order][Order] ([1][Order][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得[強襲 2]。(我為進攻方時+2[M])\n[獲得賦能][>] 當我進攻，擊殺此處1個戰力低於我的敵方單位。"
   },
   "shady spectacles": {
     "en": "Shady Spectacles",
@@ -6750,7 +6774,7 @@
     "en": "Jinx - Demolitionist",
     "name": "「爆破專家」吉茵珂絲",
     "en_text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)[Assault 2] (+2 :rb_might: while I'm an attacker.)When you play me, discard 2.",
-    "text": "[加速](你可以支付[1][C]作為額外費用，讓我以活化狀態進場) [強襲 2](我為進攻方時+2[M]) 當你打出我，棄置2張牌。"
+    "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場) [強襲 2](我為進攻方時+2[M]) 當你打出我，棄置2張牌。"
   },
   "jinx - demolitionist (alternate art)": {
     "en": "Jinx - Demolitionist (Alternate Art)",
@@ -6780,7 +6804,7 @@
     "en": "Kai'Sa - Survivor",
     "name": "「生還者」凱莎",
     "en_text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)When I conquer, draw 1.",
-    "text": "[加速](你可以支付[1][C]作為額外費用，讓我以活化狀態進場) 當我征服一處戰場，抽1張卡牌。"
+    "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場) 當我征服一處戰場，抽1張卡牌。"
   },
   "kai'sa - survivor (alternate art)": {
     "en": "Kai'Sa - Survivor (Alternate Art)",
@@ -7212,7 +7236,7 @@
     "en": "Darius - Hand of Noxus",
     "name": "「諾克薩斯之力」達瑞斯",
     "en_text": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
-    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。)"
+    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。"
   },
   "ahri - nine-tailed fox": {
     "en": "Ahri - Nine-Tailed Fox",
@@ -7302,13 +7326,13 @@
     "en": "Darius - Hand of Noxus (Signature)",
     "name": "「諾克薩斯之力」達瑞斯",
     "en_text": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
-    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。)"
+    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。"
   },
   "darius - hand of noxus (overnumbered)": {
     "en": "Darius - Hand of Noxus (Overnumbered)",
     "name": "「諾克薩斯之力」達瑞斯",
     "en_text": ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)",
-    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。)"
+    "text": "[E]：[反應]、[軍團]－[增添][1](增添資源的技能無法成為反應目標。若你在本回合打出過卡牌，獲得此效果)。"
   },
   "ahri - nine-tailed fox (signature)": {
     "en": "Ahri - Nine-Tailed Fox (Signature)",
@@ -8280,13 +8304,13 @@
     "en": "Master Yi - Unstoppable",
     "name": "",
     "en_text": "[Level 3][&gt;] I cost :rb_energy_2::rb_rune_calm: less. (While you have 3+ XP, get the effect.)[Level 6][&gt;] I cost :rb_energy_4::rb_rune_calm::rb_rune_calm: less instead.[Level 11][&gt;] I cost :rb_energy_6::rb_rune_calm::rb_rune_calm::rb_rune_calm: less instead.[Level 16][&gt;] I can't be chosen by enemy spells and abilities.",
-    "text": "[等級 3] 我的費用減[2][Calm](當你擁有3點以上經驗，獲得此效果)。\n[等級 6] 改為我的費用減[4][Calm][Calm]。\n[等級 11] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16] 我無法被敵方法術和技能選擇。"
+    "text": "[等級 3][>] 我的費用減[2][Calm](當你擁有3點以上經驗，獲得此效果)。\n[等級 6][>] 改為我的費用減[4][Calm][Calm]。\n[等級 11][>] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16][>] 我無法被敵方法術和技能選擇。"
   },
   "master yi - unstoppable (alternate art)": {
     "en": "Master Yi - Unstoppable (Alternate Art)",
     "name": "",
     "en_text": "[Level 3][&gt;] I cost :rb_energy_2::rb_rune_calm: less.[Level 6][&gt;] I cost :rb_energy_4::rb_rune_calm::rb_rune_calm: less instead.[Level 11][&gt;] I cost :rb_energy_6::rb_rune_calm::rb_rune_calm::rb_rune_calm: less instead.[Level 16][&gt;] I can't be chosen by enemy spells and abilities.",
-    "text": "[等級 3] 我的費用減[2][Calm]。\n[等級 6] 改為我的費用減[4][Calm][Calm]。\n[等級 11] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16] 我無法被敵方法術和技能選擇。"
+    "text": "[等級 3][>] 我的費用減[2][Calm]。\n[等級 6][>] 改為我的費用減[4][Calm][Calm]。\n[等級 11][>] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16][>] 我無法被敵方法術和技能選擇。"
   },
   "vilemaw (alternate art)": {
     "en": "Vilemaw (Alternate Art)",
@@ -8316,13 +8340,13 @@
     "en": "Lillia - Fae Fawn",
     "name": "",
     "en_text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)When I move from a location, play a 3 :rb_might: Sprite unit token with [Temporary] there. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一名帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
+    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
   },
   "lillia - fae fawn (alternate art)": {
     "en": "Lillia - Fae Fawn (Alternate Art)",
     "name": "",
     "en_text": "[Accelerate]When I move from a location, play a 3 :rb_might: Sprite unit token with [Temporary] there.",
-    "text": "[加速]\n當我從1個地點移動，在該處打出一名帶有[瞬息]的3[M]“精靈”。"
+    "text": "[加速]\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”。"
   },
   "zilean - time mage": {
     "en": "Zilean - Time Mage",
@@ -8364,19 +8388,19 @@
     "en": "Dragonsoul Sage",
     "name": "",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to.)",
-    "text": "[反應][E]：[增添][1]。(增添資源的技能無法成為反應目標)"
+    "text": "[反應][>][E]：[增添][1]。(增添資源的技能無法成為反應目標)"
   },
   "master yi - tempered": {
     "en": "Master Yi - Tempered",
     "name": "",
     "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)[Level 6][&gt;] I have [Deflect] and [Ganking]. (While you have 6+ XP, opponents must pay :rb_rune_rainbow: to choose me with a spell or ability and I can move from battlefield to battlefield.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 6] 我獲得[法盾]和[遊走](當你擁有6點以上經驗，獲得此效果。對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
+    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 6][>] 我獲得[法盾]和[遊走](當你擁有6點以上經驗，獲得此效果。對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
   },
   "master yi - tempered (alternate art)": {
     "en": "Master Yi - Tempered (Alternate Art)",
     "name": "",
     "en_text": "[Hunt 2][Level 6][&gt;] I have [Deflect] and [Ganking].",
-    "text": "[狩獵 2]\n[等級 6] 我獲得[法盾]和[遊走]。"
+    "text": "[狩獵 2]\n[等級 6][>] 我獲得[法盾]和[遊走]。"
   },
   "nidalee - cat form": {
     "en": "Nidalee - Cat Form",
@@ -8454,7 +8478,7 @@
     "en": "Pyke - Returned",
     "name": "",
     "en_text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)[Backline] (I must be assigned combat damage last.)Once each turn, when an enemy unit dies while I'm at a battlefield, play a Gold gear token exhausted. (It has &quot;[Reaction][&gt;] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.&quot;)",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n每回合一次，當我位於戰場時1個敵方單位陣亡，打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應]摧毀此牌，[E]：[增添][A]”。)"
+    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n每回合一次，當我位於戰場時1個敵方單位陣亡，打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應][>]摧毀此牌，[E]：[增添][A]”。)"
   },
   "pyke - returned (alternate art)": {
     "en": "Pyke - Returned (Alternate Art)",
@@ -8514,13 +8538,13 @@
     "en": "LeBlanc - Fragmented",
     "name": "",
     "en_text": "[Assault] (+1 :rb_might: while I'm an attacker.)[Deathknell][&gt;] Draw 1. If it's your Beginning Phase, draw 2 instead. (When I die, get the effect.)",
-    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘]抽1張卡牌。若現在是你的起始階段，改為抽2張卡牌。(當我陣亡，獲得此效果)"
+    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘][>]抽1張卡牌。若現在是你的起始階段，改為抽2張卡牌。(當我陣亡，獲得此效果)"
   },
   "leblanc - fragmented (alternate art)": {
     "en": "LeBlanc - Fragmented (Alternate Art)",
     "name": "",
     "en_text": "[Assault][Deathknell][&gt;] Draw 1. If it's your Beginning Phase, draw 2 instead.",
-    "text": "[強襲]\n[喪鐘]抽1張卡牌。若現在是你的起始階段，改為抽2張卡牌。"
+    "text": "[強襲]\n[喪鐘][>]抽1張卡牌。若現在是你的起始階段，改為抽2張卡牌。"
   },
   "vi - peacekeeper": {
     "en": "Vi - Peacekeeper",
@@ -8562,13 +8586,13 @@
     "en": "Rift Herald (Alternate Art)",
     "name": "",
     "en_text": "When I move to a battlefield, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest.[Deathknell][&gt;] Play a unit from your hand to your base, ignoring its Energy cost.",
-    "text": "當我移動到1處戰場，查看你的主牌堆最上方3張卡牌。你可以揭示其中1張單位卡牌並抽取。回收其餘卡牌。\n[喪鐘]無視能量費用，將你手牌中的1個單位打到你的基地。"
+    "text": "當我移動到1處戰場，查看你的主牌堆最上方3張卡牌。你可以揭示其中1張單位卡牌並抽取。回收其餘卡牌。\n[喪鐘][>]無視能量費用，將你手牌中的1個單位打到你的基地。"
   },
   "jhin - virtuoso": {
     "en": "Jhin - Virtuoso",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚休眠狀態的符文，並抽1張卡牌。"
+    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "rengar - pridestalker": {
     "en": "Rengar - Pridestalker",
@@ -8580,7 +8604,7 @@
     "en": "Pyke - Bloodharbor Ripper",
     "name": "「血港開膛手」派克",
     "en_text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted. (It has &quot;[Reaction][&gt;] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.&quot;)",
-    "text": "[1]，[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應]摧毀此牌，[E]：[增添][A]”。)"
+    "text": "[1]，[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應][>]摧毀此牌，[E]：[增添][A]”。)"
   },
   "vi - piltover enforcer": {
     "en": "Vi - Piltover Enforcer",
@@ -8592,13 +8616,13 @@
     "en": "Lillia - Bashful Bloom",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "master yi - wuju master": {
     "en": "Master Yi - Wuju Master",
     "name": "「無極劍聖」易大師",
     "en_text": "[Level 6][&gt;] Your units have +1 :rb_might:. (While you have 6+ XP, get the effect.)[Level 11][&gt;] Your units enter ready.",
-    "text": "[等級 6] 你的單位獲得+1[M](當你擁有6點以上經驗，獲得此效果)。\n[等級 11] 你的單位進場時為活化狀態。"
+    "text": "[等級 6][>] 你的單位獲得+1[M](當你擁有6點以上經驗，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "vex - gloomist": {
     "en": "Vex - Gloomist",
@@ -8616,7 +8640,7 @@
     "en": "Diana - Scorn of the Moon",
     "name": "「輕藐之月」黛安娜",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns. (Abilities that add resources can't be reacted to.)",
-    "text": "[反應][E]：[增添][1]。此能量僅能在法術對決期間花費。(增添資源的技能無法成為反應目標)"
+    "text": "[反應][>][E]：[增添][1]。此能量僅能在法術對決期間花費。(增添資源的技能無法成為反應目標)"
   },
   "leblanc - deceiver": {
     "en": "LeBlanc - Deceiver",
@@ -8676,13 +8700,13 @@
     "en": "Jhin - Virtuoso (Signature)",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚休眠狀態的符文，並抽1張卡牌。"
+    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "jhin - virtuoso (overnumbered)": {
     "en": "Jhin - Virtuoso (Overnumbered)",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚休眠狀態的符文，並抽1張卡牌。"
+    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "rengar - pridestalker (signature)": {
     "en": "Rengar - Pridestalker (Signature)",
@@ -8724,25 +8748,25 @@
     "en": "Lillia - Bashful Bloom (Signature)",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "lillia - bashful bloom (overnumbered)": {
     "en": "Lillia - Bashful Bloom (Overnumbered)",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "master yi - wuju master (signature)": {
     "en": "Master Yi - Wuju Master (Signature)",
     "name": "「無極劍聖」易大師",
     "en_text": "[Level 6][&gt;] Your units have +1 :rb_might:.[Level 11][&gt;] Your units enter ready.",
-    "text": "[等級 6] 你的單位獲得+1[M]。\n[等級 11] 你的單位進場時為活化狀態。"
+    "text": "[等級 6][>] 你的單位獲得+1[M]。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "master yi - wuju master (overnumbered)": {
     "en": "Master Yi - Wuju Master (Overnumbered)",
     "name": "「無極劍聖」易大師",
     "en_text": "[Level 6][&gt;] Your units have +1 :rb_might:.[Level 11][&gt;] Your units enter ready.",
-    "text": "[等級 6] 你的單位獲得+1[M]。\n[等級 11] 你的單位進場時為活化狀態。"
+    "text": "[等級 6][>] 你的單位獲得+1[M]。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "vex - gloomist (signature)": {
     "en": "Vex - Gloomist (Signature)",
@@ -8772,13 +8796,13 @@
     "en": "Diana - Scorn of the Moon (Signature)",
     "name": "「輕藐之月」黛安娜",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns.",
-    "text": "[反應][E]：[增添][1]。此能量僅能在法術對決期間花費。"
+    "text": "[反應][>][E]：[增添][1]。此能量僅能在法術對決期間花費。"
   },
   "diana - scorn of the moon (overnumbered)": {
     "en": "Diana - Scorn of the Moon (Overnumbered)",
     "name": "「輕藐之月」黛安娜",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns.",
-    "text": "[反應][E]：[增添][1]。此能量僅能在法術對決期間花費。"
+    "text": "[反應][>][E]：[增添][1]。此能量僅能在法術對決期間花費。"
   },
   "leblanc - deceiver (signature)": {
     "en": "LeBlanc - Deceiver (Signature)",
@@ -8826,7 +8850,7 @@
     "en": "Akali, Deadly Weapon (Alternate Art)",
     "name": "",
     "en_text": "[Empower] :rb_energy_2::rb_rune_fury:When I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.[Empowered][&gt;] I have +1 :rb_might:..",
-    "text": "[賦能][2][Fury]\n當我移動，你可以對我所移動至或離開的戰場上的1個單位造成1點傷害。若我已[獲得賦能]，改為造成2點傷害。\n[獲得賦能] 我獲得+1[M]。"
+    "text": "[賦能][2][Fury]\n當我移動，你可以對我所移動至或離開的戰場上的1個單位造成1點傷害。若我已[獲得賦能]，改為造成2點傷害。\n[獲得賦能][>] 我獲得+1[M]。"
   },
   "stargazer": {
     "en": "Stargazer",
@@ -8838,25 +8862,25 @@
     "en": "Ambessa, Respected and Feared (Alternate Art)",
     "name": "",
     "en_text": "[Empower] :rb_energy_1::rb_rune_order::rb_rune_order:[Empowered][&gt;] I have [Assault 2].[Empowered][&gt;] When I attack, kill an enemy unit here with less Might than me.",
-    "text": "[賦能][1][Order][Order] \n[獲得賦能]> 我獲得[強襲 2]。\n[獲得賦能]> 當我進攻，擊殺此處1個戰力低於我的敵方單位。"
+    "text": "[賦能][1][Order][Order] \n[獲得賦能][>] 我獲得[強襲 2]。\n[獲得賦能][>] 當我進攻，擊殺此處1個戰力低於我的敵方單位。"
   },
   "rogue assassin": {
     "en": "Rogue Assassin",
     "name": "",
     "en_text": "[Empower] :rb_energy_3::rb_rune_rainbow: (:rb_energy_3::rb_rune_rainbow:: Empower this. Use only if not Empowered.)[Action][&gt;] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it.",
-    "text": "[賦能][3][A] ([3][A]：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n[行動][E]：若現在是你的回合，將法術對決中的1個友方單位移至基地，若我為[獲得賦能]，活化該單位。"
+    "text": "[賦能][3][A] ([3][A]：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n[行動][>][E]：若現在是你的回合，將法術對決中的1個友方單位移至基地，若我為[獲得賦能]，活化該單位。"
   },
   "renekton - butcher of the sands": {
     "en": "Renekton - Butcher of the Sands",
     "name": "「沙漠屠夫」雷尼克頓",
     "en_text": "[Reaction][&gt;] :rb_rune_rainbow::rb_rune_rainbow:, :rb_exhaust:: [Add] :rb_energy_2:. Spend this Energy only to play units or activated abilities of units.",
-    "text": "[反應][A][A]，[E]：[增添][2]。此能量僅能用於打出單位或單位的啟動技能。(增添資源的技能無法成為反應目標)"
+    "text": "[反應][>][A][A]，[E]：[增添][2]。此能量僅能用於打出單位或單位的啟動技能。(增添資源的技能無法成為反應目標)"
   },
   "master of shadows": {
     "en": "Master of Shadows",
     "name": "",
     "en_text": "When you banish a card you own, empower me. (I become Empowered if I'm not already.)[Action][&gt;] Disempower me, :rb_exhaust:: Discard 1, then draw 1.",
-    "text": "當你放逐你擁有的1張卡牌，使我獲得賦能。\n(若我尚未獲得賦能，我獲得賦能。)\n[行動]解除我的賦能，[E]：棄置1張卡牌，然後抽1張卡牌。"
+    "text": "當你放逐你擁有的1張卡牌，使我獲得賦能。\n(若我尚未獲得賦能，我獲得賦能。)\n[行動][>]解除我的賦能，[E]：棄置1張卡牌，然後抽1張卡牌。"
   },
   "nasus - curator of the sands": {
     "en": "Nasus - Curator of the Sands",
@@ -8868,13 +8892,13 @@
     "en": "Shen - Eye of Twilight",
     "name": "「暮光之眼」慎",
     "en_text": "[Action][&gt;] :rb_exhaust:: Give a friendly unit [Tank] this turn. (It must be assigned combat damage first.)",
-    "text": "[行動](可在你的回合或法術對決時打出)[E]：本回合給予1個友方單位[坦克](戰鬥傷害必須優先分配給它)。"
+    "text": "[行動][>](可在你的回合或法術對決時打出)[E]：本回合給予1個友方單位[坦克](戰鬥傷害必須優先分配給它)。"
   },
   "defender of tomorrow": {
     "en": "Defender of Tomorrow",
     "name": "",
     "en_text": "[Empower] :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow: (:rb_energy_2::rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.):rb_energy_1:, :rb_exhaust:: Ready a gear.[Empowered][&gt;] :rb_energy_1:, :rb_exhaust:: Ready 2 gear.",
-    "text": "[賦能][2][A][A] ([2][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能] [1]，[E]：活化2件裝備。"
+    "text": "[賦能][2][A][A] ([2][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能][>] [1]，[E]：活化2件裝備。"
   },
   "soul's reflection": {
     "en": "Soul's Reflection",
@@ -8892,13 +8916,13 @@
     "en": "Yordle, Kennen - Heart of the Tempest",
     "name": "",
     "en_text": "When you play a card from anywhere other than your hand, empower me.[Action][&gt;] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)",
-    "text": "當你從手牌以外的任何地方打出1張卡牌，使我獲得賦能。\n[行動]解除我的賦能，[E]：本回合給予1個單位[強襲 2]。(其為進攻方時+2[M])"
+    "text": "當你從手牌以外的任何地方打出1張卡牌，使我獲得賦能。\n[行動][>]解除我的賦能，[E]：本回合給予1個單位[強襲 2]。(其為進攻方時+2[M])"
   },
   "gangplank, naval (overnumbered)": {
     "en": "Gangplank, Naval (Overnumbered)",
     "name": "",
     "en_text": "[Empower] :rb_rune_body::rb_rune_body:[Empowered][&gt;] If a spell or ability that chooses me would stun me, give me -:rb_might:, or return me to hand, give me +3 :rb_might: instead.",
-    "text": "[賦能][Body][Body]\n[獲得賦能] 若選擇我的法術或技能將使我[暈眩]、給予我-[M]或將我返回手牌，改為給予我+3[M]。"
+    "text": "[賦能][Body][Body]\n[獲得賦能][>] 若選擇我的法術或技能將使我[暈眩]、給予我-[M]或將我返回手牌，改為給予我+3[M]。"
   },
   "illaoi, prophet of the great kraken (overnumbered)": {
     "en": "Illaoi, Prophet of the Great Kraken (Overnumbered)",
@@ -8910,7 +8934,7 @@
     "en": "Renekton - Butcher of the Sands (Overnumbered)",
     "name": "「沙漠屠夫」雷尼克頓",
     "en_text": "[Reaction][&gt;] :rb_rune_rainbow::rb_rune_rainbow:, :rb_exhaust:: [Add] :rb_energy_2:. Spend this Energy only to play units or activated abilities of units.",
-    "text": "[反應][A][A]，[E]：[增添][2]。此能量僅能用於打出單位或單位的啟動技能。(增添資源的技能無法成為反應目標)"
+    "text": "[反應][>][A][A]，[E]：[增添][2]。此能量僅能用於打出單位或單位的啟動技能。(增添資源的技能無法成為反應目標)"
   },
   "nasus - curator of the sands (overnumbered)": {
     "en": "Nasus - Curator of the Sands (Overnumbered)",
@@ -8922,13 +8946,13 @@
     "en": "Shen - Eye of Twilight (Overnumbered)",
     "name": "「暮光之眼」慎",
     "en_text": "[Action][&gt;] :rb_exhaust:: Give a friendly unit [Tank] this turn.",
-    "text": "[行動][E]：本回合給予1個友方單位[坦克]。"
+    "text": "[行動][>][E]：本回合給予1個友方單位[坦克]。"
   },
   "yordle, kennen - heart of the tempest (overnumbered)": {
     "en": "Yordle, Kennen - Heart of the Tempest (Overnumbered)",
     "name": "",
     "en_text": "When you play a card from anywhere other than your hand, empower me.[Action][&gt;] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn.",
-    "text": "當你從手牌以外的任何地方打出1張卡牌，使我獲得賦能。\n[行動]解除我的賦能，[E]：本回合給予1個單位[強襲 2]。"
+    "text": "當你從手牌以外的任何地方打出1張卡牌，使我獲得賦能。\n[行動][>]解除我的賦能，[E]：本回合給予1個單位[強襲 2]。"
   },
   "ahri - alluring (launch exclusive)": {
     "en": "Ahri - Alluring (Launch Exclusive)",
