@@ -664,7 +664,7 @@
     "en": "Sprite Call",
     "name": "精靈召喚",
     "en_text": "[HIDDEN] (Hide now for [Rune] to react with later for [0].)\n[ACTION] (Play on your turn or in showdowns.)\n\nPlay a ready 3 [Might] Sprite unit token with [TEMPORARY]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n打出一名活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "stupefy": {
     "en": "Stupefy",
@@ -736,7 +736,7 @@
     "en": "Sprite Mother",
     "name": "精靈之母",
     "en_text": "When you play me, play a ready 3 [Might] Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-  "text": "當你打出我，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+  "text": "當你打出我，在此處打出一名活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "ava achiever": {
     "en": "Ava Achiever",
@@ -3502,7 +3502,9 @@
     "en": "Blighted Battleaxe",
     "name": "",
     "en_text": "[Equip][1][Rune] ([1][Rune]: Attach this to a unit you control.)",
-    "text": "[裝配][1][A]([1][A]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][1][Fury]([1][Fury]：將此牌附加到1個由你控制的單位上)",
+    "effect": "在你的回合結束時，若我本回合未征服，解除此牌的附加並對我造成4點傷害。",
+    "bonus": 4
   },
   "dancing grenade": {
     "en": "Dancing Grenade",
@@ -3586,13 +3588,13 @@
     "en": "Frisky Hunter",
     "name": "",
     "en_text": "When you play me, play a 1 [Might] Bird unit token with [Deflect] here. (Opponents must pay [Rune] to choose it with a spell or ability.)",
-    "text": "當你打出我，在此處打出一位帶有[法盾]的1[M]“鳥”單位衍生物(對手必須支付[A]才能選擇其為法術或技能的目標)。"
+    "text": "當你打出我，在此處打出一名帶有[法盾]的1[M]“鳥”單位衍生物(對手必須支付[A]才能選擇其為法術或技能的目標)。"
   },
   "herald of spring": {
     "en": "Herald of Spring",
     "name": "",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nWhen you play me, gain 2 XP.",
-    "text": "[狩獵 1](當我征服或據守，獲得1點經驗)\n當你打出我，獲得2點經驗。"
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n當你打出我，獲得2點經驗。"
   },
   "monch": {
     "en": "Monch",
@@ -3622,13 +3624,15 @@
     "en": "Soul Sword",
     "name": "",
     "en_text": "[Equip] [calm] ([calm] : Attach this to a unit you control.)",
-    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[等級 3] 我獲得額外+1[M](當你擁有3點以上經驗，獲得此效果)。",
+    "bonus": 1
   },
   "wuju apprentice": {
     "en": "Wuju Apprentice",
     "name": "",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\n[Level 6] When you play me, draw 1. (While you have 6+ XP, get the effect.)",
-    "text": "[狩獵 1](當我征服或據守，獲得1點經驗)\n[等級 6] 當你打出我，抽1張卡牌(當你擁有6點以上經驗，獲得此效果)。"
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6] 當你打出我，抽1張卡牌(當你擁有6點以上經驗，獲得此效果)。"
   },
   "allay, eager admirer": {
     "en": "Allay, Eager Admirer",
@@ -3676,7 +3680,7 @@
     "en": "Trevor Snoozebottom",
     "name": "",
     "en_text": "[shield] (+1 [Might] while I'm a defender.)\nWhen I hold, play a ready 3 [might] Sprite unit token with [temporary] here. (Kill it at the start of its controller's next Beginning Phase, before scoring.)",
-    "text": "[堅守](我為防守方時+1[M])\n當我據守，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+    "text": "[堅守](我為防守方時+1[M])\n當我據守，在此處打出一名活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "honeyfruit": {
     "en": "Honeyfruit",
@@ -3856,7 +3860,7 @@
     "en": "Sprite Fountain",
     "name": "",
     "en_text": "[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nWhen you play this, play a ready 3 [Might] Sprite unit token with [Temporary] to your base.\n[Deathknell] Repeat this gear's play effect. (When this dies, get the effect.)",
-    "text": "[瞬息](在其控制者的起始階段，計分之前將其摧毀)\n當你打出此牌，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”。\n[喪鐘]重複此裝備的打出效果。(當此牌陣亡，獲得此效果。)"
+    "text": "[瞬息](在其控制者的起始階段，計分之前將其摧毀)\n當你打出此牌，在你的基地打出一名活化狀態帶有[瞬息]的3[M]“精靈”。\n[喪鐘]重複此裝備的打出效果。(當此牌陣亡，獲得此效果。)"
   },
   "diana, lunari": {
     "en": "Diana, Lunari",
@@ -3880,7 +3884,7 @@
     "en": "Lillia, Fae Fawn",
     "name": "",
     "en_text": "[Accelerate] (You may pay [1][Mind] as an additional cost to have me enter ready.)\nWhen I move from a location, play a 3 [Might] Sprite unit token with [Temporary] there. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
+    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一名帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
   },
   "smoke and mirrors": {
     "en": "Smoke and Mirrors",
@@ -3892,7 +3896,7 @@
     "en": "Sprite Queen",
     "name": "",
     "en_text": "When you play me or at the start of your Beginning Phase, play a ready 3 [Might] Sprite unit token with [Temporary] to your base. (Kill them at the start of their controller's next Beginning Phase, before scoring.)",
-    "text": "當你打出我或在你的起始階段開始時，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”。(在其控制者的下個起始階段，計分之前將其摧毀)"
+    "text": "當你打出我或在你的起始階段開始時，在你的基地打出一名活化狀態帶有[瞬息]的3[M]“精靈”。(在其控制者的下個起始階段，計分之前將其摧毀)"
   },
   "sumpworks map": {
     "en": "Sumpworks Map",
@@ -3946,7 +3950,7 @@
     "en": "Gemhand Hunter",
     "name": "",
     "en_text": "[Hunt] (When i conquer or hold, gain 1 XP.)\n[Level 6] I have +1 [might] . (While you have 6+ XP, get the effect.)",
-    "text": "[狩獵 1](當我征服或據守，獲得1點經驗)\n[等級 6] 我獲得+1[M](當你擁有6點以上經驗，獲得此效果)。"
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6] 我獲得+1[M](當你擁有6點以上經驗，獲得此效果)。"
   },
   "grim resolve": {
     "en": "Grim Resolve",
@@ -3958,7 +3962,9 @@
     "en": "Hunter's Machete",
     "name": "",
     "en_text": "[equip] ([body] : Attach this to a unit you control.)",
-    "text": "[裝配]([E]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配]([Body]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[狩獵](當我征服或據守，獲得1點經驗)",
+    "bonus": 2
   },
   "kinkou initiate": {
     "en": "Kinkou Initiate",
@@ -3994,7 +4000,7 @@
     "en": "Crowd Favorite",
     "name": "",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nSpend 2 XP: [Buff] me. (Give me a +1 Buff if I dont have one.)",
-    "text": "[狩獵 1](當我征服或據守，獲得1點經驗)\n消耗2點經驗：[強化]我。(若我尚無增益，給予我+1增益)"
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n消耗2點經驗：[強化]我。(若我尚無增益，給予我+1增益)"
   },
   "disposal order": {
     "en": "Disposal Order",
@@ -4096,7 +4102,7 @@
     "en": "Kha'Zix, Evolving Hunter",
     "name": "",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nWhen I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
-    "text": "[狩獵 1](當我征服或據守，獲得1點經驗)\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
   },
   "rengar, trophy hunter": {
     "en": "Rengar, Trophy Hunter",
@@ -4330,7 +4336,9 @@
     "en": "Shepherd's Heirloom",
     "name": "",
     "en_text": "When you play this, gain 1 XP.\n[Equip] — Spend 1 XP (Pay the cost: Attach this to a unit you control.)",
-    "text": "當你打出此牌，獲得1點經驗。\n[裝配]－消耗1點經驗(支付費用：將此牌附加到1個由你控制的單位上。)"
+    "text": "當你打出此牌，獲得1點經驗。\n[裝配]－消耗1點經驗(支付費用：將此牌附加到1個由你控制的單位上。)",
+    "effect": "",
+    "bonus": 2
   },
   "soul harvest": {
     "en": "Soul Harvest",
@@ -4354,7 +4362,7 @@
     "en": "Enthralling Protector",
     "name": "",
     "en_text": "[Hunt] (When i conquer or hold, gain 1 XP.)\nSpend 2 XP: [Buff] me. (Give me a +1 buff if i dont have one.)",
-    "text": "[狩獵 1](當我征服或據守，獲得1點經驗)\n消耗2點經驗：[強化]我。(若我尚無增益，給予我+1增益)"
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n消耗2點經驗：[強化]我。(若我尚無增益，給予我+1增益)"
   },
   "mageseeker investigator": {
     "en": "Mageseeker Investigator",
@@ -4402,7 +4410,7 @@
     "en": "Atakhan",
     "name": "",
     "en_text": "You may kill a friendly unit as an additional cost to play me. If you do, I cost [1] less for each Energy it costs and [order] less for each Power it costs.\n[ganking] (I can move from battlefield to battlefield.)\nWhen i attack, the defender must kill one of their units here.",
-    "text": "你可以擊殺1個友方單位，作為打出我的額外費用。若你這麼做，其每有1點能量費用，我的費用減[1]；其每有1點符能費用，我的費用減[A]。\n[遊走](我能夠在戰場之間移動)\n當我進攻，防守方必須擊殺其在此處的1個單位。"
+    "text": "你可以擊殺1個友方單位，作為打出我的額外費用。若你這麼做，其每有1點能量費用，我的費用減[1]；其每有1點符能費用，我的費用減[Order]。\n[遊走](我能夠在戰場之間移動)\n當我進攻，防守方必須擊殺其在此處的1個單位。"
   },
   "galio, indefatigable": {
     "en": "Galio, Indefatigable",
@@ -4516,7 +4524,7 @@
     "en": "Lillia, Bashful Bloom",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": "[4], [tap]: Play a ready 3[might] Sprite unit Token with [temporary] . This ability costs [1] less for each friendly unit with [temporary] .",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "lilting lullaby": {
     "en": "Lilting Lullaby",
@@ -4714,7 +4722,7 @@
     "en": "Baccai Sandspinner",
     "name": "",
     "en_text": "[Empower][5] This ability costs [3] less if you control 4 or fewer runes. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered]  I have [deflect] and [assault 2]. (Opponents must pay [rune] to choose me with a spell or ability. +2 [might]  if I'm the attacker.)",
-    "text": "[賦能][5] 若你控制4枚以下符文，此技能費用減[3]。(支付費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得[法盾]和[強襲 2]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為進攻方時+2[M]。)"
+    "text": "[賦能][5] 若你控制4枚以下符文，此技能費用減[3]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[法盾]和[強襲 2]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為進攻方時+2[M]。)"
   },
   "blade twirler": {
     "en": "Blade Twirler",
@@ -4750,7 +4758,7 @@
     "en": "Punching Poro",
     "name": "",
     "en_text": "[Empower] - Discard 1 (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have +1 [Might].",
-    "text": "[賦能]－棄置1張卡牌(支付費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+1[M]。"
+    "text": "[賦能]－棄置1張卡牌(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+1[M]。"
   },
   "ruthless strike": {
     "en": "Ruthless Strike",
@@ -4774,7 +4782,9 @@
     "en": "Pendulum Blade",
     "name": "",
     "en_text": "[Equip][Fury] ([Fury]: Attach this to a unit you control.)",
-    "text": "[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我移動到1處戰場，本回合給予我+2[M]。",
+    "bonus": 1
   },
   "perfect execution": {
     "en": "Perfect Execution",
@@ -4792,7 +4802,7 @@
     "en": "Shadow Fiend",
     "name": "",
     "en_text": "[empower][2][fury] ([2][fury]: Empower me. Use only if not Empowered.)\n[empowered] I have [assault 3]. (+3[might] while I'm an attacker.)",
-    "text": "[賦能][2][Fury] ([2][Fury]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得[強襲 3]。(我為進攻方時+3[M])"
+    "text": "[賦能][2][Fury] ([2][Fury]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[強襲 3]。(我為進攻方時+3[M])"
   },
   "decree of rage": {
     "en": "Decree of Rage",
@@ -4816,7 +4826,7 @@
     "en": "Rage Amplifier",
     "name": "",
     "en_text": "[Empower][6][Fury]: ([6][Fury]: Empower this. Use only if not Empowered.)\nYour units have +1[Might]. If I'm [Empowered], they have +2[Might] instead.",
-    "text": "[賦能][6][Fury]：([6][Fury]：使此牌[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n你的單位獲得+1[M]。若我已[獲得賦能]，改為獲得+2[M]。"
+    "text": "[賦能][6][Fury]：([6][Fury]：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n你的單位獲得+1[M]。若我已[獲得賦能]，改為獲得+2[M]。"
   },
   "renekton, rage fueled": {
     "en": "Renekton, Rage Fueled",
@@ -4834,7 +4844,7 @@
     "en": "Akali, Deadly Weapon",
     "name": "",
     "en_text": "[Empower][2][Fury] ([2][Fury] : Empower me. Use only if not Empowered.)\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered] I have +1 [Might]",
-    "text": "[賦能][2][Fury] ([2][Fury]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n當我移動，你可以對我所移動至或離開的戰場上的1個單位造成1點傷害。若我已[獲得賦能]，改為造成2點傷害。\n[獲得賦能] 我獲得+1[M]。"
+    "text": "[賦能][2][Fury] ([2][Fury]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我移動，你可以對我所移動至或離開的戰場上的1個單位造成1點傷害。若我已[獲得賦能]，改為造成2點傷害。\n[獲得賦能] 我獲得+1[M]。"
   },
   "endless riches": {
     "en": "Endless Riches",
@@ -4870,13 +4880,15 @@
     "en": "Hand Hammer",
     "name": "",
     "en_text": "[Equip][Calm] ([Calm]: Attach this to a unit you control.)",
-    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我位於恰有你控制的另1個其他單位的戰場，我獲得+2[M]。",
+    "bonus": 1
   },
   "mournful witness": {
     "en": "Mournful Witness",
     "name": "",
     "en_text": "When a combat that I was in ends, empower me. (I become Empowered if I'm not already.)\n[Empowered] I have +2 [Might]",
-    "text": "當我參與的戰鬥結束，使我[獲得賦能]。(若我尚未[獲得賦能]，我成為[獲得賦能]。)\n[獲得賦能] 我獲得+2[M]。"
+    "text": "當我參與的戰鬥結束，使我獲得賦能。(若我尚未獲得賦能，我獲得賦能。)\n[獲得賦能] 我獲得+2[M]。"
   },
   "ol' poro": {
     "en": "Ol' Poro",
@@ -4888,7 +4900,7 @@
     "en": "Serene Ascetic",
     "name": "",
     "en_text": "[empower][3] ([3]: Empower me. Use only if not Empowered.)\n[empowered] I have [deflect] and [shield 3]. (Opponents must pay [rune] to choose me with a spell or ability. +3[might] while I'm a defender.)",
-    "text": "[賦能][3] ([3]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得[法盾]和[堅守 3]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為防守方時+3[M]。)"
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[法盾]和[堅守 3]。(對手必須支付[A]才能選擇我為法術或技能的目標。我為防守方時+3[M]。)"
   },
   "twilight shroud": {
     "en": "Twilight Shroud",
@@ -4900,7 +4912,7 @@
     "en": "Frostcoat Mother",
     "name": "",
     "en_text": "[Empower] [12] . This ability costs [1] less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have +3 [might] .",
-    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+3[M]。"
+    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+3[M]。"
   },
   "pakaa protector": {
     "en": "Pakaa Protector",
@@ -4918,7 +4930,7 @@
     "en": "Sanction",
     "name": "",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one — \n- Empower a unit. Disempower it at end of turn.\n- Disempower a unit that's [Empowered]. Empower it at end of turn.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個－\n- 使1個單位[獲得賦能]。於回合結束時解除其[獲得賦能]。\n- 解除1個[獲得賦能]單位的[獲得賦能]。於回合結束時使其[獲得賦能]。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個－\n- 使1個單位獲得賦能。於回合結束時解除其獲得賦能。\n- 解除1個獲得賦能單位的[獲得賦能]。於回合結束時使其獲得賦能。"
   },
   "sandstone chimera": {
     "en": "Sandstone Chimera",
@@ -4930,7 +4942,7 @@
     "en": "Tomb-Raider Barbara",
     "name": "",
     "en_text": "When you play me, if you control 7 or more runes, choose an enemy gear. If it's [Empowered], disempower it. Otherwise, kill it.",
-    "text": "當你打出我，若你控制7枚以上符文，選擇1件敵方裝備。若其為[獲得賦能]，解除其[獲得賦能]。否則，摧毀它。"
+    "text": "當你打出我，若你控制7枚以上符文，選擇1件敵方裝備。若其為[獲得賦能]，解除其獲得賦能。否則，摧毀它。"
   },
   "akali, silent": {
     "en": "Akali, Silent",
@@ -4966,7 +4978,7 @@
     "en": "Steel Paws",
     "name": "",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\n[Empower][7] ([7]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +7[Might]",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[賦能][7] ([7]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能]> 我獲得+7[M]。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[賦能][7] ([7]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能]> 我獲得+7[M]。"
   },
   "astral heron": {
     "en": "Astral Heron",
@@ -4978,19 +4990,19 @@
     "en": "Helm of Suppression",
     "name": "",
     "en_text": "[empower][4][calm] ([4][calm]: Empower this. Use only if not Empowered.)\nOpponents' spells cost [1] more. If this is [empowered], they cost [1][rune] more instead.",
-    "text": "[賦能][4][Calm] ([4][Calm]：使此牌[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n對手的法術費用增加[1]。若此牌為[獲得賦能]，改為增加[1][A]。"
+    "text": "[賦能][4][Calm] ([4][Calm]：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n對手的法術費用增加[1]。若此牌為[獲得賦能]，改為增加[1][A]。"
   },
   "nasus, ascended": {
     "en": "Nasus, Ascended",
     "name": "",
     "en_text": "[Deflect 2] (Opponents must pay [Rune][Rune] to choose me with a spell or ability.)\n[Empower][8] ([8]: Empower me. Use only if not Empowered.)\n[Empowered] When i conquer, you score 1 point.",
-    "text": "[法盾 2] (對手必須支付[A][A]才能選擇我為法術或技能的目標)\n[賦能][8] ([8]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 當我征服，你得1分。"
+    "text": "[法盾 2] (對手必須支付[A][A]才能選擇我為法術或技能的目標)\n[賦能][8] ([8]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 當我征服，你得1分。"
   },
   "apprentice mage": {
     "en": "Apprentice Mage",
     "name": "",
     "en_text": "[Empower][2] ([2]: Empower me, Use only if not Empowered.)\nWhen I become [Empowered], [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Empowered] I have +1[Might]",
-    "text": "[賦能][2] ([2]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n當我成為[獲得賦能]，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[獲得賦能] 我獲得+1[M]。"
+    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[獲得賦能] 我獲得+1[M]。"
   },
   "cloud drake": {
     "en": "Cloud Drake",
@@ -5008,7 +5020,7 @@
     "en": "Grumpy Rockbear",
     "name": "",
     "en_text": "[Empower][12] . this ability costs [1] less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have [deflect] and [shield 3]",
-    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得[法盾]和[堅守 3]。"
+    "text": "[賦能][12] 你每控制1枚符文，此技能費用減[1]。(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得[法盾]和[堅守 3]。"
   },
   "iterative design": {
     "en": "Iterative Design",
@@ -5032,13 +5044,13 @@
     "en": "Questionable Tome",
     "name": "",
     "en_text": "[Empower] - [Tap] (Pay the cost: Empower me. Use only if not Empowered.)\nDisempower this, [1], [Tap]: Draw 1.",
-    "text": "[賦能]－[E] (支付費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n解除此牌的[賦能]，[1]，[E]：抽1張卡牌。"
+    "text": "[賦能]－[E] (支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n解除此牌的賦能，[1]，[E]：抽1張卡牌。"
   },
   "applied researchers": {
     "en": "Applied Researchers",
     "name": "",
     "en_text": "[Empower][3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered] Your spells cost [1][Rune] less, to a minimum of [1].",
-    "text": "[賦能][3] ([3]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 你的法術費用減[1][A]，最低降至[1]。"
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 你的法術費用減[1][A]，最低降至[1]。"
   },
   "clairvoyance": {
     "en": "Clairvoyance",
@@ -5050,7 +5062,7 @@
     "en": "Covert Informant",
     "name": "",
     "en_text": "[empower][3] ([3]: Empower me. Use only if not Empowered.)\n[empowered] When I move, draw 1.",
-    "text": "[賦能][3] ([3]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 當我移動，抽1張卡牌。"
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 當我移動，抽1張卡牌。"
   },
   "patched porobot": {
     "en": "Patched Porobot",
@@ -5080,7 +5092,7 @@
     "en": "Hextech Formula",
     "name": "",
     "en_text": "This enters exhausted.\n[Tap]: Empower another gear. (It becomes Empowered if it's not already.)",
-    "text": "此牌進場時為休眠狀態。\n[E]：使另1件裝備[獲得賦能]。(若其尚未[獲得賦能]，其成為[獲得賦能]。)"
+    "text": "此牌進場時為休眠狀態。\n[E]：使另1件裝備獲得賦能。(若其尚未獲得賦能，其獲得賦能。)"
   },
   "nasus, guardian of knowledge": {
     "en": "Nasus, Guardian of Knowledge",
@@ -5122,13 +5134,13 @@
     "en": "Mel, Newly Awakened",
     "name": "",
     "en_text": "When you play me, draw 1.\n[Empower][3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered] Your spells and abilities can't be countered. If a spell or ability you control would give -[might] to a unit it chooses, it gives an additional -1[might].",
-    "text": "當你打出我，抽1張卡牌。\n[賦能][3] ([3]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 你的法術和技能無法被反制。若你控制的1個法術或技能將給予其所選單位-[M]，額外給予-1[M]。"
+    "text": "當你打出我，抽1張卡牌。\n[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 你的法術和技能無法被反制。若你控制的1個法術或技能將給予其所選單位-[M]，額外給予-1[M]。"
   },
   "brutal hunter": {
     "en": "Brutal Hunter",
     "name": "",
     "en_text": "[Empower] [3] ([3]: Empower me. Use only if not Empowered.)\n[Empowered] I have +2 [Might] and [Ganking]. (I can move from battlefield to battlefield.)",
-    "text": "[賦能][3] ([3]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+2[M]和[遊走]。(我能夠在戰場之間移動)"
+    "text": "[賦能][3] ([3]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+2[M]和[遊走]。(我能夠在戰場之間移動)"
   },
   "fretful feline": {
     "en": "Fretful Feline",
@@ -5146,19 +5158,21 @@
     "en": "Jagged Cutlass",
     "name": "",
     "en_text": "Equip [Body] ([Body]: Attach this to a unit you control.)",
-    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)",
+    "effect": "我無法被敵方法術和技能移動。",
+    "bonus": 2
   },
   "legion marauder": {
     "en": "Legion Marauder",
     "name": "",
     "en_text": "[empower] — [1] or [body] (Pay either cost: Empower me. Use only if not Empowered.)\n[empowered] I have +1[might].",
-    "text": "[賦能]－[1]或[Body] (支付任一費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+1[M]。"
+    "text": "[賦能]－[1]或[Body] (支付任一費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+1[M]。"
   },
   "platewyrm egg": {
     "en": "Platewyrm Egg",
     "name": "",
     "en_text": "This enters exhausted.\n[Empower] - [1] , [tap] (Pay the cost: Empower this. Use only if not Empowered.)\n[Reaction] [tap] : [add] [1] .  If this is [Empowered] , [add] [2] instead.",
-    "text": "此牌進場時為休眠狀態。\n[賦能]－[1]，[E] (支付費用：使此牌[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[反應][E]：[增添][1]。若此牌為[獲得賦能]，改為[增添][2]。"
+    "text": "此牌進場時為休眠狀態。\n[賦能]－[1]，[E] (支付費用：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n[反應][E]：[增添][1]。若此牌為[獲得賦能]，改為[增添][2]。"
   },
   "repair specialist": {
     "en": "Repair Specialist",
@@ -5170,19 +5184,19 @@
     "en": "Tools of Empire",
     "name": "",
     "en_text": "[empower][2] ([2]: Empower this. Use only if not Empowered.)\n[tap]: Give a unit +2[might] this turn. If this is [empowered], give that unit +4[might] this turn instead.",
-    "text": "[賦能][2] ([2]：使此牌[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[E]：本回合給予1個單位+2[M]。若此牌為[獲得賦能]，改為本回合給予該單位+4[M]。"
+    "text": "[賦能][2] ([2]：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n[E]：本回合給予1個單位+2[M]。若此牌為[獲得賦能]，改為本回合給予該單位+4[M]。"
   },
   "baccai witherclaw": {
     "en": "Baccai Witherclaw",
     "name": "",
     "en_text": "[Empower] [1] [rune] [rune] ([1] [rune] [rune] : Empower me. Use only if not Empowered.)\n[Empowered] I have +2 [might] .\n[Empowered] [deathknell] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][A][A] ([1][A][A]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+2[M]。\n[獲得賦能] [喪鐘]召喚2枚休眠狀態的符文。(當我在[獲得賦能]時陣亡，獲得此效果。)"
+    "text": "[賦能][1][A][A] ([1][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+2[M]。\n[獲得賦能] [喪鐘]召喚2枚休眠狀態的符文。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "dame the despoiler": {
     "en": "Dame the Despoiler",
     "name": "",
     "en_text": "[Empower][5][Body] ([5][Body]: Empower me. Use only if not Empowered.)\n[Empowered] When I attack or defend, choose a unit here. Increase my Might to its Might this turn, then give me +1 [Might] this turn.",
-    "text": "[賦能][5][Body] ([5][Body]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 當我進攻或防守，選擇此處1個單位。本回合將我的戰力提高至與其戰力相同，然後本回合給予我+1[M]。"
+    "text": "[賦能][5][Body] ([5][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 當我進攻或防守，選擇此處1個單位。本回合將我的戰力提高至與其戰力相同，然後本回合給予我+1[M]。"
   },
   "noxian demolitionist": {
     "en": "Noxian Demolitionist",
@@ -5200,7 +5214,7 @@
     "en": "Profiteer",
     "name": "",
     "en_text": "When you play me, you may disempower something you control to empower a legend, unit, or gear.",
-    "text": "當你打出我，你可以解除你控制的1個事物的[獲得賦能]，使1名傳奇、單位或裝備[獲得賦能]。"
+    "text": "當你打出我，你可以解除你控制的1個事物的獲得賦能，使1名傳奇、單位或裝備獲得賦能。"
   },
   "rampage": {
     "en": "Rampage",
@@ -5212,7 +5226,7 @@
     "en": "Ambessa, The Wolf",
     "name": "",
     "en_text": "[Empower][3][Body] ([3][body]: Empower me. Use only if not Empowered.)\n[Empowered] I have +3 [Might] and can't be dealt damage unless I'm in combat.",
-    "text": "[賦能][3][Body] ([3][Body]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+3[M]，且除非我處於戰鬥中，否則無法受到傷害。"
+    "text": "[賦能][3][Body] ([3][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+3[M]，且除非我處於戰鬥中，否則無法受到傷害。"
   },
   "decree of strength": {
     "en": "Decree of Strength",
@@ -5224,13 +5238,13 @@
     "en": "Gangplank, Naval",
     "name": "",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗩𝗲𝗻𝗱𝗲𝘁𝘁𝗮 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Empower] [body][body] ([body][body]: Empower me. Use only if not Empowered.)\n[Empowered] If a spell or ability that chooses me would stun me, give me -[Might], or return me to hand, give me +3 [Might] this turn instead.",
-    "text": "[賦能][Body][Body] ([Body][Body]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 若選擇我的法術或技能將使我[暈眩]、給予我-[M]或將我返回手牌，改為本回合給予我+3[M]。"
+    "text": "[賦能][Body][Body] ([Body][Body]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 若選擇我的法術或技能將使我[暈眩]、給予我-[M]或將我返回手牌，改為本回合給予我+3[M]。"
   },
   "hextech disc": {
     "en": "Hextech Disc",
     "name": "",
     "en_text": "[Empower] - [Tap] (Pay the cost: Empower this. Use only if not Empowered.)\nDisempower this, [1], [Tap]: Play a 3[Might] Mech unit token to your base.",
-    "text": "[賦能]－[E] (支付費用：使此牌[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n解除此牌的[賦能]，[1]，[E]：在你的基地打出1名3[M]“機甲兵”單位衍生物。"
+    "text": "[賦能]－[E] (支付費用：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n解除此牌的賦能，[1]，[E]：在你的基地打出1名3[M]“機甲兵”單位衍生物。"
   },
   "jayce, hammer in hand": {
     "en": "Jayce, Hammer in Hand",
@@ -5242,7 +5256,7 @@
     "en": "Wild Claw",
     "name": "",
     "en_text": "Look at the top 5 cards of your Main Deck. You may banish a unit or gear from among them and play it, reducing its Energy cost by [5]. Recycle the rest. Then you may do this: Empower it.\n(It becomes Empowered if it's not already.)",
-    "text": "查看你的主牌堆最上方5張卡牌。你可以放逐其中1個單位或裝備並打出它，其能量費用減[5]。回收其餘卡牌。接著你可以執行此效果：使其[獲得賦能]。\n(若其尚未[獲得賦能]，其成為[獲得賦能]。)"
+    "text": "查看你的主牌堆最上方5張卡牌。你可以放逐其中1個單位或裝備並打出它，其能量費用減[5]。回收其餘卡牌。接著你可以執行此效果：使其獲得賦能。\n(若其尚未獲得賦能，其獲得賦能。)"
   },
   "cataclysmic duel": {
     "en": "Cataclysmic Duel",
@@ -5260,13 +5274,13 @@
     "en": "Renekton, Brute",
     "name": "",
     "en_text": "[1]: Give me +1 [Might] this turn.\nWhen my Might becomes 10 or more, empower me.\n[Empower] I have [Deflect] and [Ganking].",
-    "text": "[1]：本回合給予我+1[M]。\n當我的戰力成為10以上，使我[獲得賦能]。\n[賦能] 我獲得[法盾]和[遊走]。"
+    "text": "[1]：本回合給予我+1[M]。\n當我的戰力成為10以上，使我獲得賦能。\n[賦能] 我獲得[法盾]和[遊走]。"
   },
   "kinkou lifeblade": {
     "en": "Kinkou Lifeblade",
     "name": "",
     "en_text": "[Empower][2] ([2]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 [Might] and [Ganking]. (I can move from battlefield to battlefield.)",
-    "text": "[賦能][2] ([2]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能]> 我獲得+1[M]和[遊走]。(我能夠在戰場之間移動)"
+    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能]> 我獲得+1[M]和[遊走]。(我能夠在戰場之間移動)"
   },
   "mask mother": {
     "en": "Mask Mother",
@@ -5302,7 +5316,7 @@
     "en": "Tornado Warrior",
     "name": "",
     "en_text": "[hidden] (Hide now for [rune] to react with later for [0].)\nWhen you play me from face down, you may empower something here. Disempower it at end of turn.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n當你從面朝下狀態打出我，你可以使此處1個事物[獲得賦能]。於回合結束時解除其[獲得賦能]。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n當你從面朝下狀態打出我，你可以使此處1個事物獲得賦能。於回合結束時解除其獲得賦能。"
   },
   "up from the deep": {
     "en": "Up from the Deep",
@@ -5332,7 +5346,7 @@
     "en": "Tail-Cloaked Matriarch",
     "name": "",
     "en_text": "[Empower][2][Chaos] ([2][Chaos]: Empower me, Use only if not Empowered.)\nWhen I become [Empowered], you may choose a unit in your trash with Energy cost no more than [3] and Power cost no more than [Rune]. Play it to your base, ignoring its cost.",
-    "text": "[賦能][2][Chaos] ([2][Chaos]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n當我成為[獲得賦能]，你可以選擇你棄牌堆中1個能量費用不高於[3]且符能費用不高於[A]的單位。無視費用，將其打到你的基地。"
+    "text": "[賦能][2][Chaos] ([2][Chaos]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，你可以選擇你棄牌堆中1個能量費用不高於[3]且符能費用不高於[A]的單位。無視費用，將其打到你的基地。"
   },
   "twilight step": {
     "en": "Twilight Step",
@@ -5368,7 +5382,7 @@
     "en": "Mel, Defiant Soul",
     "name": "",
     "en_text": "[Empower] - Discard a spell (Pay the cost: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], banish an enemy unit at a battlefield with 3[Might] or less.",
-    "text": "[賦能]－棄置1張法術(支付費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n當我成為[獲得賦能]，放逐一處戰場上戰力為3以下的1個敵方單位。"
+    "text": "[賦能]－棄置1張法術(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，放逐一處戰場上戰力為3以下的1個敵方單位。"
   },
   "minah swiftfoot": {
     "en": "Minah Swiftfoot",
@@ -5392,7 +5406,7 @@
     "en": "Kharox",
     "name": "",
     "en_text": "[Empower][6][Chaos][Chaos] ([6][Chaos][Chaos]: Empower me, Use only if not Empowered.)\nWhen I become [Empowered], choose an opponent. They [Burn 3]. Then you may do this:\nChoose a unit in their trash and play it, ignoring its cost. (To Burn 3, they put the top 3 cards of their Main Deck into their trash.)",
-    "text": "[賦能][6][Chaos][Chaos] ([6][Chaos][Chaos]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n當我成為[獲得賦能]，選擇一位對手。其[燃燒 3]。接著你可以執行此效果：\n選擇其棄牌堆中的1個單位，無視費用將其打出。(進行[燃燒 3]：其將其主牌堆最上方3張卡牌放入棄牌堆。)"
+    "text": "[賦能][6][Chaos][Chaos] ([6][Chaos][Chaos]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，選擇一位對手。其[燃燒 3]。接著你可以執行此效果：\n選擇其棄牌堆中的1個單位，無視費用將其打出。(進行[燃燒 3]：其將其主牌堆最上方3張卡牌放入棄牌堆。)"
   },
   "ocean drake": {
     "en": "Ocean Drake",
@@ -5440,7 +5454,7 @@
     "en": "Solari Sunhawk",
     "name": "",
     "en_text": "[Empower] [2] ( [2] : Empower me. Use only if not Empowered.)\n[Empowered] I have + 1 [might] and [deflect 2] . (Opponents must pay [rune] [rune] to choose me with a spell or ability.)",
-    "text": "[賦能][2] ([2]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+1[M]和[法盾 2]。(對手必須支付[A][A]才能選擇我為法術或技能的目標)"
+    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+1[M]和[法盾 2]。(對手必須支付[A][A]才能選擇我為法術或技能的目標)"
   },
   "soulspinner": {
     "en": "Soulspinner",
@@ -5452,7 +5466,7 @@
     "en": "Escaped Grayback",
     "name": "",
     "en_text": "[Empower] - Kill a friendly unit (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered] I have +2 [Might]",
-    "text": "[賦能]－擊殺1個友方單位(支付費用：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 我獲得+2[M]。"
+    "text": "[賦能]－擊殺1個友方單位(支付費用：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 我獲得+2[M]。"
   },
   "hungry wolf": {
     "en": "Hungry Wolf",
@@ -5470,13 +5484,13 @@
     "en": "Lacerate",
     "name": "",
     "en_text": "Choose a unit. If it's [Empowered], disempower it. Then kill it if it has 3 [Might] or less.\n[Flow][4][Order][Order] (You may play this from your trash for its FLow cost. Then banish it.)",
-    "text": "選擇1個單位。若其為[獲得賦能]，解除其[獲得賦能]。接著若其戰力為3以下，將其擊殺。\n[風湧][4][Order][Order] (你可以支付其[風湧]費用，從你的棄牌堆打出此牌，然後將其放逐。)"
+    "text": "選擇1個單位。若其為[獲得賦能]，解除其獲得賦能。接著若其戰力為3以下，將其擊殺。\n[風湧][4][Order][Order] (你可以支付其[風湧]費用，從你的棄牌堆打出此牌，然後將其放逐。)"
   },
   "noxian emissary": {
     "en": "Noxian Emissary",
     "name": "",
     "en_text": "[Empower][1][Order]([1][Order]: Empower me. Use only if not Empowered.)\n[Empowered][Deathknell] Play two 1 [Might] Recruit unit tokens to your base. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][Order] ([1][Order]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] [喪鐘]在你的基地打出2名1[M]“侍從”單位衍生物。(當我在[獲得賦能]時陣亡，獲得此效果。)"
+    "text": "[賦能][1][Order] ([1][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] [喪鐘]在你的基地打出2名1[M]“侍從”單位衍生物。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "sacred protector": {
     "en": "Sacred Protector",
@@ -5488,7 +5502,7 @@
     "en": "Aurok General",
     "name": "",
     "en_text": "[empower][3][order] ([3][order]: Empower me. Use only if not Empowered.)\n[empowered] Your units that are [empowered] have +2[might] (including me).",
-    "text": "[賦能][3][Order] ([3][Order]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能] 你處於[獲得賦能]的單位(包含我)獲得+2[M]。"
+    "text": "[賦能][3][Order] ([3][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 你處於[獲得賦能]的單位(包含我)獲得+2[M]。"
   },
   "decree of unity": {
     "en": "Decree of Unity",
@@ -5506,13 +5520,13 @@
     "en": "Glowstone",
     "name": "",
     "en_text": "[Empower][Rune][Rune] ([Rune][Rune]: Empower me, Use only if not Empowered.)\nDisempower this, [Tap]: Choose a player. They gain control of this and recall it. (Send it to their base.)\nAt the end of your turn, kill this and deal 5 to all units you control.",
-    "text": "[賦能][A][A] ([A][A]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n解除此牌的[賦能]，[E]：選擇1位玩家。其獲得此牌的控制權並將其召回。(將其送至其基地)\n在你的回合結束時，擊殺此牌並對你控制的所有單位造成5點傷害。"
+    "text": "[賦能][A][A] ([A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n解除此牌的賦能，[E]：選擇1位玩家。其獲得此牌的控制權並將其召回。(將其送至其基地)\n在你的回合結束時，擊殺此牌並對你控制的所有單位造成5點傷害。"
   },
   "kayle, justified": {
     "en": "Kayle, Justified",
     "name": "",
     "en_text": "[Empower] [3] ([3]: Empower me.)\nI can be [Empowered] up to three times.\nI have +2 [Might] for each time I'm [Empowered].\nWhile I'm [Empowered] three times, I have [Deflect 3] and [Ganking].",
-    "text": "[賦能][3] ([3]：使我[獲得賦能]。)\n我最多可以[獲得賦能]三次。\n我每[獲得賦能]一次，獲得+2[M]。\n當我已[獲得賦能]三次，我獲得[法盾 3]和[遊走]。"
+    "text": "[賦能][3] ([3]：使我獲得賦能。)\n我最多可以[獲得賦能]三次。\n我每[獲得賦能]一次，獲得+2[M]。\n當我已[獲得賦能]三次，我獲得[法盾 3]和[遊走]。"
   },
   "kennen, keeper of balance": {
     "en": "Kennen, Keeper of Balance",
@@ -5524,13 +5538,15 @@
     "en": "Ambessa, Respected and Feared",
     "name": "",
     "en_text": "[Empower][1][Order][Order]  ([1][Order][Order]: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Assault 2]. (+2 [Might] while I'm an attacker.)\n[Empowered][>] When I attack, kill an enemy unit here with less Might than me.",
-    "text": "[賦能][1][Order][Order] ([1][Order][Order]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[獲得賦能]> 我獲得[強襲 2]。(我為進攻方時+2[M])\n[獲得賦能]> 當我進攻，擊殺此處1個戰力低於我的敵方單位。"
+    "text": "[賦能][1][Order][Order] ([1][Order][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能]> 我獲得[強襲 2]。(我為進攻方時+2[M])\n[獲得賦能]> 當我進攻，擊殺此處1個戰力低於我的敵方單位。"
   },
   "shady spectacles": {
     "en": "Shady Spectacles",
     "name": "",
     "en_text": "[Equip][1][Order] ([1][Order]: Attach this to a unit you control.)\nAs this is attached to a unit, choose another friendly unit. The equipped unit becomes a copy of that unit for as long as this is attached to it.",
-    "text": "[裝配][1][Order] ([1][Order]：將此牌附加到1個由你控制的單位上)\n當此牌附加到1個單位上，選擇另1個友方單位。在此牌附加期間，被裝配的單位成為該單位的複製品。"
+    "text": "[裝配][1][Order] ([1][Order]：將此牌附加到1個由你控制的單位上)\n當此牌附加到1個單位上，選擇另1個友方單位。在此牌附加期間，被裝配的單位成為該單位的複製品。",
+    "effect": "(我是所選單位的複製品。)",
+    "bonus": 0
   },
   "shen, leader of the kinkou order": {
     "en": "Shen, Leader of the Kinkou Order",
@@ -5542,7 +5558,7 @@
     "en": "Akali, Rogue Assassin",
     "name": "「隻影刺客」阿卡莉",
     "en_text": "[Empower][3][Rune] ([3][Rune]: Empower me. Use only if not Empowered.)\n[Action] [Tap]: If it's your turn, move a friendly unit in a showdown to base and if I'm [empowered] ready it.",
-    "text": "[賦能][3][A] ([3][A]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[行動][E]：若現在是你的回合，將法術對決中的1個友方單位移至基地，若我為[獲得賦能]，活化該單位。"
+    "text": "[賦能][3][A] ([3][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[行動][E]：若現在是你的回合，將法術對決中的1個友方單位移至基地，若我為[獲得賦能]，活化該單位。"
   },
   "shuriken flip": {
     "en": "Shuriken Flip",
@@ -5566,7 +5582,7 @@
     "en": "Zed, Master of Shadows",
     "name": "「影忍至尊」劫",
     "en_text": "When you banish a card you own, empower me. \n(I become Empowered if I'm not already.)\n[action] Disempower me, [tap]: Discard 1, then draw 1.",
-    "text": "當你放逐你擁有的1張卡牌，使我[獲得賦能]。\n(若我尚未[獲得賦能]，我成為[獲得賦能]。)\n[行動]解除我的[賦能]，[E]：棄置1張卡牌，然後抽1張卡牌。"
+    "text": "當你放逐你擁有的1張卡牌，使我獲得賦能。\n(若我尚未獲得賦能，我獲得賦能。)\n[行動]解除我的賦能，[E]：棄置1張卡牌，然後抽1張卡牌。"
   },
   "death mark": {
     "en": "Death Mark",
@@ -5602,7 +5618,7 @@
     "en": "Jayce, Defender of Tomorrow",
     "name": "「明日守護者」杰西",
     "en_text": "[Empower][2][Rune][Rune] ([2][Rune][Rune]: Empower me. Use only if not Empowered.)\n[1], [Tap]: Ready a gear.\n[Empowered] [1], [Tap]: Ready 2 gear.",
-    "text": "[賦能][2][A][A] ([2][A][A]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能] [1]，[E]：活化2件裝備。"
+    "text": "[賦能][2][A][A] ([2][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能] [1]，[E]：活化2件裝備。"
   },
   "acceleration gate": {
     "en": "Acceleration Gate",
@@ -5614,7 +5630,7 @@
     "en": "Mel, Soul's Reflection",
     "name": "「映魂密使」梅爾",
     "en_text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, [Tap]: Give a unit at a battlefield -2 [Might] this turn.",
-    "text": "當你使其他事物[獲得賦能]，使我[獲得賦能]。(若我尚未[獲得賦能]，我成為[獲得賦能]。)\n解除我的[賦能]，[E]：本回合給予一處戰場上的1個單位-2[M]。"
+    "text": "當你使其他事物獲得賦能，使我獲得賦能。(若我尚未獲得賦能，我獲得賦能。)\n解除我的賦能，[E]：本回合給予一處戰場上的1個單位-2[M]。"
   },
   "rebuttal": {
     "en": "Rebuttal",
@@ -5626,7 +5642,7 @@
     "en": "Ambessa, Matriarch of War",
     "name": "「鐵血狼母」安比薩",
     "en_text": "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, [Rune], [Tap]: Ready a unit.",
-    "text": "當你使其他事物[獲得賦能]，使我[獲得賦能]。(若我尚未[獲得賦能]，我成為[獲得賦能]。)\n解除我的[賦能]，[A]，[E]：活化1個單位。"
+    "text": "當你使其他事物獲得賦能，使我獲得賦能。(若我尚未獲得賦能，我獲得賦能。)\n解除我的賦能，[A]，[E]：活化1個單位。"
   },
   "public execution": {
     "en": "Public Execution",
@@ -5638,7 +5654,7 @@
     "en": "Kennen, Heart of the Tempest",
     "name": "「狂暴之心」凱能",
     "en_text": "When you play a card from anywhere other than your hand, empower me.\n[Action] Disempower me, [Tap]: Give a unit [Assault 2] this turn. (+2 while it's an attacker.)",
-    "text": "當你從手牌以外的任何地方打出1張卡牌，使我[獲得賦能]。\n[行動]解除我的[賦能]，[E]：本回合給予1個單位[強襲 2]。(其為進攻方時+2[M])"
+    "text": "當你從手牌以外的任何地方打出1張卡牌，使我獲得賦能。\n[行動]解除我的賦能，[E]：本回合給予1個單位[強襲 2]。(其為進攻方時+2[M])"
   },
   "lightning rush": {
     "en": "Lightning Rush",
@@ -6130,7 +6146,9 @@
     "en": "Nazuman Ntofo",
     "name": "",
     "en_text": "[equip 1] ([1] : Attach this to a unit you control.)",
-    "text": "[裝配 1] ([1]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配 1] ([1]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[堅守 2](我為防守方時+2[M])",
+    "bonus": 0
   },
   "overloaded traveler": {
     "en": "Overloaded Traveler",
@@ -6442,7 +6460,9 @@
     "en": "Protector's Shield",
     "name": "",
     "en_text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] [1] ([1]: Attach this to a unit you control.)",
-    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到1個由你控制的單位上)\n[裝配][1] ([1]：將此牌附加到1個由你控制的單位上)"
+    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到1個由你控制的單位上)\n[裝配][1] ([1]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[坦克](戰鬥傷害必須優先分配給我)",
+    "bonus": 1
   },
   "burn away": {
     "en": "Burn Away",
@@ -6538,7 +6558,7 @@
     "en": "Ekko, Boy Who Shattered Time",
     "name": "「時空少年」艾克",
     "en_text": "[Empower] – [1], [Tap] (Use only if not Empowered.)\nDisempower me, [Tap]: Reduce the cost of the next unit you play this turn by [2] [Rune] and give it \"Kill me at end of turn.\"",
-    "text": "[賦能]－[1]，[E] (僅在尚未[獲得賦能]時可使用。)\n解除我的[賦能]，[E]：本回合你打出的下一個單位費用減[2][A]，並給予其“在回合結束時擊殺我”。"
+    "text": "[賦能]－[1]，[E] (僅在尚未獲得賦能時可使用。)\n解除我的賦能，[E]：本回合你打出的下一個單位費用減[2][A]，並給予其“在回合結束時擊殺我”。"
   },
   "chronobreak": {
     "en": "Chronobreak",
@@ -8296,13 +8316,13 @@
     "en": "Lillia - Fae Fawn",
     "name": "",
     "en_text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)When I move from a location, play a 3 :rb_might: Sprite unit token with [Temporary] there. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
+    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一名帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
   },
   "lillia - fae fawn (alternate art)": {
     "en": "Lillia - Fae Fawn (Alternate Art)",
     "name": "",
     "en_text": "[Accelerate]When I move from a location, play a 3 :rb_might: Sprite unit token with [Temporary] there.",
-    "text": "[加速]\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”。"
+    "text": "[加速]\n當我從1個地點移動，在該處打出一名帶有[瞬息]的3[M]“精靈”。"
   },
   "zilean - time mage": {
     "en": "Zilean - Time Mage",
@@ -8392,13 +8412,13 @@
     "en": "Kha'Zix - Evolving Hunter",
     "name": "",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)When I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
-    "text": "[狩獵 1](當我征服或據守，獲得1點經驗)\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
   },
   "kha'zix - evolving hunter (alternate art)": {
     "en": "Kha'Zix - Evolving Hunter (Alternate Art)",
     "name": "",
     "en_text": "[Hunt]When I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
-    "text": "[狩獵 1]\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[狩獵]\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
   },
   "rengar - trophy hunter": {
     "en": "Rengar - Trophy Hunter",
@@ -8572,7 +8592,7 @@
     "en": "Lillia - Bashful Bloom",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "master yi - wuju master": {
     "en": "Master Yi - Wuju Master",
@@ -8704,13 +8724,13 @@
     "en": "Lillia - Bashful Bloom (Signature)",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "lillia - bashful bloom (overnumbered)": {
     "en": "Lillia - Bashful Bloom (Overnumbered)",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]，[E]：打出一名活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
   },
   "master yi - wuju master (signature)": {
     "en": "Master Yi - Wuju Master (Signature)",
@@ -8824,7 +8844,7 @@
     "en": "Rogue Assassin",
     "name": "",
     "en_text": "[Empower] :rb_energy_3::rb_rune_rainbow: (:rb_energy_3::rb_rune_rainbow:: Empower this. Use only if not Empowered.)[Action][&gt;] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it.",
-    "text": "[賦能][3][A] ([3][A]：使此牌[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[行動][E]：若現在是你的回合，將法術對決中的1個友方單位移至基地，若我為[獲得賦能]，活化該單位。"
+    "text": "[賦能][3][A] ([3][A]：使此牌獲得賦能。僅在尚未獲得賦能時可使用。)\n[行動][E]：若現在是你的回合，將法術對決中的1個友方單位移至基地，若我為[獲得賦能]，活化該單位。"
   },
   "renekton - butcher of the sands": {
     "en": "Renekton - Butcher of the Sands",
@@ -8836,7 +8856,7 @@
     "en": "Master of Shadows",
     "name": "",
     "en_text": "When you banish a card you own, empower me. (I become Empowered if I'm not already.)[Action][&gt;] Disempower me, :rb_exhaust:: Discard 1, then draw 1.",
-    "text": "當你放逐你擁有的1張卡牌，使我[獲得賦能]。\n(若我尚未[獲得賦能]，我成為[獲得賦能]。)\n[行動]解除我的[賦能]，[E]：棄置1張卡牌，然後抽1張卡牌。"
+    "text": "當你放逐你擁有的1張卡牌，使我獲得賦能。\n(若我尚未獲得賦能，我獲得賦能。)\n[行動]解除我的賦能，[E]：棄置1張卡牌，然後抽1張卡牌。"
   },
   "nasus - curator of the sands": {
     "en": "Nasus - Curator of the Sands",
@@ -8854,25 +8874,25 @@
     "en": "Defender of Tomorrow",
     "name": "",
     "en_text": "[Empower] :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow: (:rb_energy_2::rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.):rb_energy_1:, :rb_exhaust:: Ready a gear.[Empowered][&gt;] :rb_energy_1:, :rb_exhaust:: Ready 2 gear.",
-    "text": "[賦能][2][A][A] ([2][A][A]：使我[獲得賦能]。僅在尚未[獲得賦能]時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能] [1]，[E]：活化2件裝備。"
+    "text": "[賦能][2][A][A] ([2][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[1]，[E]：活化1件裝備。\n[獲得賦能] [1]，[E]：活化2件裝備。"
   },
   "soul's reflection": {
     "en": "Soul's Reflection",
     "name": "",
     "en_text": "When you empower something else, empower me. (I become Empowered if I'm not already.)Disempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn.",
-    "text": "當你使其他事物[獲得賦能]，使我[獲得賦能]。(若我尚未[獲得賦能]，我成為[獲得賦能]。)\n解除我的[賦能]，[E]：本回合給予一處戰場上的1個單位-2[M]。"
+    "text": "當你使其他事物獲得賦能，使我獲得賦能。(若我尚未獲得賦能，我獲得賦能。)\n解除我的賦能，[E]：本回合給予一處戰場上的1個單位-2[M]。"
   },
   "matriarch of war": {
     "en": "Matriarch of War",
     "name": "",
     "en_text": "When you empower something else, empower me. (I become Empowered if I'm not already.)Disempower me, :rb_rune_rainbow:, :rb_exhaust:: Ready a unit.",
-    "text": "當你使其他事物[獲得賦能]，使我[獲得賦能]。(若我尚未[獲得賦能]，我成為[獲得賦能]。)\n解除我的[賦能]，[A]，[E]：活化1個單位。"
+    "text": "當你使其他事物獲得賦能，使我獲得賦能。(若我尚未獲得賦能，我獲得賦能。)\n解除我的賦能，[A]，[E]：活化1個單位。"
   },
   "yordle, kennen - heart of the tempest": {
     "en": "Yordle, Kennen - Heart of the Tempest",
     "name": "",
     "en_text": "When you play a card from anywhere other than your hand, empower me.[Action][&gt;] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)",
-    "text": "當你從手牌以外的任何地方打出1張卡牌，使我[獲得賦能]。\n[行動]解除我的[賦能]，[E]：本回合給予1個單位[強襲 2]。(其為進攻方時+2[M])"
+    "text": "當你從手牌以外的任何地方打出1張卡牌，使我獲得賦能。\n[行動]解除我的賦能，[E]：本回合給予1個單位[強襲 2]。(其為進攻方時+2[M])"
   },
   "gangplank, naval (overnumbered)": {
     "en": "Gangplank, Naval (Overnumbered)",
@@ -8908,7 +8928,7 @@
     "en": "Yordle, Kennen - Heart of the Tempest (Overnumbered)",
     "name": "",
     "en_text": "When you play a card from anywhere other than your hand, empower me.[Action][&gt;] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn.",
-    "text": "當你從手牌以外的任何地方打出1張卡牌，使我[獲得賦能]。\n[行動]解除我的[賦能]，[E]：本回合給予1個單位[強襲 2]。"
+    "text": "當你從手牌以外的任何地方打出1張卡牌，使我獲得賦能。\n[行動]解除我的賦能，[E]：本回合給予1個單位[強襲 2]。"
   },
   "ahri - alluring (launch exclusive)": {
     "en": "Ahri - Alluring (Launch Exclusive)",
