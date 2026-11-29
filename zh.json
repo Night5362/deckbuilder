@@ -3509,8 +3509,8 @@
   "scorchclaw": {
     "en": "Scorchclaw",
     "name": "",
-    "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3] I have +1 [Might] and enter ready. (While you have 3+ XP, get the effect.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3] 我獲得+1[M]並以活化狀態進場(當你擁有3點以上經驗，獲得此效果)。"
+    "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 [Might] and enter ready. (While you have 3+ XP, get the effect.)",
+    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3][>] 我獲得+1[M]並以活化狀態進場(當你擁有3點以上經驗，獲得此效果)。"
   },
   "square up": {
     "en": "Square Up",
@@ -3601,8 +3601,8 @@
   "combat experience": {
     "en": "Combat Experience",
     "name": "",
-    "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +1[Might] this turn.\n[Level 6] Give it +3[Might] this turn instead. (While you have 6+ XP, get this effect.)",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位+1[M]。\n[等級 6] 改為本回合給予其+3[M](當你擁有6點以上經驗，獲得此效果)。"
+    "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +1[Might] this turn.\n[Level 6][>] Give it +3[Might] this turn instead. (While you have 6+ XP, get this effect.)",
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位+1[M]。\n[等級 6][>] 改為本回合給予其+3[M](當你擁有6點以上經驗，獲得此效果)。"
   },
   "double trouble": {
     "en": "Double Trouble",
@@ -3643,22 +3643,22 @@
   "skyward strike": {
     "en": "Skyward Strike",
     "name": "",
-    "en_text": "Move an enemy unit.\n[Level 6] [Stun] an enemy unit. (While you have 6+ XP, get the effect. A stunned unit doesn't deal combat damage this turn.)",
-    "text": "移動1個敵方單位。\n[等級 6] 暈眩1個敵方單位(當你擁有6點以上經驗，獲得此效果。(該單位本回合不造成戰鬥傷害))。"
+    "en_text": "Move an enemy unit.\n[Level 6][>] [Stun] an enemy unit. (While you have 6+ XP, get the effect. A stunned unit doesn't deal combat damage this turn.)",
+    "text": "移動1個敵方單位。\n[等級 6][>] 暈眩1個敵方單位(當你擁有6點以上經驗，獲得此效果。(該單位本回合不造成戰鬥傷害))。"
   },
   "soul sword": {
     "en": "Soul Sword",
     "name": "",
     "en_text": "[Equip] [calm] ([calm] : Attach this to a unit you control.)",
     "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
-    "effect": "[等級 3] 我獲得額外+1[M](當你擁有3點以上經驗，獲得此效果)。",
+    "effect": "[等級 3][>] 我獲得額外+1[M](當你擁有3點以上經驗，獲得此效果)。",
     "bonus": 1
   },
   "wuju apprentice": {
     "en": "Wuju Apprentice",
     "name": "",
-    "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\n[Level 6] When you play me, draw 1. (While you have 6+ XP, get the effect.)",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6] 當你打出我，抽1張卡牌(當你擁有6點以上經驗，獲得此效果)。"
+    "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\n[Level 6][>] When you play me, draw 1. (While you have 6+ XP, get the effect.)",
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6][>] 當你打出我，抽1張卡牌(當你擁有6點以上經驗，獲得此效果)。"
   },
   "allay, eager admirer": {
     "en": "Allay, Eager Admirer",
@@ -3699,8 +3699,8 @@
   "mosstomper": {
     "en": "Mosstomper",
     "name": "",
-    "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3] I have +1[Might] and [Deflect]. (While you have 3+ XP, get the effect. Opponents must pay [Rune] to choose a [Deflect] unit with a spell or ability.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3] 我獲得+1[M]和[法盾](當你擁有3點以上經驗，獲得此效果。對手必須支付[A]才能選擇[法盾]單位為法術或技能的目標)。"
+    "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1[Might] and [Deflect]. (While you have 3+ XP, get the effect. Opponents must pay [Rune] to choose a [Deflect] unit with a spell or ability.)",
+    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3][>] 我獲得+1[M]和[法盾](當你擁有3點以上經驗，獲得此效果。對手必須支付[A]才能選擇[法盾]單位為法術或技能的目標)。"
   },
   "trevor snoozebottom": {
     "en": "Trevor Snoozebottom",
@@ -3711,8 +3711,8 @@
   "honeyfruit": {
     "en": "Honeyfruit",
     "name": "",
-    "en_text": "This enters exhausted.\n[Reaction] [Tap]: [Add] [Rune]. (Abilities that add resources can't be reacted to.)\n[Level 6] [Reaction] [Tap]: [Add] [1][Rune]. (Use this ability only while you have 6+ XP.)",
-    "text": "我進場時為休眠狀態。\n[反應][E]：[增添][A]。(增添資源的技能無法成為反應目標)\n[等級 6] [反應][E]：[增添][1][A]。(僅在你擁有6點以上經驗時可使用此技能)"
+    "en_text": "This enters exhausted.\n[Reaction] [Tap]: [Add] [Rune]. (Abilities that add resources can't be reacted to.)\n[Level 6][>] [Reaction] [Tap]: [Add] [1][Rune]. (Use this ability only while you have 6+ XP.)",
+    "text": "我進場時為休眠狀態。\n[反應][E]：[增添][A]。(增添資源的技能無法成為反應目標)\n[等級 6][>] [反應][E]：[增添][1][A]。(僅在你擁有6點以上經驗時可使用此技能)"
   },
   "iascylla": {
     "en": "Iascylla",
@@ -3771,8 +3771,8 @@
   "master yi, unstoppable": {
     "en": "Master Yi, Unstoppable",
     "name": "",
-    "en_text": "[Level 3] I cost [2] [calm] less. (While you have 3+ XP, get the effect.)\n[Level 6] I cost [4] [calm] [calm] less instead.\n[Level 11] I cost [6] [calm] [calm] [calm] less instead.\n[Level 16] I can't be chosen by enemy spells and abilities.",
-    "text": "[等級 3] 我的費用減[2][Calm](當你擁有3點以上經驗，獲得此效果)。\n[等級 6] 改為我的費用減[4][Calm][Calm]。\n[等級 11] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16] 我無法被敵方法術和技能選擇。"
+    "en_text": "[Level 3][>] I cost [2] [calm] less. (While you have 3+ XP, get the effect.)\n[Level 6][>] I cost [4] [calm] [calm] less instead.\n[Level 11][>] I cost [6] [calm] [calm] [calm] less instead.\n[Level 16][>] I can't be chosen by enemy spells and abilities.",
+    "text": "[等級 3][>] 我的費用減[2][Calm](當你擁有3點以上經驗，獲得此效果)。\n[等級 6][>] 改為我的費用減[4][Calm][Calm]。\n[等級 11][>] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16][>] 我無法被敵方法術和技能選擇。"
   },
   "vilemaw": {
     "en": "Vilemaw",
@@ -3867,8 +3867,8 @@
   "gustwalker": {
     "en": "Gustwalker",
     "name": "",
-    "en_text": "[Hunt 2] (When i conquer or hold, gain 2 XP.)\n[Level 3] I have +1 [might] and [ganking] . (While you have 3+ XP, get the effect. A [ganking] unit can move from battlefield to battlefield.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3] 我獲得+1[M]和[遊走](當你擁有3點以上經驗，獲得此效果。[遊走]單位能夠在戰場之間移動)。"
+    "en_text": "[Hunt 2] (When i conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 [might] and [ganking] . (While you have 3+ XP, get the effect. A [ganking] unit can move from battlefield to battlefield.)",
+    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3][>] 我獲得+1[M]和[遊走](當你擁有3點以上經驗，獲得此效果。[遊走]單位能夠在戰場之間移動)。"
   },
   "petal pixie": {
     "en": "Petal Pixie",
@@ -3963,8 +3963,8 @@
   "concentrate": {
     "en": "Concentrate",
     "name": "",
-    "en_text": "Draw 2.\n[Level 6] this costs [2] less. (While you have 6+ XP, get the effect.)\n[Level 11] this costs [4] less instead.",
-    "text": "抽2張卡牌。\n[等級 6] 此牌費用減[2](當你擁有6點以上經驗，獲得此效果)。\n[等級 11] 改為此牌費用減[4]。"
+    "en_text": "Draw 2.\n[Level 6][>] this costs [2] less. (While you have 6+ XP, get the effect.)\n[Level 11][>] this costs [4] less instead.",
+    "text": "抽2張卡牌。\n[等級 6][>] 此牌費用減[2](當你擁有6點以上經驗，獲得此效果)。\n[等級 11][>] 改為此牌費用減[4]。"
   },
   "demacian diplomat": {
     "en": "Demacian Diplomat",
@@ -3975,8 +3975,8 @@
   "gemhand hunter": {
     "en": "Gemhand Hunter",
     "name": "",
-    "en_text": "[Hunt] (When i conquer or hold, gain 1 XP.)\n[Level 6] I have +1 [might] . (While you have 6+ XP, get the effect.)",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6] 我獲得+1[M](當你擁有6點以上經驗，獲得此效果)。"
+    "en_text": "[Hunt] (When i conquer or hold, gain 1 XP.)\n[Level 6][>] I have +1 [might] . (While you have 6+ XP, get the effect.)",
+    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6][>] 我獲得+1[M](當你擁有6點以上經驗，獲得此效果)。"
   },
   "grim resolve": {
     "en": "Grim Resolve",
@@ -4001,8 +4001,8 @@
   "targonian visionary": {
     "en": "Targonian Visionary",
     "name": "",
-    "en_text": "[Level 11] I have +4[Might]. (While you have 11+ XP, get this effect.)",
-    "text": "[等級 11] 我獲得+4[M](當你擁有11點以上經驗，獲得此效果)。"
+    "en_text": "[Level 11][>] I have +4[Might]. (While you have 11+ XP, get this effect.)",
+    "text": "[等級 11][>] 我獲得+4[M](當你擁有11點以上經驗，獲得此效果)。"
   },
   "towering combatant": {
     "en": "Towering Combatant",
@@ -4091,8 +4091,8 @@
   "master yi, tempered": {
     "en": "Master Yi, Tempered",
     "name": "",
-    "en_text": "[Hunt 2] (When I conquer or hold. gain 2 XP.)\n[Level 6] I have [Deflect] and [Ganking]. (While you have 6+ XP, opponents must pay [Rune] to choose me with a spell or ability and I can move from battlefield to battlefield.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 6] 我獲得[法盾]和[遊走](當你擁有6點以上經驗，獲得此效果。對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
+    "en_text": "[Hunt 2] (When I conquer or hold. gain 2 XP.)\n[Level 6][>] I have [Deflect] and [Ganking]. (While you have 6+ XP, opponents must pay [Rune] to choose me with a spell or ability and I can move from battlefield to battlefield.)",
+    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 6][>] 我獲得[法盾]和[遊走](當你擁有6點以上經驗，獲得此效果。對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
   },
   "nidalee, cat form": {
     "en": "Nidalee, Cat Form",
@@ -4319,8 +4319,8 @@
   "bandle soldier": {
     "en": "Bandle Soldier",
     "name": "",
-    "en_text": "[Level 3] I enter ready. (While you have 3+ XP, get the effect.)",
-    "text": "[等級 3] 我進場時為活化狀態。(當你擁有3點以上經驗，獲得此效果)"
+    "en_text": "[Level 3][>] I enter ready. (While you have 3+ XP, get the effect.)",
+    "text": "[等級 3][>] 我進場時為活化狀態。(當你擁有3點以上經驗，獲得此效果)"
   },
   "black rose dignitary": {
     "en": "Black Rose Dignitary",
@@ -4561,8 +4561,8 @@
   "master yi, wuju master": {
     "en": "Master Yi, Wuju Master",
     "name": "「無極劍聖」易大師",
-    "en_text": "[Level 6] Your units have +1 [Might]. (While you have 6+ XP, get the effect.)\n[Level 11] Your units enter ready.",
-    "text": "[等級 6] 你的單位獲得+1[M](當你擁有6點以上經驗，獲得此效果)。\n[等級 11] 你的單位進場時為活化狀態。"
+    "en_text": "[Level 6][>] Your units have +1 [Might]. (While you have 6+ XP, get the effect.)\n[Level 11][>] Your units enter ready.",
+    "text": "[等級 6][>] 你的單位獲得+1[M](當你擁有6點以上經驗，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "alpha strike": {
     "en": "Alpha Strike",
@@ -5215,8 +5215,8 @@
   "baccai witherclaw": {
     "en": "Baccai Witherclaw",
     "name": "",
-    "en_text": "[Empower] [1] [rune] [rune] ([1] [rune] [rune] : Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 [might] .\n[Empowered][>][deathknell] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][A][A] ([1][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+2[M]。\n[獲得賦能][>][喪鐘]召喚2枚休眠狀態的符文。(當我在獲得賦能時陣亡，獲得此效果。)"
+    "en_text": "[Empower] [1] [rune] [rune] ([1] [rune] [rune] : Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 [might] .\n[Empowered][>][deathknell][>] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
+    "text": "[賦能][1][A][A] ([1][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+2[M]。\n[獲得賦能][>][喪鐘][>] 召喚2枚休眠狀態的符文。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "dame the despoiler": {
     "en": "Dame the Despoiler",
@@ -5515,8 +5515,8 @@
   "noxian emissary": {
     "en": "Noxian Emissary",
     "name": "",
-    "en_text": "[Empower][1][Order]([1][Order]: Empower me. Use only if not Empowered.)\n[Empowered][>][Deathknell] Play two 1 [Might] Recruit unit tokens to your base. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][Order] ([1][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>][喪鐘]在你的基地打出2名1[M]“侍從”單位衍生物。(當我在獲得賦能時陣亡，獲得此效果。)"
+    "en_text": "[Empower][1][Order]([1][Order]: Empower me. Use only if not Empowered.)\n[Empowered][>][Deathknell][>] Play two 1 [Might] Recruit unit tokens to your base. (When I die while Empowered, get the effect.)",
+    "text": "[賦能][1][Order] ([1][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>][喪鐘][>] 在你的基地打出2名1[M]“侍從”單位衍生物。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "sacred protector": {
     "en": "Sacred Protector",
