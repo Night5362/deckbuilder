@@ -2047,7 +2047,9 @@
     "en": "Serrated Dirk",
     "name": "鋸齒匕首",
     "en_text": "[Equip][Fury] ([Fury]: Attach this to a unit you control.)",
-    "text": "[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[強襲 2](我為進攻方時+2[M])",
+    "bonus": 0
   },
   "void drone": {
     "en": "Void Drone",
@@ -2089,7 +2091,9 @@
     "en": "Recurve Bow",
     "name": "反曲弓",
     "en_text": "[Equip][Fury] ([Fury]: Attach this to a unit you control.)",
-    "text": "[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我進攻或防守，對此處的1個敵方單位造成2點傷害。",
+    "bonus": 0
   },
   "sudden storm": {
     "en": "Sudden Storm",
@@ -2125,7 +2129,8 @@
     "en": "Long Sword",
     "name": "長劍",
     "en_text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip][Fury]  ([Fury]: Attach this to a unit you control.)",
-    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到由你控制的1個單位上)\n[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)"
+    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到由你控制的1個單位上)\n[裝配][Fury]([Fury]：將此牌附加到1個由你控制的單位上)",
+    "bonus": 2
   },
   "piercing light": {
     "en": "Piercing Light",
@@ -2173,7 +2178,9 @@
     "en": "Skyfall of Areion",
     "name": "阿雷昂天降",
     "en_text": "[Equip][1][Fury] ([1][Fury]: Attach this to a unit you control.)",
-    "text": "[裝配][1][Fury]([1][Fury]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][1][Fury]([1][Fury]：將此牌附加到1個由你控制的單位上)",
+    "effect": "我的據守效果也是征服效果，反之亦然。",
+    "bonus": 2
   },
   "desert's call": {
     "en": "Desert's Call",
@@ -2191,7 +2198,9 @@
     "en": "Doran's Shield",
     "name": "多蘭之盾",
     "en_text": "[Equip][Calm]  ([Calm]: Attach this to a unit you control.)",
-    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[坦克](戰鬥傷害必須優先分配給我)",
+    "bonus": 1
   },
   "feral strength": {
     "en": "Feral Strength",
@@ -2245,7 +2254,9 @@
     "en": "Brutalizer",
     "name": "兇殘之柄",
     "en_text": "[Equip][Calm] ([Calm]: Attach this to a unit you control.)",
-    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
+    "effect": "如果此牌本回合附加到我身上，我額外+2[M]。",
+    "bonus": 1
   },
   "emperor's divide": {
     "en": "Emperor's Divide",
@@ -2299,7 +2310,9 @@
     "en": "Guardian Angel",
     "name": "守護天使",
     "en_text": "[Equip][Calm]  ([Calm]: Attach this to a unit you control.)",
-    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
+    "effect": "如果我會陣亡，改為擊殺守護天使。治療我，讓我休眠，並召回我。",
+    "bonus": 1
   },
   "heart of dark ice": {
     "en": "Heart of Dark Ice",
@@ -2329,7 +2342,8 @@
     "en": "Sterak's Gage",
     "name": "史特拉克手套",
     "en_text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip][Calm]  ([Calm]: Attach this to a unit you control.)",
-    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到由你控制的1個單位上)\n[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)"
+    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到由你控制的1個單位上)\n[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
+    "bonus": 3
   },
   "irelia, fervent": {
     "en": "Irelia, Fervent",
@@ -2347,7 +2361,8 @@
     "en": "Svellsongur",
     "name": "斯弗頌歌爾",
     "en_text": "[Equip][1][Calm]  ([1][Calm]: Attach this to a unit you control.)\nAs this is attached to a unit, copy that unit's text to this Equipment's effect text for as long as this is attached to it.",
-    "text": "[裝配][1][Calm]([1][Calm]：將此牌附加到1個由你控制的單位上)\n當此牌附加於1個單位上，將該單位的文字複製到此武裝的效果文字，並在此牌附加期間持續生效。"
+    "text": "[裝配][1][Calm]([1][Calm]：將此牌附加到1個由你控制的單位上)\n當此牌附加於1個單位上，將該單位的文字複製到此武裝的效果文字，並在此牌附加期間持續生效。",
+    "bonus": 0
   },
   "tianna crownguard": {
     "en": "Tianna Crownguard",
@@ -2377,7 +2392,9 @@
     "en": "Cloth Armor",
     "name": "布甲",
     "en_text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip][Mind] ([Mind]: Attach this to a unit you control.)",
-    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到1個由你控制的單位上)\n[裝配][Mind]([Mind]：將此牌附加到1個由你控制的單位上)"
+    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到1個由你控制的單位上)\n[裝配][Mind]([Mind]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[堅守 2](我為防守方時+2[M])",
+    "bonus": 0
   },
   "forecaster": {
     "en": "Forecaster",
@@ -2431,7 +2448,9 @@
     "en": "Experimental Hexplate",
     "name": "實驗型海克斯板甲",
     "en_text": "[EQUIP][Mind] ([Mind]: Attach this to a unit you control.)",
-    "text": "[裝配][Mind]([Mind]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Mind]([Mind]：將此牌附加到1個由你控制的單位上)",
+    "effect": "我是機甲。",
+    "bonus": 1
   },
   "pickpocket": {
     "en": "Pickpocket",
@@ -2509,7 +2528,9 @@
     "en": "World Atlas",
     "name": "世界地圖",
     "en_text": "[EQUIP][Mind] ([Mind]: Attach this to a unit you control.)",
-    "text": "[裝配][Mind]([Mind]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Mind]([Mind]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我據守一處戰場，打出2個休眠狀態的“黃金”裝備衍生物。",
+    "bonus": 2
   },
   "premonition": {
     "en": "Premonition",
@@ -2533,7 +2554,9 @@
     "en": "The Zero Drive",
     "name": "驅動－Z",
     "en_text": "[Equip][1][Mind] ([1][Mind]: Attach this to a unit you control.)\n[3][Mind], Banish this: Play all units banished with this, ignoring their costs. (Use only if unattached.)",
-    "text": "[裝配][1][Mind]([1][Mind]：將此牌附加到1個由你控制的單位上)\n[3][Mind]，放逐此牌：打出所有被此牌放逐的單位，無視其費用(僅能在未附加時使用)。"
+    "text": "[裝配][1][Mind]([1][Mind]：將此牌附加到1個由你控制的單位上)\n[3][Mind]，放逐此牌：打出所有被此牌放逐的單位，無視其費用(僅能在未附加時使用)。",
+    "effect": "[喪鐘]－放逐我(當我陣亡，獲得此效果)。",
+    "bonus": 2
   },
   "buhru captain": {
     "en": "Buhru Captain",
@@ -2563,7 +2586,8 @@
     "en": "Doran's Blade",
     "name": "多蘭之劍",
     "en_text": "[Equip][Body] ([Body]: Attach this to a unit you control.)",
-    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)",
+    "bonus": 2
   },
   "laurent bladekeeper": {
     "en": "Laurent Bladekeeper",
@@ -2605,7 +2629,9 @@
     "en": "Hexdrinker",
     "name": "吸魔劍",
     "en_text": "[Equip][Body] ([Body]: Attach this to a unit you control.)",
-    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)",
+    "bonus": 1
   },
   "jaull-fish": {
     "en": "Jaull-Fish",
@@ -2641,7 +2667,9 @@
     "en": "Warmog's Armor",
     "name": "好戰者鎧甲",
     "en_text": "[EQUIP][Body] ([Body]: Attach this to a unit you control.)",
-    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我征服一處戰場，強化我(如果我尚無增益，則獲得+1[M])。",
+    "bonus": 1
   },
   "akshan, mischievous": {
     "en": "Akshan, Mischievous",
@@ -2683,7 +2711,9 @@
     "en": "Trinity Force",
     "name": "三相之力",
     "en_text": "[Equip] ([Body]: Attach this to a unit you control.)",
-    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我據守一處戰場，獲得1分。",
+    "bonus": 2
   },
   "yone, blademaster": {
     "en": "Yone, Blademaster",
@@ -2701,7 +2731,9 @@
     "en": "Boneshiver",
     "name": "凍骨者",
     "en_text": "[EQUIP][1][Body] ([1][Body]: Attach this to a unit you control.)",
-    "text": "[裝配][1][Body]([1][Body]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][1][Body]([1][Body]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我征服一處戰場，召喚1枚休眠狀態的符文。",
+    "bonus": 2
   },
   "jax, unrelenting": {
     "en": "Jax, Unrelenting",
@@ -2737,7 +2769,9 @@
     "en": "Doran's Ring",
     "name": "多蘭之戒",
     "en_text": "[Equip] [Chaos] ([Chaos]: Attach this to a unit you control.)",
-    "text": "[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我征服一處戰場，棄置1張卡牌後再抽1張卡牌。",
+    "bonus": 1
   },
   "fae porter": {
     "en": "Fae Porter",
@@ -2791,13 +2825,17 @@
     "en": "Boots of Swiftness",
     "name": "輕靈之靴",
     "en_text": "[Equip][Chaos] ([Chaos]: Attach this to a unit you control.)",
-    "text": "[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[遊走](我能夠在戰場之間移動)",
+    "bonus": 2
   },
   "cull": {
     "en": "Cull",
     "name": "剔除鐮刀",
     "en_text": "[Equip][Chaos] ([Chaos]: Attach this to a unit you control.)",
-    "text": "[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我征服一處戰場，打出1個休眠狀態的“黃金”裝備衍生物。",
+    "bonus": 1
   },
   "factory recall": {
     "en": "Factory Recall",
@@ -2827,7 +2865,8 @@
     "en": "Edge of Night",
     "name": "夜色緣界",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Hidden] (Hide now for [Rune] to react with later for [0].)\nWhen you play this from face down, attach it to a unit you control (here).\n[Equip] [Chaos] ([Chaos]: Attach this to a unit you control.)",
-    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n當你以牌面朝下打出此牌，將它附加到1個由你控制的單位上(此處)。\n[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n當你以牌面朝下打出此牌，將它附加到1個由你控制的單位上(此處)。\n[裝配][Chaos]([Chaos]：將此牌附加到1個由你控制的單位上)",
+    "bonus": 2
   },
   "fizz, trickster": {
     "en": "Fizz, Trickster",
@@ -2893,7 +2932,9 @@
     "en": "Last Rites",
     "name": "臨終葬儀",
     "en_text": "[Equip] — [Chaos], Recycle 2 cards from your trash (Pay the cost: Attach this to a unit you control.)",
-    "text": "[裝配]－[Chaos]，從你的棄牌堆回收2張卡牌(支付費用：將此牌附加到1個由你控制的單位上)。"
+    "text": "[裝配]－[Chaos]，從你的棄牌堆回收2張卡牌(支付費用：將此牌附加到1個由你控制的單位上)。",
+    "effect": "當我征服或據守一處戰場，你可以從你的棄牌堆中打出1個單位(你仍須支付其費用)。",
+    "bonus": 2
   },
   "bonds of strength": {
     "en": "Bonds of Strength",
@@ -2911,7 +2952,9 @@
     "en": "Eye of the Herald",
     "name": "預示者之眼",
     "en_text": "[Equip][Order] ([Order]: Attach this to a unit you control.)",
-    "text": "[裝配][Order]([Order]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Order]([Order]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我移動，在此處打出一名1[M]“侍從”。",
+    "bonus": 0
   },
   "guards!": {
     "en": "Guards!",
@@ -2959,7 +3002,8 @@
     "en": "B.F. Sword",
     "name": "暴風大劍",
     "en_text": "[EQUIP] [ORDER] ([ORDER]: Attach this to a unit you control.)",
-    "text": "[裝配][Order]([Order]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Order]([Order]：將此牌附加到1個由你控制的單位上)",
+    "bonus": 3
   },
   "blood money": {
     "en": "Blood Money",
@@ -3025,7 +3069,9 @@
     "en": "Sacred Shears",
     "name": "神聖巨剪",
     "en_text": "[Equip][Order] ([Order]: Attach this to a unit you control.)",
-    "text": "[裝配][Order]([Order]：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][Order]([Order]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[喪鐘]－抽1張卡牌(當我陣亡，獲得此效果)。",
+    "bonus": 1
   },
   "soraka, wanderer": {
     "en": "Soraka, Wanderer",
@@ -3061,7 +3107,8 @@
     "en": "Blade of the Ruined King",
     "name": "殞落王者之劍",
     "en_text": "[Equip] — [Order], Kill a friendly unit (Pay the cost: Attach this to a unit you control.)",
-    "text": "[裝配]－[Order]，擊殺1個友方單位(支付費用：將此牌附加到1個由你控制的單位上)。"
+    "text": "[裝配]－[Order]，擊殺1個友方單位(支付費用：將此牌附加到1個由你控制的單位上)。",
+    "bonus": 4
   },
   "corina veraza": {
     "en": "Corina Veraza",
@@ -3109,7 +3156,8 @@
     "en": "Spinning Axe",
     "name": "迴旋飛斧",
     "en_text": "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] [Rune] ([Rune]: Attach this to a unit you control.)\n[Temporary] (If this is unattached, kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到1個由你控制的單位上)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)\n[瞬息](如果此牌未附加，在其控制者的下個起始階段，計分之前將其摧毀)"
+    "text": "[速決](此牌擁有[反應]。當你打出此牌，將其附加到1個由你控制的單位上)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)\n[瞬息](如果此牌未附加，在其控制者的下個起始階段，計分之前將其摧毀)",
+    "bonus": 3
   },
   "rek'sai, void burrower": {
     "en": "Rek'Sai, Void Burrower",
@@ -3133,19 +3181,25 @@
     "en": "Forgefire Cape",
     "name": "爐焰斗篷",
     "en_text": "[Unique] (Your deck can only have 1 card with this name.)\n[Equip][Rune] ([Rune]: Attach this to a unit you control.)",
-    "text": "[唯一](你的牌堆中只能有1張具有此名稱的卡牌)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)"
+    "text": "[唯一](你的牌堆中只能有1張具有此名稱的卡牌)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我進攻或防守，對此處所有敵方單位造成2點傷害。",
+    "bonus": 3
   },
   "rabadon's deathcrown": {
     "en": "Rabadon's Deathcrown",
     "name": "死亡之帽",
     "en_text": "[Unique] (Your deck can have only 1 card with this name.)\n[Equip] [Power] ([Power]: Attach this to a unit you control.)",
-    "text": "[唯一](你的牌堆中只能有1張具有此名稱的卡牌)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)"
+    "text": "[唯一](你的牌堆中只能有1張具有此名稱的卡牌)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)",
+    "effect": "你的法術和技能造成3點額外傷害(當此牌處於附加狀態)。",
+    "bonus": 3
   },
   "shurelya's requiem": {
     "en": "Shurelya's Requiem",
     "name": "蘇瑞亞的安魂曲",
     "en_text": "[Unique] (Your deck can have only 1 card with this name.)\n[Equip][Rune] ([Rune]: Attach this to a unit you control.) \nWhen you play this, ready your units.",
-    "text": "[唯一](你的牌堆中只能有1張具有此名稱的卡牌)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)\n當你打出此牌，活化你的單位。"
+    "text": "[唯一](你的牌堆中只能有1張具有此名稱的卡牌)\n[裝配][A]([A]：將此牌附加到1個由你控制的單位上)\n當你打出此牌，活化你的單位。",
+    "effect": "你在此處的單位擁有[遊走](我們能夠在戰場之間移動)。",
+    "bonus": 2
   },
   "jax, grandmaster at arms": {
     "en": "Jax, Grandmaster at Arms",
