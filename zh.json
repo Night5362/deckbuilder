@@ -4869,8 +4869,8 @@
   "akali, deadly weapon": {
     "en": "Akali, Deadly Weapon",
     "name": "",
-    "en_text": "[Empower][2][Fury] ([2][Fury] : Empower me. Use only if not Empowered.)\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered] I have +1 [Might]",
-    "text": "[賦能][2][Fury] ([2][Fury]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我移動，你可以對我所移動至或離開的戰場上的1個單位造成1點傷害。若我已[獲得賦能]，改為造成2點傷害。\n[獲得賦能] 我獲得+1[M]。"
+    "en_text": "[Empower][2][Fury] ([2][Fury] : Empower me. Use only if not Empowered.)\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 [Might]",
+    "text": "[賦能][2][Fury] ([2][Fury]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我移動，你可以對我所移動至或離開的戰場上的1個單位造成1點傷害。若我已[獲得賦能]，改為造成2點傷害。\n[獲得賦能][>] 我獲得+1[M]。"
   },
   "endless riches": {
     "en": "Endless Riches",
@@ -5027,8 +5027,8 @@
   "apprentice mage": {
     "en": "Apprentice Mage",
     "name": "",
-    "en_text": "[Empower][2] ([2]: Empower me, Use only if not Empowered.)\nWhen I become [Empowered], [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Empowered] I have +1[Might]",
-    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[獲得賦能] 我獲得+1[M]。"
+    "en_text": "[Empower][2] ([2]: Empower me, Use only if not Empowered.)\nWhen I become [Empowered], [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Empowered][>] I have +1[Might]",
+    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[獲得賦能][>] 我獲得+1[M]。"
   },
   "cloud drake": {
     "en": "Cloud Drake",
@@ -5215,8 +5215,8 @@
   "baccai witherclaw": {
     "en": "Baccai Witherclaw",
     "name": "",
-    "en_text": "[Empower] [1] [rune] [rune] ([1] [rune] [rune] : Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 [might] .\n[Empowered][>] [deathknell] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][A][A] ([1][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+2[M]。\n[獲得賦能][>] [喪鐘]召喚2枚休眠狀態的符文。(當我在獲得賦能時陣亡，獲得此效果。)"
+    "en_text": "[Empower] [1] [rune] [rune] ([1] [rune] [rune] : Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 [might] .\n[Empowered][>][deathknell] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)",
+    "text": "[賦能][1][A][A] ([1][A][A]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 我獲得+2[M]。\n[獲得賦能][>][喪鐘]召喚2枚休眠狀態的符文。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "dame the despoiler": {
     "en": "Dame the Despoiler",
@@ -5516,7 +5516,7 @@
     "en": "Noxian Emissary",
     "name": "",
     "en_text": "[Empower][1][Order]([1][Order]: Empower me. Use only if not Empowered.)\n[Empowered][>][Deathknell] Play two 1 [Might] Recruit unit tokens to your base. (When I die while Empowered, get the effect.)",
-    "text": "[賦能][1][Order] ([1][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] [喪鐘]在你的基地打出2名1[M]“侍從”單位衍生物。(當我在獲得賦能時陣亡，獲得此效果。)"
+    "text": "[賦能][1][Order] ([1][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>][喪鐘]在你的基地打出2名1[M]“侍從”單位衍生物。(當我在獲得賦能時陣亡，獲得此效果。)"
   },
   "sacred protector": {
     "en": "Sacred Protector",
@@ -5527,8 +5527,8 @@
   "aurok general": {
     "en": "Aurok General",
     "name": "",
-    "en_text": "[empower][3][order] ([3][order]: Empower me. Use only if not Empowered.)\n[empowered] Your units that are [empowered] have +2[might] (including me).",
-    "text": "[賦能][3][Order] ([3][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能] 你處於[獲得賦能]的單位(包含我)獲得+2[M]。"
+    "en_text": "[empower][3][order] ([3][order]: Empower me. Use only if not Empowered.)\n[empowered][>] Your units that are [empowered] have +2[might] (including me).",
+    "text": "[賦能][3][Order] ([3][Order]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n[獲得賦能][>] 你處於[獲得賦能]的單位(包含我)獲得+2[M]。"
   },
   "decree of unity": {
     "en": "Decree of Unity",
