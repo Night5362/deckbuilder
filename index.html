@@ -953,7 +953,7 @@ MainDeck:
 <section id="s11" class="hide"><div class="rhd"><div><h2 class="vtt" style="margin:0 0 4px">願望清單</h2><div class="m" id="shs"></div></div><div class="vbt" id="sht"><button class="btn p" style="flex:none;width:auto;padding:8px 14px" onclick="shopCopy()">複製清單</button><button class="btn" style="flex:none;width:auto;padding:8px 14px" onclick="shopSaveAs()">儲存目前清單</button><button class="btn" style="flex:none;width:auto;padding:8px 14px" onclick="shopImg()">匯出圖片</button><button class="btn" style="flex:none;width:auto;padding:8px 14px" onclick="shopClear()">清空</button></div></div><div class="pubf"><input id="shq" placeholder="搜尋清單中的卡片…" oninput="shopQry(this.value)"><select id="shsort" onchange="SHQ.sort=this.value;rshop()"><option value="type">類型・費用</option><option value="add">加入順序</option><option value="name">卡名</option><option value="id">編號</option></select></div><div id="shv"></div><div id="shl"></div></section>
 <section id="s7" class="hide">
 <div class="rhd"><div><h2 class="vtt" style="margin:0 0 4px">戰績紀錄</h2><div class="m" id="rdesc">每場賽事的最終成績：名次與勝敗。要新增紀錄請到戰績記錄 App，再從這裡匯入。</div></div><div class="vbt" id="rbtn"><a class="btn p rlk" href="https://manager.riftgrimoire.com/" target="_blank" rel="noopener">開啟戰績記錄 App ↗</a><button class="btn" style="flex:none;width:auto;padding:8px 14px" onclick="$('rimp').classList.toggle('hide')">匯入</button></div></div>
-<div id="rimp" class="c hide"><b>匯入戰績記錄 App 的匯出內容</b><div class="m" style="margin:4px 0 8px">貼上匯出內容後，會依賽事合併成一筆最終成績（名次、人數、勝敗），逐輪細節不保留；已存在的賽事會略過。</div><textarea id="rtx" rows="5" placeholder='{"recs":[...],"ev":{...}}'></textarea><div class="row"><button class="btn p" onclick="impRec()">匯入</button><button class="btn" onclick="impCloud()">從雲端匯入戰績</button></div><div id="rmsg" class="m" style="margin-top:8px"></div></div>
+<div id="rimp" class="c hide"><b>從雲端匯入戰績</b><div class="m" style="margin:4px 0 8px">會讀取你在戰績記錄 App 上傳到雲端的備份，依賽事合併成一筆最終成績（名次、人數、勝敗），逐輪細節不保留；已存在的賽事會略過。請先在戰績記錄 App 的「更多 → 雲端備份」上傳資料。</div><div class="row"><button class="btn p" onclick="impCloud()">從雲端匯入戰績</button></div><div id="rmsg" class="m" style="margin-top:8px"></div></div>
 <div id="rnote"></div><div id="rbody"></div>
 </section>
 <section id="s6" class="hide"><div id="vw"></div></section>
@@ -1286,13 +1286,11 @@ var cl=await push(v);try{if(d.pub&&d.pub.id&&sb){await sb.rpc('bump_deck_save',{
 alert('已轉存到我的牌組「'+v+'」'+(cl===false?'（僅存在本機）':'')+'。');rview()}
 var REC=ld('rb_rec2',[]);
 function saveRec(){try{localStorage.setItem('rb_rec2',JSON.stringify(REC))}catch(e){}}
-function impRec(){var m=$('rmsg'),j;if(!user){rrec();return}try{j=JSON.parse($('rtx').value)}catch(e){m.textContent='格式錯誤，無法讀取這段內容。';return}
-impData(j)}
 function impData(j){var m=$('rmsg');if(!j||!Array.isArray(j.recs)){m.textContent='找不到 recs，請確認是戰績記錄 App 匯出的內容。';return}
 var g={},ord=[];j.recs.forEach(function(r){if(!r||!r.date||!(r.game==='符文戰場'||!r.game))return;var k=r.ek||(r.date+'|'+(r.event||''));if(!g[k]){g[k]={id:k,date:r.date,event:r.event||'未命名賽事',et:r.et||'',w:0,l:0,decks:[]};ord.push(k)}if(r.res==='W')g[k].w++;else if(r.res==='L')g[k].l++;var dk=(r.mn||'')+'|'+(r.me||''),o=g[k].decks.filter(function(d){return d.k===dk})[0];if(!o){o={k:dk,mn:r.mn||'',me:r.me||'',w:0,l:0};g[k].decks.push(o)}if(r.res==='W')o.w++;else if(r.res==='L')o.l++});
 var ev=j.ev||{},have={};REC.forEach(function(x){have[x.id]=1});var add=0,skip=0,addl=[];
 ord.forEach(function(k){if(have[k]){skip++;return}var e=ev[k]||{};g[k].pn=e.pn||'';g[k].rk=e.rk||'';g[k].u=Date.now();REC.push(g[k]);addl.push(g[k]);add++});
-saveRec();recUp(addl);m.textContent='';$('rtx').value='';$('rimp').classList.add('hide');var nt=$('rnote');nt.innerHTML='<div class="c" style="border-color:var(--ok);color:var(--ok);margin-bottom:12px">✓ 已匯入 '+add+' 場賽事，略過 '+skip+' 場（已存在）。逐輪對戰細節不會保留，只統計最終成績。</div>';setTimeout(function(){nt.innerHTML=''},6000);rrec()}
+saveRec();recUp(addl);m.textContent='';$('rimp').classList.add('hide');var nt=$('rnote');nt.innerHTML='<div class="c" style="border-color:var(--ok);color:var(--ok);margin-bottom:12px">✓ 已匯入 '+add+' 場賽事，略過 '+skip+' 場（已存在）。逐輪對戰細節不會保留，只統計最終成績。</div>';setTimeout(function(){nt.innerHTML=''},6000);rrec()}
 async function impCloud(){var m=$('rmsg');if(!sb||!user){m.textContent='請先登入帳號，才能從雲端匯入。';return}
 m.textContent='從雲端讀取中…';var r;try{r=await sb.from('tcg_backup').select('*').eq('user_id',user.id);if(r.error)r=await sb.from('tcg_backup').select('*')}catch(e){r={error:{message:'連線失敗'}}}
 if(r.error){m.textContent='從雲端讀取失敗：'+r.error.message;return}
@@ -1304,7 +1302,7 @@ if(Array.isArray(o)&&o.length&&o[0]&&typeof o[0]==='object'&&o[0].date&&('res' i
 if(o.date&&('res' in o)&&typeof o.res==='string'){all.recs.push(o);return true}return false}
 rows.forEach(function(row){if(take(row))return;for(var c in row){if(c==='user_id')continue;if(take(row[c]))return}});
 if(!all.recs.length){var cols=Object.keys(rows[0]||{});m.textContent='讀到 '+rows.length+' 筆，但看不出戰績格式。欄位：'+cols.join('、')+'。請把這些欄位名稱告訴我。';return}
-$('rtx').value='';impData(all)}
+impData(all)}
 var LAU='<svg class="lau" viewBox="0 0 20 34" width="18" height="30" aria-hidden="true"><path d="M15 32C7 27 3 18 5 3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><g fill="currentColor"><ellipse cx="4.2" cy="8" rx="2" ry="4" transform="rotate(-20 4.2 8)"/><ellipse cx="9" cy="10" rx="2" ry="4" transform="rotate(35 9 10)"/><ellipse cx="3.6" cy="15" rx="2" ry="4" transform="rotate(-35 3.6 15)"/><ellipse cx="9" cy="17.5" rx="2" ry="4" transform="rotate(45 9 17.5)"/><ellipse cx="5.2" cy="22.5" rx="2" ry="4" transform="rotate(-50 5.2 22.5)"/><ellipse cx="11" cy="24.5" rx="2" ry="3.8" transform="rotate(55 11 24.5)"/><ellipse cx="9.5" cy="29.5" rx="1.8" ry="3.2" transform="rotate(-70 9.5 29.5)"/></g></svg>';
 function lkIdx(x){if(!x.lk)return-1;for(var i=0;i<saved.length;i++){if(saved[i].deck&&saved[i].deck.t&&saved[i].deck.t===x.lk.t)return i}for(i=0;i<saved.length;i++){if(saved[i].name===x.lk.n)return i}return-1}
 function lkBtn(x,ri){var i=lkIdx(x);return i>=0?'<a class="rdk lk" onclick="viewDeck('+i+')" title="'+esc(saved[i].name)+'"><em>已連結</em><b>'+esc(saved[i].name)+'</b><u>查看牌組 →</u></a><button class="rdk ul" onclick="lkSet('+ri+',-1)">取消連結</button>':'<button class="rdk ad" onclick="lkPick('+ri+')">連結我的牌組</button>'}
