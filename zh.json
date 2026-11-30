@@ -126,7 +126,7 @@
 
   "_kwgray": "#7f7f87",
 
-  "_kwgrayList": ["Empower", "賦能", "Equip", "裝配", "Empowered", "獲得賦能", "Flow", "風湧"],
+  "_kwgrayList": ["Empower", "賦能", "Equip", "裝配", "Flow", "風湧"],
 
   "blazing scorcher": {
     "en": "Blazing Scorcher",
@@ -3904,7 +3904,7 @@
     "en": "Keeper of Masks",
     "name": "面具看守者",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Hidden] (Hide now for [Rune] to react with later for [0].)\n[Temporary] (Kill me at the start of my controller's Beginning Phase, before scoring.)\nWhen you play me, play two Reflection unit tokens here. Then do this: They become copies of me.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[瞬息](在我的控制者的起始階段，計分之前將我摧毀)\n當你打出我，在此處打出2個“倒影”單位衍生物。接著執行此效果：它們成為我的複製品。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[瞬息](在我的控制者的起始階段，計分之前將我摧毀)\n當你打出我，在此處打出2位“鏡像分身”單位衍生物。接著執行此效果：它們成為我的複製品。"
   },
   "lillia, fae fawn": {
     "en": "Lillia, Fae Fawn",
@@ -4544,7 +4544,9 @@
     "en": "Hextech Gauntlets",
     "name": "海克斯科技護手",
     "en_text": "[Equip][3][Rune]. This ability's Energy cost is reduced by the Might of the unit you choose. (Pay the cost: Attach this to a unit you control.)",
-    "text": "[裝配][3][A]。此技能的能量費用減少所選單位的戰力。(支付費用：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配][3][A]。此技能的能量費用減少所選單位的戰力。(支付費用：將此牌附加到1個由你控制的單位上)",
+    "effect": "當我征服一處戰場，若你分配了3點以上的溢出傷害，抽1張卡牌。",
+    "bonus": 3
   },
   "lillia, bashful bloom": {
     "en": "Lillia, Bashful Bloom",
@@ -4591,8 +4593,8 @@
   "daisy!": {
     "en": "Daisy!",
     "name": "黛西！",
-    "en_text": "I enter ready.\nReduce my cost by for each of the following tags among your units — Bird, Cat, Dog, and Poro.\nWhen I attack while your units have all 4 tags, [Stun] an enemy unit here. (It doesn't deal combat damage this turn.)",
-    "text": "我進場時為活化狀態。\n你的單位每具有下列標籤之一——鳥、貓、狗、普羅，我的費用便減少。\n當我進攻時，若你的單位具有全部4種標籤，[暈眩]此處1個敵方單位。(該單位本回合不造成戰鬥傷害)"
+    "en_text": "I enter ready.\nReduce my cost by [1] for each of the following tags among your units — Bird, Cat, Dog, and Poro.\nWhen I attack while your units have all 4 tags, [Stun] an enemy unit here. (It doesn't deal combat damage this turn.)",
+    "text": "我進場時為活化狀態。\n你的單位每具有下列標籤之一——鳥、貓、狗、普羅，我的費用便減少[1]。\n當我進攻時，若你的單位具有全部4種標籤，[暈眩]此處1個敵方單位。(該單位本回合不造成戰鬥傷害)"
   },
   "diana, scorn of the moon": {
     "en": "Diana, Scorn of the Moon",
@@ -4610,13 +4612,13 @@
     "en": "LeBlanc, Deceiver",
     "name": "「詐欺師」勒布朗",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\nWhen you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. Then do this: It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1個活化狀態的“倒影”單位衍生物。接著執行此效果：其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1位活化狀態的“鏡像分身”單位衍生物。接著執行此效果：其成為該處另1個單位的複製品。給予其[瞬息]。"
   },
   "mirror image": {
     "en": "Mirror Image",
     "name": "鏡像",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\nChoose a unit. Play a ready Reflection unit token to your base. Then do this: It becomes a copy of that unit. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "選擇1個單位。在你的基地打出1個活化狀態的“倒影”單位衍生物。接著執行此效果：其成為該單位的複製品。給予其[瞬息]。(在其控制者的起始階段，計分之前將其摧毀)"
+    "text": "選擇1個單位。在你的基地打出1位活化狀態的“鏡像分身”單位衍生物。接著執行此效果：其成為該單位的複製品。給予其[瞬息]。(在其控制者的起始階段，計分之前將其摧毀)"
   },
   "kha'zix, voidreaver": {
     "en": "Kha'Zix, Voidreaver",
@@ -6650,7 +6652,9 @@
     "en": "Blade of the Exile",
     "name": "放逐之刃",
     "en_text": "[Equip] – [Rune] or exhaust a friendly unit (Pay the cost: Attach this to a unit you control.)",
-    "text": "[裝配]－[A]或休眠1個友方單位(支付費用：將此牌附加到1個由你控制的單位上)"
+    "text": "[裝配]－[A]或休眠1個友方單位(支付費用：將此牌附加到1個由你控制的單位上)",
+    "effect": "[遊走](我能夠在戰場之間移動)",
+    "bonus": 3
   },
   "seraphine, starry-eyed songstress": {
     "en": "Seraphine, Starry-Eyed Songstress",
@@ -8648,7 +8652,7 @@
     "en": "LeBlanc - Deceiver",
     "name": "「詐欺師」勒布朗",
     "en_text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1個活化狀態的“倒影”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1位活化狀態的“鏡像分身”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
   },
   "kha'zix - voidreaver": {
     "en": "Kha'Zix - Voidreaver",
@@ -8810,13 +8814,13 @@
     "en": "LeBlanc - Deceiver (Signature)",
     "name": "「詐欺師」勒布朗",
     "en_text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1個活化狀態的“倒影”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1位活化狀態的“鏡像分身”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
   },
   "leblanc - deceiver (overnumbered)": {
     "en": "LeBlanc - Deceiver (Overnumbered)",
     "name": "「詐欺師」勒布朗",
     "en_text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1個活化狀態的“倒影”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出1位活化狀態的“鏡像分身”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
   },
   "kha'zix - voidreaver (signature)": {
     "en": "Kha'Zix - Voidreaver (Signature)",
