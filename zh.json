@@ -5438,7 +5438,7 @@
     "en": "Ocean Drake",
     "name": "癒水飛龍",
     "en_text": "You may play me to an open battlefield.\nWhen you play me, you may return a non-Dragon unit to its owner's hand.",
-    "text": "你可以將我打到無單位佔據的戰場。\n當你打出我，你可以將1個非龍族單位返回其擁有者手牌。"
+    "text": "你可以將我於開放戰場打出。\n當你打出我，你可以將1個非龍族單位返回其擁有者手牌。"
   },
   "dragon form": {
     "en": "Dragon Form",
@@ -6360,7 +6360,7 @@
     "en": "Demon Shade",
     "name": "魔魅之影",
     "en_text": "[Hidden] (Hide now for [Rune] to react with later for [0].)\nChoose a friendly unit, then choose one –\n• Move it to an open battlefield.\n• Give it [Ganking] this turn if there are no open battlefields. (It can move from battlefield to battlefield.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n選擇1個友方單位，然後選擇1個－\n• 將其移動到無單位佔據的戰場。\n• 若沒有無單位佔據的戰場，本回合給予其[遊走]。(它能夠在戰場之間移動)"
+    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n選擇1個友方單位，然後選擇1個－\n• 將其移動到一處開放戰場。\n• 若沒有開放戰場，本回合給予其[遊走]。(它能夠在戰場之間移動)"
   },
   "gutter guardian": {
     "en": "Gutter Guardian",
@@ -7718,7 +7718,7 @@
     "en": "Yone - Blademaster",
     "name": "「劍士」犽凝",
     "en_text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)When I conquer an open battlefield, deal damage equal to my Might to an enemy unit in a base.",
-    "text": "[鋒鏑](當你打出我，你可以為我[裝配]你的1件武裝，費用減[A]並無論其是否已附加狀態)\n當我征服一處未受控制的戰場，對一處基地中的1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[鋒鏑](當你打出我，你可以為我[裝配]你的1件武裝，費用減[A]並無論其是否已附加狀態)\n當我征服一處開放戰場，對一處基地中的1個敵方單位造成等同於我戰力的傷害。"
   },
   "jax - unrelenting": {
     "en": "Jax - Unrelenting",
@@ -8048,13 +8048,13 @@
     "en": "Yone - Blademaster (Signature)",
     "name": "「劍士」犽凝",
     "en_text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)When I conquer an open battlefield, deal damage equal to my Might to an enemy unit in a base.",
-    "text": "[鋒鏑](當你打出我，你可以為我[裝配]你的1件武裝，費用減[A]並無論其是否已附加狀態)\n當我征服一處未受控制的戰場，對一處基地中的1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[鋒鏑](當你打出我，你可以為我[裝配]你的1件武裝，費用減[A]並無論其是否已附加狀態)\n當我征服一處開放戰場，對一處基地中的1個敵方單位造成等同於我戰力的傷害。"
   },
   "yone - blademaster (overnumbered)": {
     "en": "Yone - Blademaster (Overnumbered)",
     "name": "「劍士」犽凝",
     "en_text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)When I conquer an open battlefield, deal damage equal to my Might to an enemy unit in a base.",
-    "text": "[鋒鏑](當你打出我，你可以為我[裝配]你的1件武裝，費用減[A]並無論其是否已附加狀態)\n當我征服一處未受控制的戰場，對一處基地中的1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[鋒鏑](當你打出我，你可以為我[裝配]你的1件武裝，費用減[A]並無論其是否已附加狀態)\n當我征服一處開放戰場，對一處基地中的1個敵方單位造成等同於我戰力的傷害。"
   },
   "seal of discord (overnumbered)": {
     "en": "Seal of Discord (Overnumbered)",
