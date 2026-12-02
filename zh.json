@@ -68,11 +68,11 @@
     "Ambush": "#0f7563",
     "部署": "#0f7563",
     "Deploy": "#0f7563",
-    "亮出": "#0f7563",
+    "炫示": "#0f7563",
     "Show Off": "#0f7563",
     "後排": "#cf2d6f",
     "Backline": "#cf2d6f",
-    "繳械": "#cf2d6f",
+    "解除武裝": "#cf2d6f",
     "Disarm": "#cf2d6f",
     "暈眩": "#757575",
     "Stun": "#757575",
@@ -5814,7 +5814,7 @@
     "en": "Incorrigible Construct",
     "name": "冥頑構裝體",
     "en_text": "[亮出] a Mech. (As you play me, you may reveal a Mech from hand or pick another friendly Mech.)\nI enter ready if you showed off.",
-    "text": "[亮出]1個機甲。(你打出我的同時，可以從手牌揭示1個機甲，或選擇另1個友方機甲。)\n若你進行了[亮出]，我進場時為活化狀態。"
+    "text": "[炫示]1個機甲。(你打出我的同時，可以從手牌揭示1個機甲，或選擇另1個友方機甲。)\n若你進行了炫示，我進場時為活化狀態。"
   },
   "runeblade anvil": {
     "en": "Runeblade Anvil",
@@ -5940,7 +5940,7 @@
     "en": "Battle Preparations",
     "name": "戰前儀式",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[亮出] a gear. (As you play this, you may reveal a gear from hand or pick a friendly gear.)\nGive a unit +2 [Might] this turn. If you showed off, ready up to 2 runes.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n[亮出]1件裝備。(你打出此牌的同時，可以從手牌揭示1件裝備，或選擇1件友方裝備。)\n本回合給予1個單位+2[M]。若你進行了[亮出]，活化最多2枚符文。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n[炫示]1件裝備。(你打出此牌的同時，可以從手牌揭示1件裝備，或選擇1件友方裝備。)\n本回合給予1個單位+2[M]。若你進行了炫示，活化最多2枚符文。"
   },
   "command: attack": {
     "en": "Command: Attack",
@@ -5976,7 +5976,7 @@
     "en": "Ahri, Confident",
     "name": "「自信」阿璃",
     "en_text": "[Disarm] (When I attack, give an enemy unit here -1[Might] this turn.)\nWhen you reduce the Might of an enemy unit here by 1 or more, give me +1[Might] this turn.",
-    "text": "[繳械] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n當你將此處1個敵方單位的戰力降低1點以上，本回合給予我+1[M]。"
+    "text": "[解除武裝] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n當你將此處1個敵方單位的戰力降低1點以上，本回合給予我+1[M]。"
   },
   "ephemeral ward": {
     "en": "Ephemeral Ward",
@@ -6048,7 +6048,7 @@
     "en": "Mysterious Chronomancer",
     "name": "神秘的時間法師",
     "en_text": "When you play me, [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Disarm 2] (When I attack, give an enemy unit here -2[Might] this turn.)",
-    "text": "當你打出我，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[繳械 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)"
+    "text": "當你打出我，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[解除武裝 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)"
   },
   "parallel convergence": {
     "en": "Parallel Convergence",
@@ -6072,13 +6072,13 @@
     "en": "Trinket Peddler",
     "name": "飾品商販",
     "en_text": "[Disarm] (When I attack, give an enemy unit here -1 [Might] this turn.)",
-    "text": "[繳械] (當我進攻，本回合給予此處1個敵方單位-1[M]。)"
+    "text": "[解除武裝] (當我進攻，本回合給予此處1個敵方單位-1[M]。)"
   },
   "clanging sentry": {
     "en": "Clanging Sentry",
     "name": "叮響巡警",
     "en_text": "Your Mechs have [Disarm]. (When each of us attacks, give an enemy unit there -1 [Might] this turn.)",
-    "text": "你的機甲擁有[繳械]。(當我們各自進攻，本回合給予此處1個敵方單位-1[M]。)"
+    "text": "你的機甲擁有[解除武裝]。(當我們各自進攻，本回合給予此處1個敵方單位-1[M]。)"
   },
   "improvised projectile": {
     "en": "Improvised Projectile",
@@ -6108,7 +6108,7 @@
     "en": "The Empyrean",
     "name": "蒼天龍",
     "en_text": "[亮出] a card. (As you play me, you may reveal a card from your hand or pick another friendly one.)\nWhen you play me, if you showed off a card, [Predict] equal to its Power cost, then draw 2. (Look at that many cards from your Main Deck. Recycle any of them and put the rest back in any order.)",
-    "text": "[亮出]1張卡牌。(你打出我的同時，可以從手牌揭示1張卡牌，或選擇另1張友方卡牌。)\n當你打出我，若你進行了[亮出]，進行等同於該卡牌符能費用的[洞察]，然後抽2張卡牌。(查看你主牌堆最上方相同數量的卡牌。回收其中任意張，其餘以任意順序放回。)"
+    "text": "[炫示]1張卡牌。(你打出我的同時，可以從手牌揭示1張卡牌，或選擇另1張友方卡牌。)\n當你打出我，若你進行了炫示，進行等同於該卡牌符能費用的[洞察]，然後抽2張卡牌。(查看你主牌堆最上方相同數量的卡牌。回收其中任意張，其餘以任意順序放回。)"
   },
   "ekko, ingenious": {
     "en": "Ekko, Ingenious",
@@ -6126,7 +6126,7 @@
     "en": "Kai'Sa, Rebel",
     "name": "「逆天改命」凱莎",
     "en_text": "[Disarm] (When I attack, give an enemy unit here -1[Might] this turn.)\nWhile I'm in a showdown, your spells have [Reaction]. (Play them any time, even before spells and abilities resolve.)",
-    "text": "[繳械] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n當我處於法術對決中，你的法術具有[反應]。(可在任何時間打出，甚至可先於法術和技能的結算)"
+    "text": "[解除武裝] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n當我處於法術對決中，你的法術具有[反應]。(可在任何時間打出，甚至可先於法術和技能的結算)"
   },
   "scrutinizing scope": {
     "en": "Scrutinizing Scope",
@@ -6138,7 +6138,7 @@
     "en": "Seraphine, Inspiring",
     "name": "「聲愈人心」瑟菈紛",
     "en_text": "[Disarm 2] (When I attack, give an enemy unit here -2 [Might] this turn.)\nOnce each turn, when you exhaust three or more friendly units at the same time, you may draw 1.",
-    "text": "[繳械 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)\n每回合一次，當你同時休眠3個以上友方單位，你可以抽1張卡牌。"
+    "text": "[解除武裝 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)\n每回合一次，當你同時休眠3個以上友方單位，你可以抽1張卡牌。"
   },
   "spirit of the forge": {
     "en": "Spirit of the Forge",
@@ -6242,7 +6242,7 @@
     "en": "Primordial Roar",
     "name": "太古巨吼",
     "en_text": "[亮出] a unit (As you play this, you may reveal a unit from your hand or pick a friendly unit.)\nIf you showed off a unit, deal damage equal to that unit's Might to a unit.",
-    "text": "[亮出]1個單位(你打出此牌的同時，可以從手牌揭示1個單位，或選擇1個友方單位。)\n若你進行了[亮出]，對1個單位造成等同於該單位戰力的傷害。"
+    "text": "[炫示]1個單位(你打出此牌的同時，可以從手牌揭示1個單位，或選擇1個友方單位。)\n若你進行了炫示，對1個單位造成等同於該單位戰力的傷害。"
   },
   "stalwart goatherd": {
     "en": "Stalwart Goatherd",
@@ -6308,7 +6308,7 @@
     "en": "Disposal Expert",
     "name": "處置專家",
     "en_text": "I enter ready if you control no other units.\n[Disarm 2] (When I attack, give an enemy unit here -2[Might] this turn.)",
-    "text": "若你未控制其他單位，我進場時為活化狀態。\n[繳械 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)"
+    "text": "若你未控制其他單位，我進場時為活化狀態。\n[解除武裝 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)"
   },
   "explosimian": {
     "en": "Explosimian",
@@ -6332,7 +6332,7 @@
     "en": "Siren of the Shallows",
     "name": "淺灘海妖",
     "en_text": "[Disarm] (When I attack, give an enemy unit here -1 [Might] this turn.)\n[Ganking] (I can move from battlefield to battlefield.)",
-    "text": "[繳械] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n[遊走](我能夠在戰場之間移動)"
+    "text": "[解除武裝] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n[遊走](我能夠在戰場之間移動)"
   },
   "siren's song": {
     "en": "Siren's Song",
@@ -6368,7 +6368,7 @@
     "en": "Gutter Guardian",
     "name": "陰溝守護者",
     "en_text": "[Hidden] (Hide now for [Rune] to react later for [0].)\n[亮出] a card with [Hidden]. (As you play me, you may reveal such a card from your hand or pick another friendly one on the board.)\nWhen you play me, if you showed off, [Add] [Rune].",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[亮出]1張具有[待命]的卡牌。(你打出我的同時，可以從手牌揭示這樣的卡牌，或選擇場上另1張友方卡牌。)\n當你打出我，若你進行了[亮出]，[增添][A]。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[炫示]1張具有[待命]的卡牌。(你打出我的同時，可以從手牌揭示這樣的卡牌，或選擇場上另1張友方卡牌。)\n當你打出我，若你進行了炫示，[增添][A]。"
   },
   "pitiless stalker": {
     "en": "Pitiless Stalker",
@@ -6404,7 +6404,7 @@
     "en": "Evelynn, In Control",
     "name": "「掌握全場」伊芙琳",
     "en_text": "[Disarm] (When I attack, give an enemy unit here -1 [might] this turn.)\nWhen I hold, if you control a facedown card here, score 1 point.",
-    "text": "[繳械] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n當我據守，若你在此處控制1張面朝下的卡牌，你得1分。"
+    "text": "[解除武裝] (當我進攻，本回合給予此處1個敵方單位-1[M]。)\n當我據守，若你在此處控制1張面朝下的卡牌，你得1分。"
   },
   "lulu, whimsical": {
     "en": "Lulu, Whimsical",
@@ -6514,7 +6514,7 @@
     "en": "Rousing Display",
     "name": "輝映同心",
     "en_text": "[亮出] a card with Energy cost [7] or more. (As you play this, you may reveal such a card from your hand or pick a friendly one.)\nPlay two 1 [Might] Recruit unit tokens to your base. If you showed off, play four to your base instead.",
-    "text": "[亮出]1張能量費用為[7]以上的卡牌。(你打出此牌的同時，可以從手牌揭示這樣的卡牌，或選擇1張友方卡牌。)\n在你的基地打出兩名1[M]“侍從”單位衍生物。若你進行了[亮出]，改為在你的基地打出四名。"
+    "text": "[炫示]1張能量費用為[7]以上的卡牌。(你打出此牌的同時，可以從手牌揭示這樣的卡牌，或選擇1張友方卡牌。)\n在你的基地打出兩名1[M]“侍從”單位衍生物。若你進行了炫示，改為在你的基地打出四名。"
   },
   "steadfast outrider": {
     "en": "Steadfast Outrider",
@@ -8971,5 +8971,11 @@
     "name": "「迅捷斥候」提摩",
     "en_text": "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board.",
     "text": "你可以支付[1]而不是[A]，來覆蓋1張帶有[待命]的卡牌。\n[1]、[E]：將你擁有的1個提摩單位從你的英雄區或盤面放入你的手牌。"
+  },
+  "neeko, blending in": {
+    "en": "Neeko, Blending In",
+    "name": "「完美融入」妮可",
+    "en_text": "",
+    "text": "(中立卡牌可以放入任何流派的牌組)\n如果你的牌組中有妮可，除了起始傳奇之外，選擇最多3個不同的傳奇(不同指的是卡牌名稱各不相同)。\n當你打出我，選擇其中1個傳奇，並於我在盤面期間，將其加入你的傳奇區。"
   }
 }
