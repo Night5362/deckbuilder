@@ -1264,7 +1264,7 @@ function visOf(n){if(!user||!sb||!MYPUB)return'';var m=MYPUB.filter(function(x){
 function visPill(n){var v=visOf(n);return!v?'':v==='public'?'<span class="chp vpl">🌐 所有人可見</span>':v==='link'?'<span class="chp vpl">🔗 持有連結者可見</span>':'<span class="chp vpl">🔒 僅自己可見</span>'}
 function visTag(n){var v=visOf(n);return!v?'':' · '+(v==='public'?'<span class="vtg pb">🌐 所有人可見</span>':v==='link'?'<span class="vtg pb">🔗 持有連結者可見</span>':'<span class="vtg">🔒 僅自己可見</span>')}
 function legId(dk){var u=unpack(dk);for(var k in u.main){var c=nm(k);if(c&&sec(c)==='L')return k}return''}
-async function pubPut(n,dk,vis){var row={user_id:user.id,author:uname(user),author_avatar:avUrl(user)||null,name:n,deck:dk,legend:legId(dk),visibility:vis==='link'?'link':'public',updated_at:new Date().toISOString()};var r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'});if(r.error&&/visibility/.test(r.error.message||'')){if(vis==='link')return'「持有連結者可見」需要先在 Supabase 執行 deck-visibility.sql。';delete row.visibility;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error&&/author_avatar/.test(r.error.message||'')){delete row.author_avatar;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error)return pubErr(r.error);await myPub(true);PUB=[];return''}
+async function pubPut(n,dk,vis){var row={user_id:user.id,author:uname(user),author_avatar:avUrl(user)||null,name:n,deck:dk,legend:legId(dk),visibility:vis==='link'?'link':'public',updated_at:new Date().toISOString()};var r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'});if(r.error&&/visibility/.test(r.error.message||'')){if(vis==='link')return'「持有連結者可見」需要先在 Supabase 執行 deck-visibility.sql。';delete row.visibility;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error&&/author_avatar/.test(r.error.message||'')){delete row.author_avatar;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error)return pubErr(r.error);await myPub(true);PUB=[];coverPub(n,dk);return''}
 async function pubDrop(n){var r=await sb.from('shared_decks').delete().eq('user_id',user.id).eq('name',n);if(r.error)return pubErr(r.error);await myPub(true);PUB=PUB.filter(function(p){return!(p.user_id===user.id&&p.name===n)});return''}
 function svDlg(name,v0,canPub,why,noName){return new Promise(function(res){var T=function(x){try{return xOn()?tx(x):x}catch(e){return x}},bg=document.createElement('div');bg.className='impbg udbg';bg.style.display='flex';
 var op=function(v,ic,t,d,dis){return'<button type="button" class="svo'+(dis?' dis':'')+'" data-v="'+v+'"'+(dis?' disabled':'')+'><span class="svi">'+ic+'</span><span class="svt"><b>'+T(t)+'</b><span class="m">'+T(d)+'</span></span><span class="svk"></span></button>'};
@@ -1839,7 +1839,7 @@ function hcover(){var E=document.getElementById('vw'),h=E&&E.querySelector('.vhd
   var ov=document.createElement('div');ov.className='hpo';
   var cur=fan[2]&&fan[2].id;
   ov.innerHTML='<div class="hpp"><div class="hpt"><b>'+(TR?'選擇第三張展示卡（所有人可見）':'選擇第三張展示卡')+'</b><button class="hpa">自動</button><button class="hpx">✕</button></div><div class="hpg">'+mk.map(function(o){var q=pic(o.c);return'<div class="hpi'+(o.c.id===cur?' on':'')+'" data-i="'+esc(o.c.id)+'">'+(q?'<img src="'+esc(q)+'" data-o="'+esc(o.c.img)+'" alt="" onerror="if(this.dataset.f||!this.dataset.o){this.remove()}else{this.dataset.f=1;this.src=this.dataset.o}">':'')+'<span>'+esc((typeof N==='function'?N(o.c):o.c.name)||'')+'</span></div>'}).join('')+'</div></div>';
-  async function done(v){if(TR){if(!ISADM||!sb){ov.remove();return}var r;try{r=await sb.from('tour_decks').update({cover3:v||null}).eq('id',TR.id).select()}catch(e){r={error:e}}if(r.error||!r.data||!r.data.length){ov.remove();msg('第三張展示卡儲存失敗，請確認已執行 tour-cover3.sql。');return}TR.cover3=v||null;ov.remove();rview();return}try{if(v)store[dk]=v;else delete store[dk];localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}ov.remove();var o=h.querySelector('.hcv');rview()}
+  async function done(v){if(TR){if(!ISADM||!sb){ov.remove();return}var r;try{r=await sb.from('tour_decks').update({cover3:v||null}).eq('id',TR.id).select()}catch(e){r={error:e}}if(r.error||!r.data||!r.data.length){ov.remove();msg('第三張展示卡儲存失敗，請確認已執行 tour-cover3.sql。');return}TR.cover3=v||null;ov.remove();rview();coverTour(TR);return}try{if(v)store[dk]=v;else delete store[dk];localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}ov.remove();var o=h.querySelector('.hcv');rview()}
   ov.addEventListener('click',function(e){var x=e.target;if(x===ov||x.classList.contains('hpx')){ov.remove();return}if(x.classList.contains('hpa')){done(null);return}var i=x.closest&&x.closest('.hpi');if(i)done(i.dataset.i)});
   document.body.appendChild(ov)});
  if(!TR||ISADM)wrap.classList.add('hpk');
@@ -2317,7 +2317,7 @@ var rg=$('trg').querySelector('.on'),row={name:nmv,event:ev,region:rg?rg.getAttr
 if(d){row.deck=JSON.parse(JSON.stringify(d.deck));row.legend=legId(d.deck)}
 var b=$('tsv');b.disabled=true;var r;try{r=id?await sb.from('tour_decks').update(row).eq('id',id).select():await sb.from('tour_decks').insert(Object.assign({created_by:user.id},row)).select()}catch(e){r={error:e}}b.disabled=false;
 if(r.error){uiMsg((id?'儲存':'上傳')+'失敗',tourErr(r.error));return}
-var nr=r.data&&r.data[0];closeTour();
+var nr=r.data&&r.data[0];closeTour();if(nr&&(d||id)){var ct=TOUR.filter(function(x){return x.id===nr.id})[0];coverTour(Object.assign({},ct||{},nr))}
 if(id){TOUR=TOUR.map(function(x){return x.id===id?Object.assign({},x,row,nr||{}):x});if(VSRC&&VSRC.tour&&VSRC.tour.id===id){var t=TOUR.filter(function(x){return x.id===id})[0]||Object.assign({},VSRC.tour,row);VSRC={name:t.name,deck:t.deck,tour:t};rview()}uiMsg('已儲存','已更新賽場牌組。')}
 else{TQ.last={event:row.event,event_date:row.event_date,region:row.region};if(nr)TOUR.push(nr);TOUR.sort(tourCmp);uiMsg('已上傳','已上傳到賽場牌組。');if(curTab!==9)tab(9);else rtour()}}
 async function tourDel(){var t=VSRC&&VSRC.tour;if(!t||!ISADM||!sb)return;if(!await uiDlg({title:'刪除賽場牌組',msg:'要刪除賽場牌組「'+t.name+'」嗎？',ok:'刪除',danger:true}))return;var r=await sb.from('tour_decks').delete().eq('id',t.id);if(r.error){uiMsg('刪除失敗',tourErr(r.error));return}TOUR=TOUR.filter(function(x){return x.id!==t.id});VSRC=null;tab(9)}
@@ -2632,6 +2632,46 @@ async function newsDel(id){var n=(NEWS||[]).filter(function(x){return String(x.i
 
 var _rhN=rhome;rhome=function(){var r=_rhN.apply(this,arguments);try{newsLd()}catch(e){}return r};
 var _caN=chkAdm;chkAdm=async function(){var r=await _caN.apply(this,arguments);try{newsRender()}catch(e){}return r};
+
+/* ===== 分享預覽封面圖（1200x630，與牌組頁封面相同樣式） ===== */
+function cvLoad(u){return new Promise(function(res){if(!u){res(null);return}var i=new Image();i.crossOrigin='anonymous';i.onload=function(){res(i)};i.onerror=function(){res(null)};i.src=u})}
+async function cvLoadX(u){var i=await cvLoad(u);if(!i&&/^https?:/i.test(u))i=await cvLoad('https://wsrv.nl/?url='+encodeURIComponent(u)+'&w=640');return i}
+async function cvCard(c){return(await cvLoadX(pic(c)))||(c.img&&pic(c)!==c.img?await cvLoadX(c.img):null)}
+function cvFan(u,pk){var leg=null,mk=[],k,c;for(k in u.main){c=nm(k);if(!c)continue;var x=sec(c);if(x==='L'){if(!leg)leg=c}else if(x==='M')mk.push({c:c,n:u.main[k]})}
+ mk.sort(function(a,b){return(b.n-a.n)||((Number(b.c.cost)||0)-(Number(a.c.cost)||0))});
+ var used={},fan=[],chc=u.champ&&nm(u.champ),sg=null,pc=pk&&u.main[pk]?nm(pk):null;
+ mk.forEach(function(o){if(!sg){try{if(isSig(o.c))sg=o.c}catch(e){}}});
+ function add(c){if(c&&!used[c.id]&&fan.length<3){used[c.id]=1;fan.push(c)}}
+ add(chc);add(sg);if(pc&&sec(pc)==='M')add(pc);mk.forEach(function(o){add(o.c)});return{leg:leg,fan:fan}}
+function cvRR(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+async function makeCover(dk,pk){var u=unpack(dk),F=cvFan(u,pk),cv=F.leg||F.fan[0];if(!cv)return null;
+ var W=1200,H=630,C=document.createElement('canvas');C.width=W;C.height=H;var x=C.getContext('2d');x.fillStyle='#0A1428';x.fillRect(0,0,W,H);
+ var art=await cvLoad('images/legend-art/'+String(cv.id).toLowerCase().replace(/\*/g,'star')+'.webp'),crop=null;
+ if(!art){art=await cvCard(cv);if(art){var aw=art.naturalWidth,ah=art.naturalHeight;crop=[aw*.255,ah*.06,aw*.675,ah*.515]}}
+ function cover(img,dx,dy,dw,dh){var sx=0,sy=0,sw=img.naturalWidth,sh=img.naturalHeight;if(crop){sx=crop[0];sy=crop[1];sw=crop[2];sh=crop[3]}var r=Math.max(dw/sw,dh/sh),cw=dw/r,ch=dh/r;x.drawImage(img,sx+(sw-cw)/2,sy+(sh-ch)/2,cw,ch,dx,dy,dw,dh)}
+ if(art){x.save();x.filter='blur(42px) saturate(1.25)';x.globalAlpha=.85;cover(art,-60,-60,W+120,H+120);x.restore();
+  var L2=document.createElement('canvas'),lw=Math.round(W*.58);L2.width=lw;L2.height=H;var lx=L2.getContext('2d'),sv=x;x=lx;cover(art,0,0,lw,H);x=sv;
+  lx.globalCompositeOperation='destination-in';var g=lx.createLinearGradient(0,0,lw,0);g.addColorStop(0,'#000');g.addColorStop(.62,'#000');g.addColorStop(1,'rgba(0,0,0,0)');lx.fillStyle=g;lx.fillRect(0,0,lw,H);x.drawImage(L2,0,0)}
+ var g1=x.createLinearGradient(0,0,W,0);g1.addColorStop(.4,'rgba(0,0,0,0)');g1.addColorStop(1,'rgba(0,0,0,.28)');x.fillStyle=g1;x.fillRect(0,0,W,H);
+ var g2=x.createLinearGradient(0,H,0,0);g2.addColorStop(0,'rgba(0,0,0,.4)');g2.addColorStop(.45,'rgba(0,0,0,0)');x.fillStyle=g2;x.fillRect(0,0,W,H);
+ var S=3,cw=96*S,ch=134*S,P=[[2,144,-4,-6],[1,8,-4,8],[0,78,-14,-3]];
+ for(var i=0;i<P.length;i++){var p=P[i],c=F.fan[p[0]];if(!c)continue;var im=await cvCard(c);if(!im)continue;
+  var cx=W-p[1]*S-cw/2,cy=H-p[2]*S-ch/2;x.save();x.translate(cx,cy);x.rotate(p[3]*Math.PI/180);x.shadowColor='rgba(0,0,0,.6)';x.shadowBlur=54;x.shadowOffsetY=18;
+  cvRR(x,-cw/2,-ch/2,cw,ch,21);x.fillStyle='#000';x.fill();x.shadowColor='transparent';x.save();x.clip();
+  var r=Math.max(cw/im.naturalWidth,ch/im.naturalHeight),dw=im.naturalWidth*r,dh=im.naturalHeight*r;x.drawImage(im,-dw/2,-dh/2,dw,dh);x.restore();
+  cvRR(x,-cw/2,-ch/2,cw,ch,21);x.lineWidth=3;x.strokeStyle='rgba(255,255,255,.28)';x.stroke();x.restore()}
+ var doms=(cv.dom||[]).filter(function(g){return g!=='Colorless'}).slice(0,2);
+ for(var j=0;j<doms.length;j++){var dm=zh._domicons||{},du='';for(var q in dm)if(String(q).toLowerCase()===String(doms[j]).toLowerCase()){du=dm[q];break}
+  var di=await cvLoad(du||'images/icons/'+doms[j]+'.svg'),ox=30+j*108,oy=30;x.save();x.beginPath();x.arc(ox+45,oy+45,45,0,Math.PI*2);x.fillStyle='rgba(0,0,0,.6)';x.fill();x.lineWidth=3;x.strokeStyle='rgba(255,255,255,.2)';x.stroke();x.restore();
+  if(di)x.drawImage(di,ox+15,oy+15,60,60)}
+ return await new Promise(function(res){try{C.toBlob(function(b){res(b)},'image/jpeg',.86)}catch(e){res(null)}})}
+async function coverUp(path,dk,pk){if(!sb||!user)return null;var b=null;try{b=await makeCover(dk,pk)}catch(e){console.warn('cover draw',e)}if(!b)return null;
+ var r=await sb.storage.from('covers').upload(path,b,{upsert:true,contentType:'image/jpeg',cacheControl:'300'});if(r.error){console.warn('cover upload',r.error.message);return null}
+ return sb.storage.from('covers').getPublicUrl(path).data.publicUrl+'?v='+Date.now()}
+function cv3Local(keys){try{var s=JSON.parse(localStorage.getItem('rb_cv3')||'{}');for(var i=0;i<keys.length;i++)if(s[keys[i]])return s[keys[i]]}catch(e){}return''}
+async function coverPub(n,dk){try{var q=await sb.from('shared_decks').select('id').eq('user_id',user.id).eq('name',n).maybeSingle();if(q.error||!q.data)return;var id=q.data.id;
+ var u=await coverUp('u/'+user.id+'/'+id+'.jpg',dk,cv3Local(['p'+id,'n'+n]));if(u)await sb.from('shared_decks').update({cover:u}).eq('id',id)}catch(e){console.warn('coverPub',e)}}
+async function coverTour(t){try{if(!ISADM||!t||!t.id||!t.deck)return;var u=await coverUp('t/'+t.id+'.jpg',t.deck,t.cover3||'');if(u){await sb.from('tour_decks').update({cover:u}).eq('id',t.id);t.cover=u}}catch(e){console.warn('coverTour',e)}}
 </script>
 </body>
 </html>
