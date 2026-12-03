@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<head>
+<head><base href="/">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>峽谷秘典｜符文戰場 Riftbound 查卡與組牌工具</title>
@@ -1073,7 +1073,7 @@ if(!o){o=document.createElement('div');o.id='cm';o.style.cssText='position:fixed
 o.onclick=function(ev){if(ev.target===o)closeCard()};document.body.appendChild(o);document.body.style.overflow='hidden';if(!re){try{history.pushState({rbm:1},'')}catch(x){}}}
 o.innerHTML=h}
 var _pp=0;
-var _cmBack=0;window.addEventListener('popstate',function(e){if(_cmBack){_cmBack=0;return}if($('cm')){closeCard(true);return}var tw=$('tsw');if(tw&&tw.className==='open'){closeTS();try{history.pushState({t:curTab,i:vi},'')}catch(x){}return}var s=e.state;if(s&&s.t===6&&/^#\/(public|tour)\//.test(location.hash)){_pp=1;rtGo(location.hash).then(function(){_pp=0},function(){_pp=0});return}if(s&&s.t!=null&&(s.t!==curTab||s.t===6)){_pp=1;if(s.t===6){vi=s.i;VSRC=null}var b4=curTab;try{tab(s.t)}finally{_pp=0}if(curTab===b4){try{history.pushState({t:curTab,i:vi},'')}catch(x){}}}});
+var _cmBack=0;window.addEventListener('popstate',function(e){if(_cmBack){_cmBack=0;return}if($('cm')){closeCard(true);return}var tw=$('tsw');if(tw&&tw.className==='open'){closeTS();try{history.pushState({t:curTab,i:vi},'')}catch(x){}return}var s=e.state;if(s&&s.t===6&&/^#\/(public|tour)\//.test(rtCur())){_pp=1;rtGo(rtCur()).then(function(){_pp=0},function(){_pp=0});return}if(s&&s.t!=null&&(s.t!==curTab||s.t===6)){_pp=1;if(s.t===6){vi=s.i;VSRC=null}var b4=curTab;try{tab(s.t)}finally{_pp=0}if(curTab===b4){try{history.pushState({t:curTab,i:vi},'')}catch(x){}}}});
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')closeCard()});
 function N(c){return L==='zh'&&Z(c).name?Z(c).name:c.name}
 function X(c){return L==='zh'&&Z(c).text?Z(c).text:c.text}
@@ -1259,7 +1259,7 @@ if(sb&&user){try{await sb.from('decks').delete().eq('name',old)}catch(e){}push(n
 async function dkVis(i){var d=saved[i];if(!d||!user||!sb)return;await myPub();var lg=!!legId(d.deck),R=await svDlg(d.name,visOf(d.name)||'private',lg,lg?'':'需要先選擇傳奇',true);if(!R)return;var was=visOf(d.name),e='';if(R.vis==='private'){if(was&&was!=='private')e=await pubDrop(d.name)}else e=await pubPut(d.name,d.deck,R.vis);if(e){uiMsg('操作失敗',e);return}rsaved()}
 async function dkCode(i){var d=saved[i];if(!d)return;var r=dcEncode(unpack(d.deck));try{await navigator.clipboard.writeText(r.code);uiMsg('','已複製牌組代碼。'+(r.bad.length?'\n以下卡片無法編入代碼，已略過：'+r.bad.join('、'):''))}catch(e){uiDlg({title:'牌組代碼',msg:r.code,cancel:false})}}
 function dkExp(i,m){VSRC=null;vi=i;if(m==='i'){shareView();return}if(m==='f'){EXP_FLAT=true;shareView().then(function(){EXP_FLAT=false},function(){EXP_FLAT=false});return}openExp();expDo('t')}
-async function copyDeckLink(id){var u=location.origin+location.pathname+'#/public/'+encodeURIComponent(id);try{await navigator.clipboard.writeText(u);uiMsg('','已複製連結。')}catch(e){uiDlg({title:'牌組連結',msg:u,cancel:false})}}
+async function copyDeckLink(id){var u=location.origin+'/public/'+encodeURIComponent(id);try{await navigator.clipboard.writeText(u);uiMsg('','已複製連結。')}catch(e){uiDlg({title:'牌組連結',msg:u,cancel:false})}}
 function visOf(n){if(!user||!sb||!MYPUB)return'';var m=MYPUB.filter(function(x){return x.name===n})[0];return m?(m.visibility==='link'?'link':'public'):'private'}
 function visPill(n){var v=visOf(n);return!v?'':v==='public'?'<span class="chp vpl">🌐 所有人可見</span>':v==='link'?'<span class="chp vpl">🔗 持有連結者可見</span>':'<span class="chp vpl">🔒 僅自己可見</span>'}
 function visTag(n){var v=visOf(n);return!v?'':' · '+(v==='public'?'<span class="vtg pb">🌐 所有人可見</span>':v==='link'?'<span class="vtg pb">🔗 持有連結者可見</span>':'<span class="vtg">🔒 僅自己可見</span>')}
@@ -2364,7 +2364,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 function hdAv(){var a=$('hav'),s=$('sbav');if(a&&s){a.textContent=s.textContent;a.className=s.className;a.style.cssText=s.style.cssText}}
 var RT={11:'shop',0:'',1:'cards',2:'decks',3:'data',4:'settings',5:'decks',7:'records',8:'public',9:'tour',10:'notifications'},_rtRep=0,_rtFirst=1;
 function rtHash(n){if(n===6){var d=vDeck();if(VSRC&&VSRC.tour)return'#/tour/'+encodeURIComponent(VSRC.tour.id);if(VSRC&&VSRC.pub)return'#/public/'+encodeURIComponent(VSRC.pub.id);if(d)return'#/decks/'+encodeURIComponent(d.name);return'#/decks'}var h=RT[n];return h?'#/'+h:location.pathname+location.search}
-function rtNav(n){try{history[_rtRep?'replaceState':'pushState']({t:n,i:vi},'',rtHash(n))}catch(x){}}
+function rtCur(){var h=location.hash;if(/^#\/./.test(h))return h;var p=location.pathname.replace(/^\/+|\/+$/g,'');return p&&!/\.html?$/i.test(p)?'#/'+p:''}
+function rtUrl(n){var u=n===0?'/':rtHash(n);if(u.charAt(0)==='#')u='/'+u.replace(/^#\/?/,'');return u}
+function rtNav(n){try{history[_rtRep?'replaceState':'pushState']({t:n,i:vi},'',rtUrl(n))}catch(x){}}
 async function rtGo(h){h=String(h||'').replace(/^#\/?/,'');var p=h.split('/'),a=p[0]||'',b=p.slice(1).join('/');try{b=decodeURIComponent(b)}catch(e){}
 var M={shop:11,'':0,cards:1,decks:5,data:3,settings:4,records:7,'public':8,tour:9,notifications:10};
 if(a==='card'&&b){tab(1);var c=nm(b)||(typeof nmLoose==='function'?nmLoose(b):null);if(c)openCard(encodeURIComponent(c.id));else _rtCard=b;return}
@@ -2473,9 +2475,9 @@ var PTL='<svg class="ptl" viewBox="0 0 24 24" width="18" height="18" aria-hidden
 function lgLink(){return '<a class="lgn" onclick="tab(4)">你還沒有登入喔，點我登入</a>'}
 function svLock(){var b=$('svb'),h=$('svh');if(b)b.disabled=!user;if(h)h.style.display=user?'none':''}
 function uiAcc(){svLock();try{avBox()}catch(e){}sbUser();$('ast').textContent=user?'已登入：'+uname(user):'尚未登入';if(user){$('aem').textContent=user.email||'';if(document.activeElement!==$('un2'))$('un2').value=uname(user)}$('lf').classList.toggle('hide',!!user);$('lo').classList.toggle('hide',!user)}
-async function signUp(){if(!sb){am('無法連線帳號服務。');return}var un=$('un').value.trim();if(!un){am('請先輸入使用者名稱。');return}var r=await sb.auth.signUp({email:$('em').value.trim(),password:$('pw').value,options:{emailRedirectTo:location.origin+location.pathname,data:{name:un,display_name:un}}});am(r.error?(/rate limit/i.test(r.error.message)?'寄信次數已達上限，請約 1 小時後再試（若已註冊過，可直接登入）。':/already registered/i.test(r.error.message)?'這個電子郵件已註冊，請直接登入。':'註冊失敗：'+r.error.message):'註冊成功，請到信箱點確認連結後再回來登入。')}
+async function signUp(){if(!sb){am('無法連線帳號服務。');return}var un=$('un').value.trim();if(!un){am('請先輸入使用者名稱。');return}var r=await sb.auth.signUp({email:$('em').value.trim(),password:$('pw').value,options:{emailRedirectTo:location.origin+'/',data:{name:un,display_name:un}}});am(r.error?(/rate limit/i.test(r.error.message)?'寄信次數已達上限，請約 1 小時後再試（若已註冊過，可直接登入）。':/already registered/i.test(r.error.message)?'這個電子郵件已註冊，請直接登入。':'註冊失敗：'+r.error.message):'註冊成功，請到信箱點確認連結後再回來登入。')}
 async function signIn(){if(!sb){am('無法連線帳號服務。');return}var r=await sb.auth.signInWithPassword({email:$('em').value.trim(),password:$('pw').value});am(r.error?'登入失敗：'+r.error.message:'')}
-async function googleIn(){if(!sb){am('無法連線帳號服務。');return}am('');var r=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});if(r&&r.error)am('Google 登入失敗：'+r.error.message)}
+async function googleIn(){if(!sb){am('無法連線帳號服務。');return}am('');var r=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+'/'}});if(r&&r.error)am('Google 登入失敗：'+r.error.message)}
 async function signOut(){if(sb)await sb.auth.signOut()}
 var cloudSt=null;function setCloud(v){cloudSt=v;if(curTab===5)rsaved()}
 async function sync(){if(!sb||!user)return;setCloud(null);var r=await sb.from('decks').select('name,deck');if(r.error){am('同步失敗：'+r.error.message);setCloud(false);return}
@@ -2573,7 +2575,7 @@ applyName();fill();render();cnt();rhome();loadPublic();enInit();svLock();spInit(
 window.addEventListener('beforeunload',function(e){try{if(curTab===2&&(anyCards()||champ||$('dn').value.trim()||ld('rb_edn',''))){e.preventDefault();e.returnValue='';return ''}}catch(x){}});
 try{history.replaceState({t:0,i:-1},'')}catch(e){}
 var _rtEd=false;try{if(sessionStorage.getItem('rb_t2')&&(anyCards()||champ||ld('rb_edn',''))){_rtRep=1;tab(2);_rtRep=0;_rtEd=true}}catch(e){}
-if(!_rtEd&&/^#\/./.test(location.hash))rtStart(location.hash);
+if(!_rtEd&&rtCur())rtStart(rtCur());
 </script>
 <script>var LFI='<input id="un" placeholder="使用者名稱（註冊時填寫）" maxlength="20" autocomplete="nickname"><input id="em" type="email" placeholder="電子郵件" autocomplete="email"><input id="pw" type="password" placeholder="密碼（至少 6 個字元）" autocomplete="current-password">';function lfSync(){try{var e=document.getElementById('lfi');if(!e)return;var on=(typeof curTab!=='undefined'&&curTab===4)&&!(typeof user!=='undefined'&&user);if(on&&!e.firstChild)e.innerHTML=LFI;else if(!on&&e.firstChild)e.innerHTML=''}catch(x){}}
 (function(){var t=window.tab,u=window.uiAcc;if(typeof t==='function')window.tab=function(){var r=t.apply(this,arguments);lfSync();return r};if(typeof u==='function')window.uiAcc=function(){var r=u.apply(this,arguments);lfSync();return r};window.addEventListener('hashchange',function(){setTimeout(lfSync,0)});setInterval(lfSync,1500);lfSync()})()</script>
