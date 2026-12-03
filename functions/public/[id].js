@@ -42,23 +42,25 @@ async function legendInfo(env, origin, leg) {
 async function deckInfo(env, origin, id) {
   if (KIND === 'public') {
     let d = await sbGet('/rest/v1/rpc/get_shared_deck', { method: 'POST', body: JSON.stringify({ did: id }) });
-    if (!d) d = await sbGet('/rest/v1/shared_decks?id=eq.' + encodeURIComponent(id) + '&select=name,author,legend');
+    if (!d) d = await sbGet('/rest/v1/shared_decks?id=eq.' + encodeURIComponent(id) + '&select=name,author,legend,cover');
     if (!d || !d.name) return null;
     const lg = await legendInfo(env, origin, d.legend);
     return {
       title: d.name + '｜峽谷秘典',
       desc: (d.author ? d.author + ' 的牌組' : '玩家公開牌組') + (lg && lg.name ? '・傳奇：' + lg.name : '') + '｜符文戰場 Riftbound',
-      img: lg && lg.img,
+      img: d.cover || (lg && lg.img),
+      wide: !!d.cover,
     };
   }
-  const t = await sbGet('/rest/v1/tour_decks?id=eq.' + encodeURIComponent(id) + '&select=name,event,placing,player,legend');
+  const t = await sbGet('/rest/v1/tour_decks?id=eq.' + encodeURIComponent(id) + '&select=name,event,placing,player,legend,cover');
   if (!t || !t.name) return null;
   const lg = await legendInfo(env, origin, t.legend);
   const ev = [t.event, t.placing].filter(Boolean).join(' ');
   return {
     title: t.name + '｜峽谷秘典 賽場牌組',
     desc: [ev, t.player, lg && lg.name ? '傳奇：' + lg.name : ''].filter(Boolean).join('・') + '｜符文戰場 Riftbound',
-    img: lg && lg.img,
+    img: t.cover || (lg && lg.img),
+    wide: !!t.cover,
   };
 }
 
@@ -88,8 +90,8 @@ export async function onRequest(ctx) {
       .on('meta[property="og:image"]', set(info.img))
       .on('meta[name="twitter:image"]', set(info.img))
       .on('meta[property="og:image:alt"]', set(info.title))
-      .on('meta[property="og:image:width"]', { element(e) { e.remove(); } })
-      .on('meta[property="og:image:height"]', { element(e) { e.remove(); } });
+      .on('meta[property="og:image:width"]', info.wide ? set('1200') : { element(e) { e.remove(); } })
+      .on('meta[property="og:image:height"]', info.wide ? set('630') : { element(e) { e.remove(); } });
   }
   const res = rw.transform(page);
   const h = new Headers(res.headers);
