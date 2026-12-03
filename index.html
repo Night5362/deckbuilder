@@ -958,7 +958,7 @@ MainDeck:
 </section>
 <section id="s6" class="hide"><div id="vw"></div></section>
 <section id="s8" class="hide">
-<div class="r" style="align-items:center;margin-top:6px"><h3 style="margin:0">公開牌組</h3><button class="btn hide" id="pmodb" style="flex:none;width:auto;padding:6px 12px" onclick="modToggle()">檢舉管理</button></div>
+<div class="r" style="align-items:center;margin-top:6px"><h3 style="margin:0">公開牌組</h3><div class="row" style="flex:none;gap:6px;margin:0"><button class="btn hide" id="cvfb" style="flex:none;width:auto;padding:6px 12px" onclick="coverFill()">補齊封面</button><button class="btn hide" id="pmodb" style="flex:none;width:auto;padding:6px 12px" onclick="modToggle()">檢舉管理</button></div></div>
 <div class="m" style="margin:-4px 0 10px">其他玩家分享的牌組，可以查看內容並轉存到自己的牌組。要分享自己的牌組，請在構築牌組按「儲存牌組」時，把「誰可以看到」選為「所有人可見」。</div>
 <div class="pubf"><input id="pubq" placeholder="搜尋牌組名稱、分享者或傳奇…" oninput="PUBQ.q=this.value;rpub()"><select id="publeg" onchange="PUBQ.leg=this.value;rpub()"><option value="">所有傳奇</option></select><select id="pubsort" onchange="PUBQ.sort=this.value;rpub()"><option value="new">最新分享</option><option value="likes">最多讚</option><option value="saves">最多轉存</option></select><button class="btn" style="flex:none;width:auto;padding:8px 14px" onclick="PUB=[];pubLoad()">重新整理</button></div>
 <div id="pmod" class="c hide"><b>檢舉管理（管理員）</b><div class="m" style="margin:4px 0 8px">被檢舉或已隱藏的公開牌組。恢復顯示時會一併清除檢舉，避免再被自動隱藏。</div><div id="pmodl"></div></div>
@@ -1264,7 +1264,7 @@ function visOf(n){if(!user||!sb||!MYPUB)return'';var m=MYPUB.filter(function(x){
 function visPill(n){var v=visOf(n);return!v?'':v==='public'?'<span class="chp vpl">🌐 所有人可見</span>':v==='link'?'<span class="chp vpl">🔗 持有連結者可見</span>':'<span class="chp vpl">🔒 僅自己可見</span>'}
 function visTag(n){var v=visOf(n);return!v?'':' · '+(v==='public'?'<span class="vtg pb">🌐 所有人可見</span>':v==='link'?'<span class="vtg pb">🔗 持有連結者可見</span>':'<span class="vtg">🔒 僅自己可見</span>')}
 function legId(dk){var u=unpack(dk);for(var k in u.main){var c=nm(k);if(c&&sec(c)==='L')return k}return''}
-async function pubPut(n,dk,vis){var row={user_id:user.id,author:uname(user),author_avatar:avUrl(user)||null,name:n,deck:dk,legend:legId(dk),visibility:vis==='link'?'link':'public',updated_at:new Date().toISOString()};var r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'});if(r.error&&/visibility/.test(r.error.message||'')){if(vis==='link')return'「持有連結者可見」需要先在 Supabase 執行 deck-visibility.sql。';delete row.visibility;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error&&/author_avatar/.test(r.error.message||'')){delete row.author_avatar;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error)return pubErr(r.error);await myPub(true);PUB=[];coverPub(n,dk);return''}
+async function pubPut(n,dk,vis){var _sd=saved.filter(function(x){return x.name===n})[0];if(_sd&&_sd.deck&&_sd.deck.c3&&dk&&!dk.c3)dk=Object.assign({},dk,{c3:_sd.deck.c3});var row={user_id:user.id,author:uname(user),author_avatar:avUrl(user)||null,name:n,deck:dk,legend:legId(dk),visibility:vis==='link'?'link':'public',updated_at:new Date().toISOString()};var r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'});if(r.error&&/visibility/.test(r.error.message||'')){if(vis==='link')return'「持有連結者可見」需要先在 Supabase 執行 deck-visibility.sql。';delete row.visibility;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error&&/author_avatar/.test(r.error.message||'')){delete row.author_avatar;r=await sb.from('shared_decks').upsert(row,{onConflict:'user_id,name'})}if(r.error)return pubErr(r.error);await myPub(true);PUB=[];coverPub(n,dk);return''}
 async function pubDrop(n){var r=await sb.from('shared_decks').delete().eq('user_id',user.id).eq('name',n);if(r.error)return pubErr(r.error);await myPub(true);PUB=PUB.filter(function(p){return!(p.user_id===user.id&&p.name===n)});return''}
 function svDlg(name,v0,canPub,why,noName){return new Promise(function(res){var T=function(x){try{return xOn()?tx(x):x}catch(e){return x}},bg=document.createElement('div');bg.className='impbg udbg';bg.style.display='flex';
 var op=function(v,ic,t,d,dis){return'<button type="button" class="svo'+(dis?' dis':'')+'" data-v="'+v+'"'+(dis?' disabled':'')+'><span class="svi">'+ic+'</span><span class="svt"><b>'+T(t)+'</b><span class="m">'+T(d)+'</span></span><span class="svk"></span></button>'};
@@ -1823,7 +1823,7 @@ function hcover(){var E=document.getElementById('vw'),h=E&&E.querySelector('.vhd
  function add(c){if(c&&!used[c.id]&&fan.length<3){used[c.id]=1;fan.push(c)}}
  var KEY='rb_cv3',dk=(d.id!=null?'p'+d.id:(VSRC&&VSRC.id!=null?'p'+VSRC.id:'n'+(d.name||vi))),store={};
  try{store=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
- var TR=VSRC&&VSRC.tour?VSRC.tour:null,pk=TR?(TR.cover3||''):store[dk],pc=pk&&u.main[pk]?nm(pk):null;
+ var TR=VSRC&&VSRC.tour?VSRC.tour:null,OWN=!VSRC,RAW=d.deck||{},pk=TR?(TR.cover3||''):OWN?(RAW.c3||store[dk]||''):(store[dk]||RAW.c3||''),pc=pk&&u.main[pk]?nm(pk):null;if(OWN&&!RAW.c3&&store[dk]&&u.main[store[dk]])setOwnC3(d,store[dk],1);
  add(chc);add(sg);if(pc&&sec(pc)==='M')add(pc);mk.forEach(function(o){add(o.c)});if(!leg&&!fan.length)return;
  var cv=leg||fan[0],im=pic(cv),doms=(cv.dom||[]).filter(function(g){return g!=='Colorless'}).slice(0,2);
  var ic=doms.map(function(g){return'<span class="hic">'+domIc(g,20)+'</span>'}).join('');
@@ -1839,7 +1839,7 @@ function hcover(){var E=document.getElementById('vw'),h=E&&E.querySelector('.vhd
   var ov=document.createElement('div');ov.className='hpo';
   var cur=fan[2]&&fan[2].id;
   ov.innerHTML='<div class="hpp"><div class="hpt"><b>'+(TR?'選擇第三張展示卡（所有人可見）':'選擇第三張展示卡')+'</b><button class="hpa">自動</button><button class="hpx">✕</button></div><div class="hpg">'+mk.map(function(o){var q=pic(o.c);return'<div class="hpi'+(o.c.id===cur?' on':'')+'" data-i="'+esc(o.c.id)+'">'+(q?'<img src="'+esc(q)+'" data-o="'+esc(o.c.img)+'" alt="" onerror="if(this.dataset.f||!this.dataset.o){this.remove()}else{this.dataset.f=1;this.src=this.dataset.o}">':'')+'<span>'+esc((typeof N==='function'?N(o.c):o.c.name)||'')+'</span></div>'}).join('')+'</div></div>';
-  async function done(v){if(TR){if(!ISADM||!sb){ov.remove();return}var r;try{r=await sb.from('tour_decks').update({cover3:v||null}).eq('id',TR.id).select()}catch(e){r={error:e}}if(r.error||!r.data||!r.data.length){ov.remove();msg('第三張展示卡儲存失敗，請確認已執行 tour-cover3.sql。');return}TR.cover3=v||null;ov.remove();rview();coverTour(TR);return}try{if(v)store[dk]=v;else delete store[dk];localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}ov.remove();var o=h.querySelector('.hcv');rview()}
+  async function done(v){if(TR){if(!ISADM||!sb){ov.remove();return}var r;try{r=await sb.from('tour_decks').update({cover3:v||null}).eq('id',TR.id).select()}catch(e){r={error:e}}if(r.error||!r.data||!r.data.length){ov.remove();msg('第三張展示卡儲存失敗，請確認已執行 tour-cover3.sql。');return}TR.cover3=v||null;ov.remove();rview();coverTour(TR);return}if(OWN){ov.remove();await setOwnC3(d,v||'');rview();return}try{if(v)store[dk]=v;else delete store[dk];localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}ov.remove();var o=h.querySelector('.hcv');rview()}
   ov.addEventListener('click',function(e){var x=e.target;if(x===ov||x.classList.contains('hpx')){ov.remove();return}if(x.classList.contains('hpa')){done(null);return}var i=x.closest&&x.closest('.hpi');if(i)done(i.dataset.i)});
   document.body.appendChild(ov)});
  if(!TR||ISADM)wrap.classList.add('hpk');
@@ -2180,7 +2180,7 @@ deck={};side={};champ='';$('dn').value='';sv('rb_deck',deck);sv('rb_side',side);
 async function saveDeck(){if(!user){svLock();return}if(!anyCards()){alert('牌組是空的');return}
 var n0=$('dn').value.trim()||'未命名牌組',mp=sb?await myPub():null,mw=mp&&mp.filter(function(x){return x.name===n0})[0],was=mw?(mw.visibility==='link'?'link':'public'):'private',lg=!!legId(pack()),why=!sb?'需要雲端連線':(!lg?'需要先選擇傳奇':'');
 var R=await svDlg(n0,was,!!sb&&lg,why);if(!R)return;var n=R.name;$('dn').value=n;var wasN=!!(mp&&mp.some(function(x){return x.name===n}));
-saved=saved.filter(function(d){return d.name!==n});saved.push({name:n,deck:JSON.parse(JSON.stringify(pack()))});
+var _o3=(saved.filter(function(d){return d.name===n})[0]||{}).deck;_o3=_o3&&_o3.c3;saved=saved.filter(function(d){return d.name!==n});var _pk=JSON.parse(JSON.stringify(pack()));if(_o3&&_pk.main&&_pk.main[_o3])_pk.c3=_o3;saved.push({name:n,deck:_pk});
 var ok=false;try{localStorage.setItem('rb_saved',JSON.stringify(saved));var chk=JSON.parse(localStorage.getItem('rb_saved')||'[]');ok=chk.some(function(d){return d.name===n})}catch(e){}
 if(!ok){alert('牌組儲存失敗（瀏覽器儲存空間可能已滿），編輯中的內容已保留，請稍後再試。');return}
 var cl=await push(n),pm='';if(sb){var sd=saved.filter(function(d){return d.name===n})[0];if(R.vis!=='private'){var pe=await pubPut(n,sd.deck,R.vis);pm=pe?'（'+pe+'）':(R.vis==='link'?'，持有連結者可以查看':'，已公開到公開牌組')}else if(wasN){var pe2=await pubDrop(n);pm=pe2?'（取消公開失敗：'+pe2+'）':'，已取消公開'}}
@@ -2631,7 +2631,7 @@ async function newsDel(id){var n=(NEWS||[]).filter(function(x){return String(x.i
  var r;try{r=await sb.from('site_news').delete().eq('id',id)}catch(e){r={error:e}}if(r.error){var M=$('nwM');if(M)M.textContent=newsErr(r.error);return}await newsLd(1);newsAdmDraw()}
 
 var _rhN=rhome;rhome=function(){var r=_rhN.apply(this,arguments);try{newsLd()}catch(e){}return r};
-var _caN=chkAdm;chkAdm=async function(){var r=await _caN.apply(this,arguments);try{newsRender()}catch(e){}return r};
+var _caN=chkAdm;chkAdm=async function(){var r=await _caN.apply(this,arguments);try{newsRender()}catch(e){}var cb=$('cvfb');if(cb)cb.classList.toggle('hide',!ISADM);return r};
 
 /* ===== 分享預覽封面圖（1200x630，與牌組頁封面相同樣式） ===== */
 function cvLoad(u){return new Promise(function(res){if(!u){res(null);return}var i=new Image();i.crossOrigin='anonymous';i.onload=function(){res(i)};i.onerror=function(){res(null)};i.src=u})}
@@ -2670,8 +2670,32 @@ async function coverUp(path,dk,pk){if(!sb||!user)return null;var b=null;try{b=aw
  return sb.storage.from('covers').getPublicUrl(path).data.publicUrl+'?v='+Date.now()}
 function cv3Local(keys){try{var s=JSON.parse(localStorage.getItem('rb_cv3')||'{}');for(var i=0;i<keys.length;i++)if(s[keys[i]])return s[keys[i]]}catch(e){}return''}
 async function coverPub(n,dk){try{var q=await sb.from('shared_decks').select('id').eq('user_id',user.id).eq('name',n).maybeSingle();if(q.error||!q.data)return;var id=q.data.id;
- var u=await coverUp('u/'+user.id+'/'+id+'.jpg',dk,cv3Local(['p'+id,'n'+n]));if(u)await sb.from('shared_decks').update({cover:u}).eq('id',id)}catch(e){console.warn('coverPub',e)}}
+ var u=await coverUp('u/'+user.id+'/'+id+'.jpg',dk,(dk&&dk.c3)||cv3Local(['p'+id,'n'+n]));if(u)await sb.from('shared_decks').update({cover:u}).eq('id',id)}catch(e){console.warn('coverPub',e)}}
 async function coverTour(t){try{if(!ISADM||!t||!t.id||!t.deck)return;var u=await coverUp('t/'+t.id+'.jpg',t.deck,t.cover3||'');if(u){await sb.from('tour_decks').update({cover:u}).eq('id',t.id);t.cover=u}}catch(e){console.warn('coverTour',e)}}
+
+/* ===== 管理員：補齊舊牌組封面 ===== */
+async function coverFill(){if(!ISADM||!sb||!user)return;
+ var a=await sb.rpc('admin_decks_nocover'),t=await sb.from('tour_decks').select('id,deck,cover3').is('cover',null);
+ var err=a.error||t.error;if(err){var m=err.message||'';uiMsg('無法補齊封面',/admin_decks_nocover|cover|function|schema cache|does not exist/i.test(m)?'請先在 Supabase 依序執行 share-cover.sql 和 cover-backfill.sql。':m);return}
+ var J=(a.data||[]).map(function(d){return{k:'p',d:d}}).concat((t.data||[]).map(function(d){return{k:'t',d:d}}));
+ if(!J.length){uiMsg('補齊封面','所有公開牌組和賽場牌組都已經有封面了。');return}
+ if(!(await uiConfirm('共有 '+J.length+' 副牌組還沒有封面（公開牌組 '+(a.data||[]).length+' 副、賽場牌組 '+(t.data||[]).length+' 副）。\n\n補齊過程中請保持此頁面開啟，約需 '+Math.max(1,Math.ceil(J.length*1.5/60))+' 分鐘。要開始嗎？',{title:'補齊舊牌組封面',ok:'開始'})))return;
+ var ov=document.createElement('div');ov.className='hpo';ov.innerHTML='<div class="hpp" style="max-width:420px"><div class="hpt"><b>補齊舊牌組封面</b><button class="hpx" id="cvfx">停止</button></div><div style="padding:16px"><div id="cvfm">準備中…</div><div class="m" id="cvff" style="margin-top:8px"></div></div></div>';document.body.appendChild(ov);
+ var stop=0,ok=0,bad=[];$('cvfx').onclick=function(){stop=1;$('cvfx').disabled=true;$('cvfx').textContent='停止中…'};
+ for(var i=0;i<J.length&&!stop;i++){var j=J[i],d=j.d;$('cvfm').textContent='進行中 '+(i+1)+' / '+J.length+'：'+(d.name||'賽場牌組');
+  try{var url=await coverUp(j.k==='p'?'u/'+d.user_id+'/'+d.id+'.jpg':'t/'+d.id+'.jpg',d.deck,j.k==='t'?(d.cover3||''):((d.deck&&d.deck.c3)||''));
+   if(!url)throw new Error('畫圖或上傳失敗');
+   var r=j.k==='p'?await sb.rpc('admin_set_cover',{did:d.id,url:url}):await sb.from('tour_decks').update({cover:url}).eq('id',d.id);
+   if(r.error)throw r.error;ok++}catch(e){bad.push((d.name||d.id)+'：'+(e&&e.message||e))}
+  $('cvff').textContent='完成 '+ok+' 副'+(bad.length?'，失敗 '+bad.length+' 副':'')}
+ ov.remove();TOUR=[];uiMsg(stop?'已停止':'補齊完成','已補上 '+ok+' 副牌組的封面'+(bad.length?'；失敗 '+bad.length+' 副：\n'+bad.slice(0,8).join('\n')+(bad.length>8?'\n…':''):'。'))}
+
+/* 我的牌組：第三張展示卡存進牌組資料（隨雲端同步），已公開的牌組同步更新封面 */
+async function setOwnC3(d,v,silent){if(!d||!d.deck)return;var cur=d.deck.c3||'';if(cur===(v||''))return;if(v)d.deck.c3=v;else delete d.deck.c3;
+ try{localStorage.setItem('rb_saved',JSON.stringify(saved))}catch(e){}
+ if(sb&&user){try{await push(d.name)}catch(e){}
+  try{var q=await sb.from('shared_decks').select('id,deck').eq('user_id',user.id).eq('name',d.name).maybeSingle();
+   if(!q.error&&q.data){var nd=q.data.deck||{};if(v)nd.c3=v;else delete nd.c3;await sb.from('shared_decks').update({deck:nd}).eq('id',q.data.id);coverPub(d.name,nd)}}catch(e){console.warn('c3 pub',e)}}}
 </script>
 </body>
 </html>
