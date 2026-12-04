@@ -33,8 +33,13 @@ async function legendInfo(env, origin, leg) {
   const set = String(c.set || String(c.id).split('-')[0] || '').toLowerCase();
   const sets = Array.isArray(zh._imgsets) ? zh._imgsets : [];
   if (zh._imgdir && sets.indexOf(set) > -1) {
-    const p = '/' + String(zh._imgdir).replace(/^\/+/, '') + String(c.id).toLowerCase().replace(/\*/g, 'star') + (zh._imgext || '.png');
-    try { const h = await env.ASSETS.fetch(new Request(origin + p, { method: 'HEAD' })); if (h.ok) img = origin + p; } catch (e) {}
+    const dir = String(zh._imgdir), f = String(c.id).toLowerCase().replace(/\*/g, 'star') + (zh._imgext || '.png');
+    if (/^https?:\/\//i.test(dir)) {
+      try { const h = await fetch(dir + f, { method: 'HEAD' }); if (h.ok) img = dir + f; } catch (e) {}
+    } else {
+      const p = '/' + dir.replace(/^\/+/, '') + f;
+      try { const h = await env.ASSETS.fetch(new Request(origin + p, { method: 'HEAD' })); if (h.ok) img = origin + p; } catch (e) {}
+    }
   }
   return { name, img };
 }
