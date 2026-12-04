@@ -2441,7 +2441,7 @@ var SB_URL='https://mibivznenhauezbjotjm.supabase.co',SB_KEY='sb_publishable_5sM
 try{sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true,autoRefreshToken:true}})}catch(e){}
 function am(t){$('am').textContent=t}
 /* ===== Cloudflare Turnstile（註冊人機驗證）：TS_KEY 填入 Turnstile 的 Site Key；留空則不啟用 ===== */
-var TS_KEY='',_tsW=null,_tsP=null;
+var TS_KEY='0x4AAAAAAGf07hx6t_Y20c_f',_tsW=null,_tsP=null;
 function tsLoad(){if(window.turnstile)return Promise.resolve(1);if(_tsP)return _tsP;_tsP=new Promise(function(ok){var s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';s.async=true;s.onload=function(){ok(1)};s.onerror=function(){_tsP=null;ok(0)};document.head.appendChild(s)});return _tsP}
 async function tsToken(){if(!TS_KEY)return'';if(!(await tsLoad())||!window.turnstile)return null;var box=$('tsbox');if(!box)return null;if(_tsW!=null){try{turnstile.remove(_tsW)}catch(e){}_tsW=null}box.innerHTML='';
  return new Promise(function(ok){var done=0,f=function(v){if(!done){done=1;ok(v)}};setTimeout(function(){f(null)},90000);try{_tsW=turnstile.render(box,{sitekey:TS_KEY,appearance:'interaction-only',theme:'auto',language:'zh-tw',callback:function(t){f(t)},'error-callback':function(){f(null)}})}catch(e){f(null)}})}
