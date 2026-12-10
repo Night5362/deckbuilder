@@ -1,0 +1,27 @@
+name: dev to main PR
+
+on:
+  schedule:
+    - cron: '0 1 * * *'   # 每天 UTC 01:00 = 台灣時間 09:00
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open PR if dev is ahead of main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          ahead=$(gh api repos/$GH_REPO/compare/main...dev --jq '.ahead_by')
+          existing=$(gh pr list --base main --head dev --state open --json number --jq 'length')
+          if [ "$ahead" -gt 0 ] && [ "$existing" -eq 0 ]; then
+            gh pr create --base main --head dev \
+              --title "dev 同步到 main" \
+              --body "自動建立：dev 有尚未合併到 main 的更新。請先確認 dev 預覽站沒問題，再按 Merge。"
+          fi
