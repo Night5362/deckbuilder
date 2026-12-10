@@ -1,19 +1,50 @@
 {
   "_imgdir": "https://img.riftgrimoire.com/zh/",
   "_artdir": "https://img.riftgrimoire.com/legend-art/",
-
   "_imgext": ".webp",
-
-  "_imgsets": ["ogn", "ogs", "sfd"],
-
-  "_banned_tw": ["ogn-284","ogn-285","ogn-292","ogn-182","sfd-122","ogn-168"],
-
-  "_banned_intl": ["ogn-284","ogn-285","ogn-292","ogn-182","sfd-122","ogn-168","sfd-048","ogn-177","rad-043","ogn-195","ogn-194","ogn-110","sfd-020","ogn-026","ogn-183","ogn-077","ogn-160","ogn-242","ogn-290","unl-215","sfd-207","ogn-276"],
-
-  "_unique": ["sfd-190", "sfd-191", "sfd-192"],
-
+  "_imgsets": [
+    "ogn",
+    "ogs",
+    "sfd"
+  ],
+  "_banned_tw": [
+    "ogn-284",
+    "ogn-285",
+    "ogn-292",
+    "ogn-182",
+    "sfd-122",
+    "ogn-168"
+  ],
+  "_banned_intl": [
+    "ogn-284",
+    "ogn-285",
+    "ogn-292",
+    "ogn-182",
+    "sfd-122",
+    "ogn-168",
+    "sfd-048",
+    "ogn-177",
+    "rad-043",
+    "ogn-195",
+    "ogn-194",
+    "ogn-110",
+    "sfd-020",
+    "ogn-026",
+    "ogn-183",
+    "ogn-077",
+    "ogn-160",
+    "ogn-242",
+    "ogn-290",
+    "unl-215",
+    "sfd-207",
+    "ogn-276"
+  ],
+  "_unique": [
+    "sfd-190",
+    "sfd-191",
+    "sfd-192"
+  ],
   "_sigmap": {},
-
   "_icons": {
     "0": "images/icons/0.svg",
     "1": "images/icons/1.svg",
@@ -45,9 +76,22 @@
     "might": "images/icons/might.svg",
     "M": "images/icons/might.svg"
   },
-
-  "_iconflip": ["might", "M", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "TAP", "E"],
-
+  "_iconflip": [
+    "might",
+    "M",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "TAP",
+    "E"
+  ],
   "_typeicons": {
     "main": "images/icons/Main.svg",
     "legend": "images/icons/Legend.svg",
@@ -57,7 +101,6 @@
     "gear": "images/icons/Gear.svg",
     "rune": "images/icons/Rune.svg"
   },
-
   "_kwcolors": {
     "等級": "#96b52a",
     "Level": "#96b52a",
@@ -124,11 +167,15 @@
     "唯一": "#757575",
     "Unique": "#757575"
   },
-
   "_kwgray": "#7f7f87",
-
-  "_kwgrayList": ["Empower", "賦能", "Equip", "裝配", "Flow", "風湧"],
-
+  "_kwgrayList": [
+    "Empower",
+    "賦能",
+    "Equip",
+    "裝配",
+    "Flow",
+    "風湧"
+  ],
   "blazing scorcher": {
     "en": "Blazing Scorcher",
     "name": "烈焰灼魂者",
@@ -763,7 +810,7 @@
     "en": "Sprite Mother",
     "name": "精靈之母",
     "en_text": "When you play me, play a ready 3 [Might] Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-  "text": "當你打出我，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+    "text": "當你打出我，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "ava achiever": {
     "en": "Ava Achiever",
@@ -8978,5 +9025,89 @@
     "name": "「完美融入」妮可",
     "en_text": "",
     "text": "(中立卡牌可以放入任何流派的牌組)\n如果你的牌組中有妮可，除了起始傳奇之外，選擇最多3個不同的傳奇(不同指的是卡牌名稱各不相同)。\n當你打出我，選擇其中1個傳奇，並於我在盤面期間，將其加入你的傳奇區。"
+  },
+  "recruit": {
+    "en": "Recruit",
+    "name": "侍從",
+    "en_text": ".",
+    "text": "."
+  },
+  "recruit v2": {
+    "en": "Recruit v2",
+    "name": "侍從",
+    "en_text": ".",
+    "text": "."
+  },
+  "recruit v3": {
+    "en": "Recruit v3",
+    "name": "侍從",
+    "en_text": ".",
+    "text": "."
+  },
+  "sprite": {
+    "en": "Sprite",
+    "name": "精靈",
+    "en_text": "[Temporary] (Kill me at the start of your Beginning Phase, before scoring.)",
+    "text": "[瞬息](在你的下個起始階段，計分之前擊殺我)"
+  },
+  "gold": {
+    "en": "Gold",
+    "name": "黃金",
+    "en_text": "Kill this, [Tap]: [Reaction] – [Add] [Rune]. (Abilities that add resources can't be reacted to.)",
+    "text": "摧毀此牌，[E]：[反應]－[增添][A](增添資源的技能無法成為反應目標)。"
+  },
+  "xp tracker": {
+    "en": "XP Tracker",
+    "name": "經驗追蹤",
+    "en_text": "Track gained XP here.\nSome cards get bonuses based on your [Level].\nSome cards can spend XP for powerful effects.",
+    "text": "在此記錄獲得的經驗。\n部分卡牌會依據你的[等級]獲得加成。\n部分卡牌可以消耗經驗來發動強大的效果。"
+  },
+  "bird": {
+    "en": "Bird",
+    "name": "鳥",
+    "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)",
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)"
+  },
+  "buff": {
+    "en": "Buff",
+    "name": "增益",
+    "en_text": "A unit may have no more than one buff at a time.",
+    "text": "1個單位同時最多只能擁有1個增益。"
+  },
+  "reflection": {
+    "en": "Reflection",
+    "name": "鏡像分身",
+    "en_text": "(I become a copy of something when played. I don't get that card's play effects)",
+    "text": "(我在打出時會成為某個對象的複製品。我不會獲得該卡牌的打出效果)"
+  },
+  "mech": {
+    "en": "Mech",
+    "name": "機甲兵",
+    "en_text": ".",
+    "text": "."
+  },
+  "sand soldier": {
+    "en": "Sand Soldier",
+    "name": "沙兵",
+    "en_text": ".",
+    "text": "."
+  },
+  "tentacle": {
+    "en": "Tentacle",
+    "name": "觸手",
+    "en_text": ".",
+    "text": "."
+  },
+  "shadow clone": {
+    "en": "Shadow Clone",
+    "name": "影分身",
+    "en_text": "When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn. ( +4 [might] while I'm an attacker.)",
+    "text": "當我進攻，你可以放逐你棄牌堆中的1個單位。若你這麼做，本回合給予我[強襲 4](我為進攻方時+4[M])。"
+  },
+  "bomb": {
+    "en": "Bomb",
+    "name": "炸彈",
+    "en_text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.)\n[Deathknell] Deal 2 to an enemy unit here and kill all other Bombs you control here.",
+    "text": "[部署](此牌只能打到戰場。當對手在此處據守，擊殺此牌。)\n[喪鐘]對此處的1個敵方單位造成2點傷害，並擊殺你在此處控制的其他所有炸彈。"
   }
 }
