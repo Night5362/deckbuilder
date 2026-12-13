@@ -857,6 +857,16 @@ html.thx,html.thx *{transition:background-color .5s,color .5s,border-color .5s,b
 .lsw{text-align:center;font-size:13px;color:var(--mu);margin-top:12px}.lsw a{color:var(--ac);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .ldn{text-align:center;padding:6px 2px}.ldn svg{color:var(--ac)}.ldn b{display:block;font-size:17px;margin:6px 0 4px;color:var(--tx)}.ldn p{font-size:13px;color:var(--mu);line-height:1.7;margin:0 0 12px}.ldn #lfde{color:var(--tx);word-break:break-all}.ldn .btn{width:100%}
 .ntl{display:block;font-size:max(10px,.62em);font-weight:600;opacity:.75;letter-spacing:.04em;line-height:1.25;margin-bottom:1px}
+.prs{position:fixed;inset:0;z-index:150;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.prsb{width:min(560px,100%);max-height:min(86vh,760px);display:flex;flex-direction:column;background:var(--card);border:1px solid rgba(200,160,80,.45);border-radius:14px;overflow:hidden}
+.prsh{padding:14px 16px 6px;display:flex;align-items:baseline;gap:10px}.prsh b{font-size:17px}.prsh span{color:var(--mu);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prsa{display:flex;gap:8px;padding:4px 16px 10px}.prsa .btn{flex:none;width:auto;padding:6px 14px}
+.prsl{overflow:auto;padding:0 16px 8px;flex:1}.prsg{font-size:12px;color:var(--mu);margin:10px 0 4px;letter-spacing:.1em}
+.prsr{display:flex;align-items:center;gap:10px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.06)}.prsr.off{opacity:.45}
+.prst{width:34px;height:47px;flex:none;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.06)}.prst img{width:100%;height:100%;object-fit:cover}
+.prsn{flex:1;min-width:0;font-size:14px}.prsq{display:flex;align-items:center;gap:4px;flex:none}.prsq b{min-width:18px;text-align:center}.prsq span{color:var(--mu);font-size:12px;margin-right:4px}
+.prsq button{width:34px;height:34px;border-radius:8px;border:1px solid rgba(200,160,80,.45);background:transparent;color:inherit;font-size:16px;cursor:pointer}.prsq button:disabled{opacity:.3;cursor:default}
+.prsf{display:flex;align-items:center;gap:8px;padding:12px 16px;border-top:1px solid rgba(200,160,80,.3)}.prsf>span{flex:1;font-size:14px}.prsf .btn{flex:none;width:auto;padding:8px 18px}
 #prt{display:none}.prtt{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:200;background:rgba(10,20,45,.95);color:#EDE6D6;border:1px solid rgba(200,160,80,.5);padding:10px 18px;border-radius:10px;font-size:14px}
 @media print{@page{size:A4;margin:0}html:has(body.printing){background:#fff!important;height:auto!important}body.printing{background:#fff!important;margin:0!important;padding:0!important;min-height:0!important;height:auto!important;overflow:visible!important}body.printing>*:not(#prt){display:none!important}body.printing #prt{display:block}
 .prp{width:210mm;height:297mm;box-sizing:border-box;padding:16.5mm 10.5mm;display:grid;grid-template-columns:repeat(3,63mm);grid-auto-rows:88mm;break-after:page;page-break-after:always}.prp:last-child{break-after:auto;page-break-after:auto}
@@ -1277,8 +1287,21 @@ async function dkRename(i){var d=saved[i];if(!d)return;var n=await uiDlg({title:
 dkTomb(old);dkUntomb(n);if(sb&&user){await dkCloudDel(old);await push(n);if(v==='public'||v==='link'){var pe=await pubDrop(old);if(!pe)await pubPut(n,d.deck,v)}}rsaved()}
 async function dkVis(i){var d=saved[i];if(!d||!user||!sb)return;await myPub();var lg=!!legId(d.deck),R=await svDlg(d.name,visOf(d.name)||'private',lg,lg?'':'需要先選擇傳奇',true);if(!R)return;var was=visOf(d.name),e='';if(R.vis==='private'){if(was&&was!=='private')e=await pubDrop(d.name)}else e=await pubPut(d.name,d.deck,R.vis);if(e){uiMsg('操作失敗',e);return}rsaved()}
 function prtList(d){var u=unpack(d.deck),O={L:0,B:1,M:2,R:3},a=[];function add(m,sd){Object.keys(m).forEach(function(k){var c=nm(k);if(c&&m[k]>0)a.push({c:c,n:m[k],g:sd?4:(O[sec(c)]!=null?O[sec(c)]:2)})})}add(u.main,0);add(u.side,1);
-a.sort(function(x,y){return x.g-y.g||dkC(x,y)});var r=[];a.forEach(function(x){for(var j=0;j<x.n;j++)r.push(x.c)});return r}
-async function dkPrint(i){var o=document.getElementById('dkmn');if(o)o.remove();var d=saved[i];if(!d)return;var L0=prtList(d);if(!L0.length){uiMsg('','這副牌組沒有卡片可以列印。');return}
+a.sort(function(x,y){return x.g-y.g||dkC(x,y)});return a}
+var PRS=null;
+function dkPrint(i){var o=document.getElementById('dkmn');if(o)o.remove();var d=saved[i];if(!d)return;var a=prtList(d);if(!a.length){uiMsg('','這副牌組沒有卡片可以列印。');return}
+PRS={a:a,k:a.map(function(x){return x.n}),name:d.name};prsDraw()}
+function prsDraw(){var o=document.getElementById('prs');if(!o){o=document.createElement('div');o.id='prs';o.className='prs';o.onclick=function(e){if(e.target===o)prsClose()};document.body.appendChild(o)}
+var G=['傳奇','戰場','主牌組','符文','備牌'],tot=0,h='',lg=-1;PRS.k.forEach(function(v){tot+=v});
+PRS.a.forEach(function(x,j){if(x.g!==lg){lg=x.g;h+='<div class="prsg">'+G[x.g]+'</div>'}var u=pic(x.c),k=PRS.k[j];
+h+='<div class="prsr'+(k?'':' off')+'"><span class="prst">'+(u?'<img loading="lazy" src="'+esc(u)+'" alt="">':'')+'</span><span class="prsn">'+NH(x.c)+'</span><span class="prsq"><button type="button" aria-label="減少" onclick="prsSet('+j+',-1)"'+(k?'':' disabled')+'>−</button><b>'+k+'</b><span>/'+x.n+'</span><button type="button" aria-label="增加" onclick="prsSet('+j+',1)"'+(k<x.n?'':' disabled')+'>＋</button></span></div>'});
+o.innerHTML='<div class="prsb" role="dialog" aria-label="列印代牌"><div class="prsh"><b>列印代牌</b><span>'+esc(PRS.name)+'</span></div><div class="prsa"><button type="button" class="btn" onclick="prsAll(1)">全選</button><button type="button" class="btn" onclick="prsAll(0)">清空</button></div><div class="prsl">'+h+'</div><div class="prsf"><span>已選 <b>'+tot+'</b> 張・共 '+Math.ceil(tot/9)+' 頁</span><button type="button" class="btn" onclick="prsClose()">取消</button><button type="button" class="btn p" onclick="prsGo()"'+(tot?'':' disabled')+'>列印</button></div></div>';
+var l=o.querySelector('.prsl');if(l&&PRS.st)l.scrollTop=PRS.st}
+function prsSet(j,dv){var l=document.querySelector('#prs .prsl');if(l)PRS.st=l.scrollTop;PRS.k[j]=Math.max(0,Math.min(PRS.a[j].n,PRS.k[j]+dv));prsDraw()}
+function prsAll(on){var l=document.querySelector('#prs .prsl');if(l)PRS.st=l.scrollTop;PRS.k=PRS.a.map(function(x){return on?x.n:0});prsDraw()}
+function prsClose(){var o=document.getElementById('prs');if(o)o.remove();PRS=null}
+function prsGo(){if(!PRS)return;var L0=[];PRS.a.forEach(function(x,j){for(var q=0;q<PRS.k[j];q++)L0.push(x.c)});prsClose();if(L0.length)prtRun(L0)}
+async function prtRun(L0){
 var old=document.getElementById('prt');if(old)old.remove();var w=document.createElement('div');w.id='prt';var h='';
 for(var p=0;p<L0.length;p+=9){h+='<div class="prp">';L0.slice(p,p+9).forEach(function(c){var u=pic(c),bf=sec(c)==='B';h+='<div class="prc'+(bf?' bf':'')+'">'+(u?'<img src="'+esc(u)+'" data-f="'+esc(c.img||'')+'" alt="">':'')+'<span class="prn">'+esc(N(c))+'</span><span class="prm">代牌・峽谷秘典</span></div>'});h+='</div>'}
 w.innerHTML=h;document.body.appendChild(w);
