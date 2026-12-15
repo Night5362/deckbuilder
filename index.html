@@ -857,7 +857,7 @@ html.thx,html.thx *{transition:background-color .5s,color .5s,border-color .5s,b
 .lsw{text-align:center;font-size:13px;color:var(--mu);margin-top:12px}.lsw a{color:var(--ac);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .ldn{text-align:center;padding:6px 2px}.ldn svg{color:var(--ac)}.ldn b{display:block;font-size:17px;margin:6px 0 4px;color:var(--tx)}.ldn p{font-size:13px;color:var(--mu);line-height:1.7;margin:0 0 12px}.ldn #lfde{color:var(--tx);word-break:break-all}.ldn .btn{width:100%}
 .ntl{display:block;font-size:max(10px,.62em);font-weight:600;opacity:.75;letter-spacing:.04em;line-height:1.25;margin-bottom:1px}
-.prs{position:fixed;inset:0;z-index:150;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.prsov{position:fixed;inset:0;z-index:150;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px}
 .prsb{width:min(560px,100%);max-height:min(86vh,760px);display:flex;flex-direction:column;background:var(--card);border:1px solid rgba(200,160,80,.45);border-radius:14px;overflow:hidden}
 .prsh{padding:14px 16px 6px;display:flex;align-items:baseline;gap:10px}.prsh b{font-size:17px}.prsh span{color:var(--mu);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .prsa{display:flex;gap:8px;padding:4px 16px 10px}.prsa .btn{flex:none;width:auto;padding:6px 14px}
@@ -1292,7 +1292,7 @@ var PRS=null;
 function dkPrint(i){var o=document.getElementById('dkmn');if(o)o.remove();var d=saved[i];if(d)prtOpen(d)}
 function prtOpen(d){var a=prtList(d);if(!a.length){uiMsg('','這副牌組沒有卡片可以列印。');return}
 PRS={a:a,k:a.map(function(x){return x.n}),name:d.name};prsDraw()}
-function prsDraw(){var o=document.getElementById('prs');if(!o){o=document.createElement('div');o.id='prs';o.className='prs';o.onclick=function(e){if(e.target===o)prsClose()};document.body.appendChild(o)}
+function prsDraw(){var o=document.getElementById('prs');if(!o){o=document.createElement('div');o.id='prs';o.className='prsov';o.onclick=function(e){if(e.target===o)prsClose()};document.body.appendChild(o)}
 var G=['傳奇','戰場','主牌組','符文','備牌'],tot=0,h='',lg=-1;PRS.k.forEach(function(v){tot+=v});
 PRS.a.forEach(function(x,j){if(x.g!==lg){lg=x.g;h+='<div class="prsg">'+G[x.g]+'</div>'}var u=pic(x.c),k=PRS.k[j];
 h+='<div class="prsr'+(k?'':' off')+'"><span class="prst">'+(u?'<img loading="lazy" src="'+esc(u)+'" alt="">':'')+'</span><span class="prsn">'+NH(x.c)+'</span><span class="prsq"><button type="button" aria-label="減少" onclick="prsSet('+j+',-1)"'+(k?'':' disabled')+'>−</button><b>'+k+'</b><span>/'+x.n+'</span><button type="button" aria-label="增加" onclick="prsSet('+j+',1)"'+(k<x.n?'':' disabled')+'>＋</button></span></div>'});
