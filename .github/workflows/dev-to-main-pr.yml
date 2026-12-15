@@ -2,7 +2,7 @@ name: dev to main 自動合併
 
 on:
   schedule:
-    - cron: '15 16 * * *'   # 每天 UTC 16:15 = 台灣時間 00:15
+    - cron: '47 20 * * *'   # 每天 UTC 20:47 = 台灣時間 04:47
   workflow_dispatch:
 
 permissions:
