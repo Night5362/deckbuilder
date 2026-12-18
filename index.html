@@ -1640,7 +1640,7 @@ function sbSearch(){tab(1);setTimeout(function(){var q=$('q');if(q){q.focus();q.
 var I=function(d){return'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+d+'</svg>'};
 var sr=document.createElement('button');sr.type='button';sr.className='sbq';sr.innerHTML=I('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>')+'<span>搜尋卡片</span><kbd>Ctrl+K</kbd>';sr.onclick=sbSearch;sb.insertBefore(sr,nw);
 var n=function(i){return $('n'+i)},p2=document.createElement('div');p2.className='sbn';var lb=document.createElement('div');lb.className='sbl';lb.textContent='個人';
-[0,8,1,9,3].forEach(function(i){var e=n(i);if(e)nav.appendChild(e)});[5,11,7].forEach(function(i){var e=n(i);if(e)p2.appendChild(e)});
+[0,8,1,9,3].forEach(function(i){var e=n(i);if(e)nav.appendChild(e)});[5,13,11,7].forEach(function(i){var e=n(i);if(e)p2.appendChild(e)});
 nav.after(lb);lb.after(p2);
 var uo=hd.querySelector('.uo');if(uo)uo.id='sbhs';
 var sbu=sb.querySelector('.sbu');if(sbu){var lo=document.createElement('button');lo.type='button';lo.id='sblo';lo.className='sblo hide';lo.setAttribute('aria-label','登出');lo.title='登出';lo.innerHTML=I('<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>');lo.onclick=function(e){e.stopPropagation();signOut()};sbu.appendChild(lo)}
