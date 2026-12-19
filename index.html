@@ -2913,7 +2913,7 @@ function ownIn(c){var e=encodeURIComponent(c.id),n=ownQ(c.id);return'<span class
 function ownCtl(c){return'<span class="ownc" data-k="'+encodeURIComponent(c.id)+'">'+ownIn(c)+'</span>'}
 function ownStep(e,d){var id=decodeURIComponent(e);ownSet(id,ownQ(id)+d);ownSave();ownRef();ownPush()}
 function ownRef(){var a=document.querySelectorAll('.ownc'),i,c;for(i=0;i<a.length;i++){c=nm(decodeURIComponent(a[i].dataset.k));if(c)a[i].innerHTML=ownIn(c)}if(curTab===13)rown();if(curTab===6&&PHON)try{rview()}catch(x){}}
-function ownGroups(){var m={},o=[];cards.filter(function(c){return vis(c)&&!isTok(c)}).forEach(function(c){var k=String(c.name).toLowerCase();if(!m[k]){m[k]=[];o.push(m[k])}m[k].push(c)});o.forEach(function(g){g.sort(function(a,b){return varCmp(vOf(a),vOf(b))||(a.id<b.id?-1:1)})});return o}
+function ownGroups(){var m={},o=[];cards.filter(function(c){return vis(c)&&!isTok(c)}).forEach(function(c){var k=String(c.name).toLowerCase();if(!m[k]){m[k]=[];o.push(m[k])}m[k].push(c)});o.forEach(function(g){var rn=g[0].type==='Rune';g.sort(function(a,b){if(rn){var ra=vOf(a)==='OGN Rune'?0:1,rb=vOf(b)==='OGN Rune'?0:1;if(ra!==rb)return ra-rb}return varCmp(vOf(a),vOf(b))||(a.id<b.id?-1:1)})});return o}
 function ownSK(c){return c.type==='Rune'?'RUNE':setOf(c)}
 function ownSets(G){var r={};SETO.concat(['RUNE']).forEach(function(s){r[s]={t:0,h:0}});G.forEach(function(g){var s=ownSK(g[0]);if(!r[s])return;r[s].t++;var t=0;g.forEach(function(x){t+=ownQ(x.id)});if(t)r[s].h++});return r}
 function rown(){var E=$('owl');if(!E)return;if(!cards.length){E.innerHTML='<div class="c m">卡片資料準備中，請稍後再回來。</div>';return}
