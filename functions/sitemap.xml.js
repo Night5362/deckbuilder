@@ -17,7 +17,8 @@ export async function onRequestGet(ctx) {
   const today = new Date().toISOString().slice(0, 10);
   const x = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const u = (loc, pr, cf) => '<url><loc>' + x(loc) + '</loc><lastmod>' + today + '</lastmod><changefreq>' + cf + '</changefreq><priority>' + pr + '</priority></url>';
-  const parts = [u(origin + '/', '1.0', 'daily'), u(origin + '/cards', '0.9', 'weekly'), u(origin + '/public', '0.7', 'daily'), u(origin + '/tour', '0.7', 'weekly')];
+  // 只列會直接回應 200、且標準網址是自己的頁面（/cards、/public、/tour 的伺服器端標準網址是首頁，故不列）
+  const parts = [u(origin + '/', '1.0', 'daily')];
   ids.forEach((id) => parts.push(u(origin + '/card/' + encodeURIComponent(id), '0.6', 'monthly')));
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + parts.join('') + '</urlset>';
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'public, max-age=3600' } });
