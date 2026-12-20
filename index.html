@@ -2450,7 +2450,7 @@ function rtNav(n){try{history[_rtRep?'replaceState':'pushState']({t:n,i:vi},'',r
 function rtCanon(){try{var p=location.pathname;if(/^\/card\//.test(p))return;var u='https://riftgrimoire.com'+(p==='/index.html'?'/':p),l=document.querySelector('link[rel="canonical"]'),o=document.querySelector('meta[property="og:url"]');if(l)l.setAttribute('href',u);if(o)o.setAttribute('content',u)}catch(x){}}
 async function rtGo(h){h=String(h||'').replace(/^#\/?/,'');var p=h.split('/'),a=p[0]||'',b=p.slice(1).join('/');try{b=decodeURIComponent(b)}catch(e){}
 var M={own:13,shop:11,'':0,cards:1,decks:5,data:3,settings:4,records:7,'public':8,tour:9,notifications:10};
-if(a==='card'&&b){var _q=_pp;_pp=1;try{tab(1)}finally{_pp=_q};var c=nm(b)||(typeof nmLoose==='function'?nmLoose(b):null);if(c)openCard(encodeURIComponent(c.id));else _rtCard=b;return}
+if(a==='card'&&b){var _q=_pp;_pp=1;try{tab(1)}finally{_pp=_q};var c=rtFind(b);if(c)openCard(encodeURIComponent(c.id));else _rtCard=b;return}
 if(a==='public'&&b){var x=PUB.filter(function(q){return q.id===b})[0];if(!x&&sb){try{var r=await sb.from('shared_decks').select('*').eq('id',b);x=r.data&&r.data[0]}catch(e){}}
  if(!x&&sb){try{var r3=await sb.rpc('get_shared_deck',{did:b});x=r3.data&&(Array.isArray(r3.data)?r3.data[0]:r3.data)}catch(e){}}
  if(x){VSRC={name:x.name,deck:x.deck,pub:x};vi=-1;tab(6)}else{tab(8);alert('找不到這副牌組，可能已被刪除、隱藏，或擁有者已改為僅自己可見。')}return}
@@ -2459,7 +2459,8 @@ if(a==='tour'&&b){var t=TOUR.filter(function(q){return q.id===b})[0];if(!t&&sb){
 if(a==='decks'&&b){var i=-1;saved.some(function(d,k){if(d.name===b){i=k;return true}});if(i>-1){viewDeck(i);return}tab(5);return}
 var n=M.hasOwnProperty(a)?M[a]:0;if(n===3&&!ADMIN)n=0;tab(n)}
 var _rtCard=null;
-function rtReady(){if(_rtCard){var c=nm(_rtCard)||(typeof nmLoose==='function'?nmLoose(_rtCard):null);_rtCard=null;if(c&&curTab===1)openCard(encodeURIComponent(c.id))}if(!_rtFirst)return;_rtFirst=0;if(curTab===6)rview()}
+function rtFind(b){if(!cards.length)return null;var c=nm(b);if(c&&cards.indexOf(c)>-1)return c;var l=String(b).toLowerCase();for(var i=0;i<cards.length;i++)if(String(cards[i].id).toLowerCase()===l)return cards[i];return null}
+function rtReady(){if(_rtCard){var c=rtFind(_rtCard);_rtCard=null;if(c&&curTab===1)openCard(encodeURIComponent(c.id))}if(!_rtFirst)return;_rtFirst=0;if(curTab===6)rview()}
 async function rtStart(h){_rtRep=1;try{await rtGo(h)}finally{_rtRep=0}}
 window.addEventListener('hashchange',function(){if(history.state&&(history.state.t!=null||history.state.rbm))return;if($('cm'))closeCard(true);var h=location.hash;if(h==='#admin'||h==='#user')return;rtStart(h)});
 async function cpLink(b){var u=location.href;try{await navigator.clipboard.writeText(u)}catch(e){var t=document.createElement('textarea');t.value=u;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(x){}t.remove()}if(b){var o=b.textContent;b.textContent='已複製 ✓';setTimeout(function(){b.textContent=o},1500)}}
