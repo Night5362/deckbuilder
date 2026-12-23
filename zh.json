@@ -3692,7 +3692,7 @@
     "en": "Skyward Strike",
     "name": "昇龍一擊",
     "en_text": "Move an enemy unit.\n[Level 6][>] [Stun] an enemy unit. (While you have 6+ XP, get the effect. A stunned unit doesn't deal combat damage this turn.)",
-    "text": "移動1個敵方單位，\n[等級 6][>] [暈眩]1個敵方單位(你擁有的經驗值為6+時，獲得此效果。被暈眩的單位本回合不造成戰鬥傷害)。"
+    "text": "移動1個敵方單位。\n[等級 6][>] [暈眩]1個敵方單位(你擁有的經驗值為6+時，獲得此效果。被暈眩的單位本回合不造成戰鬥傷害)。"
   },
   "soul sword": {
     "en": "Soul Sword",
