@@ -108,7 +108,7 @@
     "Empowered": "#96b52a",
     "狩獵": "#96b52a",
     "Hunt": "#96b52a",
-    "伏擊": "#0f7563",
+    "潛伏": "#0f7563",
     "Ambush": "#0f7563",
     "部署": "#0f7563",
     "Deploy": "#0f7563",
@@ -120,7 +120,7 @@
     "Disarm": "#cf2d6f",
     "暈眩": "#757575",
     "Stun": "#757575",
-    "洞察": "#757575",
+    "預測": "#757575",
     "Predict": "#757575",
     "強化": "#757575",
     "Buff": "#757575",
@@ -3468,31 +3468,31 @@
     "en": "Arena Kingpin",
     "name": "競技場老闆",
     "en_text": "I enter ready.\n[Tap]: Give a unit +3 [Might] this turn.",
-    "text": "我進場時為活化狀態。\n[E]：本回合給予1個單位+3[M]。"
+    "text": "我以活化狀態進場。\n[E]：本回合給予1個單位+3[M]。"
   },
   "inferna": {
     "en": "Inferna",
-    "name": "炎之伊弗娜",
+    "name": "茵菲娜",
     "en_text": "[Ambush] (You may play me as a [reaction] to a battlefield where you have units.)\n[Assault 2] (+2 [might] while I'm an attacker.)\n",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n[強襲 2](我為進攻方時+2[M])"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n[強襲 2](我為進攻方時+2[M])"
   },
   "mischievous marai": {
     "en": "Mischievous Marai",
     "name": "調皮瑪拉人",
     "en_text": "[Hidden] (Hide now for [Rune] to react later for [0].)\nWhen you play me at a battlefield, deal 2 to an enemy unit here.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n當你在戰場上打出我，對此處的1個敵方單位造成2點傷害。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n當你在一處戰場上打出我，對此處的1個敵方單位造成2點傷害。"
   },
   "prepared neophyte": {
     "en": "Prepared Neophyte",
-    "name": "晉升信徒",
+    "name": "老練新兵",
     "en_text": "If you've spent [4] or more to play a spell this turn, I have +4 [might] .",
-    "text": "若你在本回合為打出法術而支付了[4]以上，我獲得+4[M]。"
+    "text": "如果你在本回合曾打出1個消耗為[4]以上的法術，我擁有+4[M]。"
   },
   "revna the lorekeeper": {
     "en": "Revna the Lorekeeper",
-    "name": "傳承者雷芙納",
+    "name": "傳智者蕾芙娜",
     "en_text": "[Ganking] (I can move from battlefield to battlefield.)\nWhen you play a spell, if you spent [4] or more, ready me.",
-    "text": "[遊走](我能夠在戰場之間移動)\n當你打出1個法術，若你支付了[4]以上，活化我。"
+    "text": "[遊走](我能夠在戰場之間移動)\n當你打出1個消耗為[4]以上的法術，活化我。"
   },
   "sharkling": {
     "en": "Sharkling",
@@ -3504,13 +3504,13 @@
     "en": "Smite",
     "name": "重擊",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. If it would die this turn, banish it instead.",
-    "text": "[行動](可在你的回合或法術對決時打出)\n對一處戰場上的1個單位造成3點傷害。若其本回合即將陣亡，改為將其放逐。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n對一處戰場上的1個單位造成3點傷害。如果該單位本回合會陣亡，改為將其放逐。"
   },
   "towering pairofant": {
     "en": "Towering Pairofant",
     "name": "叢林巨象",
     "en_text": "[Assault] (+1[Might] while I'm an attacker.)\nIf a unit died this turn, I enter ready.",
-    "text": "[強襲](我為進攻方時+1[M])\n若本回合有單位陣亡，我進場時為活化狀態。"
+    "text": "[強襲](我為進攻方時+1[M])\n如果本回合有單位陣亡，我以活化狀態進場。"
   },
   "upstage comedy": {
     "en": "Upstage Comedy",
@@ -3520,93 +3520,93 @@
   },
   "vault breaker": {
     "en": "Vault Breaker",
-    "name": "蓄能衝擊",
+    "name": "金庫破壞者",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nGive a unit [Assault 2] and [Ganking] this turn. (+2 [Might] while it's an atatcker. It can move from battlefield to battlefield.)",
-    "text": "[行動](可在你的回合或法術對決時打出)\n本回合給予1個單位[強襲 2]和[遊走](該單位為進攻方時+2[M]，且能夠在戰場之間移動)。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n本回合給予1個單位[強襲 2]和[遊走](該單位為進攻方時+2[M]。該單位能夠在戰場之間移動)。"
   },
   "fresh beans": {
     "en": "Fresh Beans",
-    "name": "魔法鮮豆",
+    "name": "新鮮豆子",
     "en_text": "When you play a unit during a showdown, you may exhaust this to draw 1.",
-    "text": "當你在法術對決中打出1個單位，你可以休眠此牌來抽1張卡牌。"
+    "text": "當你在法術對決期間打出1個單位，你可以休眠此牌來抽1張卡牌。"
   },
   "lord broadmane": {
     "en": "Lord Broadmane",
     "name": "寬鬃領主",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, give your other units here [Assault] this turn. (+1 [Might] while they're attackers.)",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當你打出我，本回合給予此處你的其他單位[強襲](它們為進攻方時+1[M])。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當你打出我，本回合給予你在此處的其他單位[強襲](作為進攻方時+1[M])。"
   },
   "lotus trap": {
     "en": "Lotus Trap",
     "name": "蓮華之罠",
     "en_text": "[Hidden] (Hide now for [Rune] to react with later for [0].)\n[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. Double all damage that would be dealt to it this turn.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個單位。本回合對其造成的所有傷害加倍。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個單位。該單位本回合受到的所有傷害翻倍。"
   },
   "monster harpoon": {
     "en": "Monster Harpoon",
     "name": "巨怪魚叉",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield. If you control a facedown card, deal 4 to it instead.",
-    "text": "[行動](可在你的回合或法術對決時打出)\n對一處戰場上的1個單位造成2點傷害。若你控制1張牌面朝下的卡牌，改為造成4點傷害。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n對一處戰場上的1個單位造成2點傷害。如果你控制1張牌面朝下的卡牌，改為對該單位造成4點傷害。"
   },
   "right of conquest": {
     "en": "Right of Conquest",
-    "name": "佔山為王",
+    "name": "征服權利",
     "en_text": "Draw 1, then draw 1 for each battlefield you or allies control",
-    "text": "抽1張卡牌，然後你或盟友每控制一處戰場，再抽1張卡牌。"
+    "text": "抽1張卡牌，然後你或盟友每控制一處戰場，就抽1張卡牌。"
   },
   "scorchclaw": {
     "en": "Scorchclaw",
-    "name": "焰爪",
+    "name": "熾爪獵犬",
     "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 [Might] and enter ready. (While you have 3+ XP, get the effect.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3][>] 我獲得+1[M]並以活化狀態進場(當你擁有3點以上經驗，獲得此效果)。"
+    "text": "[狩獵 2](當我征服或據守一處戰場，獲得2點經驗值)\n[等級 3][>] 我擁有+1[M]並以活化狀態進場(你擁有的經驗值為3+時，獲得此效果)。"
   },
   "square up": {
     "en": "Square Up",
-    "name": "怒吼清算",
+    "name": "備戰巨吼",
     "en_text": "[Repeat] - Discard 1 (You may pay the additional cost to repeat this spell's effect.)\nGive a unit [Assault 4] this turn (+4[Might] while it's an attacker.)",
     "text": "[重施]－棄置1張卡牌(你可以支付額外費用，重複該法術的效果)\n本回合給予1個單位[強襲 4](該單位為進攻方時+4[M])。"
   },
   "yeti brawler": {
     "en": "Yeti Brawler",
-    "name": "雪人鬥士",
+    "name": "雪怪鬥士",
     "en_text": "When I conquer, if you assigned 3 or more excess damage, play two Gold gear tokens exhausted.\n(They have \"[Reaction] Kill this, [Tap]: [Add] [Rune].\")",
-    "text": "當我征服一處戰場，若你分配了3點以上的額外傷害，打出2個休眠狀態的“黃金”裝備衍生物。\n(它們擁有「[反應]，摧毀此牌，[E]：[增添][A]」)"
+    "text": "當我征服一處戰場，如果你分配了3點以上過量傷害，打出2個休眠狀態的“黃金”裝備衍生物(它們具備「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "blighted battleaxe": {
     "en": "Blighted Battleaxe",
-    "name": "腐敗戰斧",
+    "name": "荒疫戰斧",
     "en_text": "[Equip][1][Rune] ([1][Rune]: Attach this to a unit you control.)",
     "text": "[裝配][1][Fury]([1][Fury]：將此牌附加到1個由你控制的單位上)",
-    "effect": "在你的回合結束時，若我本回合未征服，解除此牌的附加並對我造成4點傷害。",
+    "effect": "你的回合結束時，如果本回合我沒有征服戰場，取消附加此牌，對我造成4點傷害。",
     "bonus": 4
   },
   "dancing grenade": {
     "en": "Dancing Grenade",
     "name": "狂舞手雷",
     "en_text": "Deal 2 to a unit. Its controller may play this spell again for [Rune]. If they do, this deals 1 additional Bonus Damage for each time this spell has dealt damage this turn.",
-    "text": "對1個單位造成2點傷害。其控制者可以支付[A]再次打出此法術。若他們這麼做，本回合此法術每已造成過1次傷害，就額外造成1點加成傷害。"
+    "text": "對1個單位造成2點傷害。其控制者可支付[A]再次打出此法術。如果這麼做，此法術本回合每次造成傷害時，造成1點額外傷害。"
   },
   "grim apothecary": {
     "en": "Grim Apothecary",
-    "name": "陰森藥劑師",
+    "name": "冷酷藥劑師",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, you may return a friendly unit at a battlefield to its owner's hand.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當你打出我，你可以將一處戰場上的1個友方單位返回其擁有者的手牌。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當你打出我，你可以將一處戰場上的1個友方單位返回其擁有者手牌。"
   },
   "jhin, murderous artist": {
     "en": "Jhin, Murderous Artist",
-    "name": "「致命藝術」燼",
+    "name": "「致命藝術家」燼",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\n[Ganking] (I can move from battlefield to battlefield.)\nWhen I move, [Add] [1][Rune]. (Abilities that add resources can't be reacted to.)",
     "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[遊走](我能夠在戰場之間移動)\n當我移動，[增添][1][A](增添資源的技能無法成為反應目標)。"
   },
   "katarina, reckless": {
     "en": "Katarina, Reckless",
-    "name": "「暗裡藏刀」卡特蓮娜",
+    "name": "「魯莽」卡特蓮娜",
     "en_text": "When you hide a card, ready me.\nWhen you play a card from face down, deal 2 to an enemy unit.",
     "text": "當你覆蓋1張卡牌，活化我。\n當你以牌面朝下打出1張卡牌，對1個敵方單位造成2點傷害。"
   },
   "rengar, unseen": {
     "en": "Rengar, Unseen",
-    "name": "「隱匿殺機」雷葛爾",
+    "name": "「無蹤」雷葛爾",
     "en_text": "[Accelerate] (You may pay [1] [fury] as an additional cost to have me enter ready.)\n[Assault 2] (+2 [might] while I'm the attacker.)\n[Deflect] (Opponents must pay [rune] to choose me with a spell or ability.)\n[Ganking] (I can move from battlefield to battlefield.)",
     "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場)\n[強襲 2](我為進攻方時+2[M])\n[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[遊走](我能夠在戰場之間移動)"
   },
@@ -3614,13 +3614,13 @@
     "en": "Undying Legion",
     "name": "不死軍團",
     "en_text": "[Legion] You may play me from your trash for [3] [Fury]. (Get the effect if you've played another card this turn.)",
-    "text": "[軍團]－你可以支付[3][Fury]從你的棄牌堆打出我(若你在本回合打出過其他卡牌，獲得此效果)"
+    "text": "[軍團][>] 你可以支付[3][Fury]從你的棄牌堆打出我(如果你本回合打出過其他卡牌，獲得此效果)。"
   },
   "xerath, freed": {
     "en": "Xerath, Freed",
-    "name": "「無邊能量」齊勒斯",
+    "name": "「掙脫束縛」齊勒斯",
     "en_text": "[Fury], [Tap]: Deal 3 to a unit. Use this ability only while I'm at a battlefield.",
-    "text": "[Fury]，[E]：對1個單位造成3點傷害。只能在我位於戰場時使用此技能。"
+    "text": "[Fury]、[E]：對1個單位造成3點傷害。我在戰場上時才能使用此技能。"
   },
   "inviolus vox": {
     "en": "Inviolus Vox",
@@ -3630,203 +3630,203 @@
   },
   "pyke, dockside butcher": {
     "en": "Pyke, Dockside Butcher",
-    "name": "「碼頭屠夫」派克",
+    "name": "「海港屠夫」派克",
     "en_text": "[Hidden] (Hide it now for [rune] to react with later for [0] .)\n[Ganking] (I can move from battlefield to battlefield.)\nYou may pay [fury] as an additional cost to play me.\nWhen you play me, if you paid the additional cost, ready me and give me +2 [Might] this turn.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[遊走](我能夠在戰場之間移動)\n你可以支付[Fury]作為額外費用來打出我。\n當你打出我，若你支付了額外費用，活化我並於本回合給予我+2[M]。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[遊走](我能夠在戰場之間移動)\n你可以支付[Fury]作為打出我的額外費用。\n當你打出我，如果你支付了額外費用，活化我並且本回合給予我+2[M]。"
   },
   "red brambleback": {
     "en": "Red Brambleback",
     "name": "樹精長老",
     "en_text": "[Accelerate] (You may pay [1][Fury] as an additional cost to have me enter ready.)\nYour conquer effects for conquering here trigger an additional time.\nWhen I conquer, [Buff] a friendly unit. (Give it a +1[Might] buff if it doesn't have one.)",
-    "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場)\n你在此處征服戰場所觸發的征服效果額外觸發1次。\n當我征服一處戰場，強化1個友方單位(若其無增益，則給予其+1[M]增益)。"
+    "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場)\n你征服此處時的征服效果會額外觸發一次。\n當我征服一處戰場，[強化]1個友方單位(如果該單位尚無增益，則獲得+1[M])。"
   },
   "vi, hotheaded": {
     "en": "Vi, Hotheaded",
-    "name": "「火爆鐵拳」菲艾",
+    "name": "「火爆」菲艾",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\n[2][Fury]: Double my Might this turn.",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[2][Fury]：本回合使我的戰力加倍。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[2][Fury]：我本回合戰力加倍。"
   },
   "combat experience": {
     "en": "Combat Experience",
-    "name": "實戰經驗",
+    "name": "戰鬥經驗",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +1[Might] this turn.\n[Level 6][>] Give it +3[Might] this turn instead. (While you have 6+ XP, get this effect.)",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位+1[M]。\n[等級 6][>] 改為本回合給予其+3[M](當你擁有6點以上經驗，獲得此效果)。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位+1[M]。\n[等級 6][>] 改為本回合給予其+3[M](你擁有的經驗值為6+時，獲得此效果)。"
   },
   "double trouble": {
     "en": "Double Trouble",
     "name": "雙倍麻煩",
     "en_text": "[Repeat 2] (You may pay the additional cost to repeat this spell's effect.)\nLook at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest.",
-    "text": "[重施][2](你可以支付額外費用，重複該法術的效果)\n查看你的主牌堆最上方的3張卡牌。你可以從中揭示1個單位並抽取之。回收其餘卡牌。"
+    "text": "[重施][2](你可以支付額外費用，重複該法術的效果)\n查看你的主牌堆最上方3張卡牌。你可以從其中揭示1個單位，並抽取該牌，回收其餘卡牌。"
   },
   "frisky hunter": {
     "en": "Frisky Hunter",
-    "name": "調皮獵手",
+    "name": "好動獵人",
     "en_text": "When you play me, play a 1 [Might] Bird unit token with [Deflect] here. (Opponents must pay [Rune] to choose it with a spell or ability.)",
-    "text": "當你打出我，在此處打出一名帶有[法盾]的1[M]“鳥”單位衍生物(對手必須支付[A]才能選擇其為法術或技能的目標)。"
+    "text": "當你打出我，在此處打出1隻帶有[法盾]的1[M]“戰鷹”(對手必須支付[A]才能選擇牠為法術或技能的目標)。"
   },
   "herald of spring": {
     "en": "Herald of Spring",
-    "name": "春臨信使",
+    "name": "春天使者",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nWhen you play me, gain 2 XP.",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n當你打出我，獲得2點經驗。"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n當你打出我，獲得2點經驗值。"
   },
   "monch": {
     "en": "Monch",
-    "name": "啃啃",
+    "name": "蒙奇",
     "en_text": "If an opponent controls a stunned unit, i cost [2] less and enter ready.",
-    "text": "若對手控制1個被暈眩的單位，我的費用減[2]並以活化狀態進場。"
+    "text": "如果一位對手控制1個被暈眩的單位，我的費用減[2]並以活化狀態進場。"
   },
   "mutated mouser": {
     "en": "Mutated Mouser",
-    "name": "變異貓咪",
+    "name": "突變獵鼠貓",
     "en_text": "[Shield 2] (+2 [Might] while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
     "text": "[堅守 2](我為防守方時+2[M])\n[坦克](戰鬥傷害必須優先分配給我)"
   },
   "shadow watcher": {
     "en": "Shadow Watcher",
-    "name": "影衛",
+    "name": "闇影守望者",
     "en_text": "If a friendly unit died during your Beginning Phase this turn, I enter ready.",
-    "text": "若本回合你的起始階段有友方單位陣亡，我進場時為活化狀態。"
+    "text": "如果本回合有友方單位在你的起始階段陣亡，我以活化狀態進場。"
   },
   "skyward strike": {
     "en": "Skyward Strike",
-    "name": "升龍踢",
+    "name": "昇龍一擊",
     "en_text": "Move an enemy unit.\n[Level 6][>] [Stun] an enemy unit. (While you have 6+ XP, get the effect. A stunned unit doesn't deal combat damage this turn.)",
-    "text": "移動1個敵方單位。\n[等級 6][>] 暈眩1個敵方單位(當你擁有6點以上經驗，獲得此效果。(該單位本回合不造成戰鬥傷害))。"
+    "text": "移動1個敵方單位，\n[等級 6][>] [暈眩]1個敵方單位(你擁有的經驗值為6+時，獲得此效果。被暈眩的單位本回合不造成戰鬥傷害)。"
   },
   "soul sword": {
     "en": "Soul Sword",
     "name": "靈魂之劍",
     "en_text": "[Equip] [calm] ([calm] : Attach this to a unit you control.)",
     "text": "[裝配][Calm]([Calm]：將此牌附加到1個由你控制的單位上)",
-    "effect": "[等級 3][>] 我獲得額外+1[M](當你擁有3點以上經驗，獲得此效果)。",
+    "effect": "[等級 3][>] 我額外+1[M](你擁有的經驗值為3+時，獲得此效果)。",
     "bonus": 1
   },
   "wuju apprentice": {
     "en": "Wuju Apprentice",
     "name": "無極學徒",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\n[Level 6][>] When you play me, draw 1. (While you have 6+ XP, get the effect.)",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6][>] 當你打出我，抽1張卡牌(當你擁有6點以上經驗，獲得此效果)。"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n[等級 6][>] 當你打出我，抽1張卡牌(你擁有的經驗值為6+時，獲得此效果)。"
   },
   "allay, eager admirer": {
     "en": "Allay, Eager Admirer",
-    "name": "「頭號粉絲」艾蕾",
+    "name": "狂熱仰慕者亞萊",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\nWhile I'm at a battlefield, your other units here have [Deflect].",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n我位於戰場時，此處你的其他單位擁有[法盾]。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n我在戰場上時，你在此處的其他單位擁有[法盾]。"
   },
   "back off": {
     "en": "Back Off",
-    "name": "走開",
+    "name": "離我遠一點",
     "en_text": "[Hidden] (Hide now for [Rune] to react with later for [0].)\n[Action] (Play on your turn or in showdowns.)\n[Stun] a unit. (It doesn't deal combat damage this turn.)\nIf you played this from your hand, draw 1.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n暈眩1個單位(該單位本回合不造成戰鬥傷害)。\n若你是從手牌中打出此牌，抽1張卡牌。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n[暈眩]1個單位(該單位本回合不造成戰鬥傷害)。\n如果你從手牌打出此牌，抽1張卡牌。"
   },
   "enthusiastic promoter": {
     "en": "Enthusiastic Promoter",
-    "name": "熱情的播報員",
+    "name": "熱情宣傳員",
     "en_text": "[Backline] (I must be assigned combat damage last.)\nWhen I hold, [Buff] all units here. (Give each a +1 [might] buff if it doesn't have one.)",
-    "text": "[後排](戰鬥傷害必須最後分配給我)\n當我據守此處，強化此處所有單位(給予每個無增益的單位+1[M]增益)。"
+    "text": "[後排](戰鬥傷害必須最後分配給我)\n當我據守一處戰場，[強化]此處所有單位(如果該單位尚無增益，則獲得+1[M])。"
   },
   "flurry of feathers": {
     "en": "Flurry of Feathers",
-    "name": "羽毛旋風",
+    "name": "翎羽亂舞",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one —\n• Counter a spell.\n• Play four 1 [Might] Bird unit tokens with [Deflect]. (Opponents must pay [Rune] to choose them with a spell or ability.)",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個效果－\n• 反制1個法術。\n• 打出四名帶有[法盾]的1[M]“鳥”單位衍生物(對手必須支付[A]才能選擇它們為法術或技能的目標)。"
+    "text": "[反應]選擇1個動作－\n• 反制1個法術。\n• 打出4隻帶有[法盾]的1[M]“戰鷹”(對手必須支付[A]才能選擇牠們作為法術或效果的目標)。"
   },
   "forgotten signpost": {
     "en": "Forgotten Signpost",
-    "name": "被遺忘的路標",
+    "name": "失落路標",
     "en_text": "[Action]  Exhaust a unit you control, [tap] : Move a different unit you control to the location of the unit you exhausted to pay for this ability.",
-    "text": "[行動]－休眠1個由你控制的單位，[E]：將由你控制的另1個單位移動到你為支付此技能而休眠的單位所在位置。"
+    "text": "[行動][>] 休眠1個由你控制的單位，[E]：移動另一個由你控制的單位到該休眠單位的位置，以支付此技能的費用。"
   },
   "friendship": {
     "en": "Friendship",
     "name": "動物之友",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. Give it +1[Might] this turn for each of the following tags among your units — Bird, Cat, Dog, and Poro.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個單位。你的單位每具有下列標籤之一——鳥、貓、狗、普羅，本回合便給予其+1[M]。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個單位。你的單位中每有一個以下標籤——鳥、貓、狗或普羅，本回合給予該單位+1[M]。"
   },
   "mosstomper": {
     "en": "Mosstomper",
-    "name": "踏苔蜥",
+    "name": "重踏蠑螈",
     "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1[Might] and [Deflect]. (While you have 3+ XP, get the effect. Opponents must pay [Rune] to choose a [Deflect] unit with a spell or ability.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3][>] 我獲得+1[M]和[法盾](當你擁有3點以上經驗，獲得此效果。對手必須支付[A]才能選擇[法盾]單位為法術或技能的目標)。"
+    "text": "[狩獵 2](當我征服或據守一處戰場，獲得2點經驗值)\n[等級 3][>] 我擁有+1[M]和[法盾](你擁有的經驗值為3+時，獲得此效果。對手必須支付[A]才能選擇1個[法盾]單位為法術或效果的目標)。"
   },
   "trevor snoozebottom": {
     "en": "Trevor Snoozebottom",
     "name": "瞌睡仙崔弗",
     "en_text": "[shield] (+1 [Might] while I'm a defender.)\nWhen I hold, play a ready 3 [might] Sprite unit token with [temporary] here. (Kill it at the start of its controller's next Beginning Phase, before scoring.)",
-    "text": "[堅守](我為防守方時+1[M])\n當我據守，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
+    "text": "[堅守](我為防守方時+1[M])\n當我據守一處戰場，在此處打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "honeyfruit": {
     "en": "Honeyfruit",
-    "name": "蜜糖果實",
+    "name": "蜂蜜漿果",
     "en_text": "This enters exhausted.\n[Reaction] [Tap]: [Add] [Rune]. (Abilities that add resources can't be reacted to.)\n[Level 6][>] [Reaction] [Tap]: [Add] [1][Rune]. (Use this ability only while you have 6+ XP.)",
-    "text": "我進場時為休眠狀態。\n[反應][E]：[增添][A]。(增添資源的技能無法成為反應目標)\n[等級 6][>] [反應][E]：[增添][1][A]。(僅在你擁有6點以上經驗時可使用此技能)"
+    "text": "此牌進場時為休眠狀態。\n[反應][>] [E]：[增添][A](增添資源的技能無法成為反應目標)。\n[等級 6][>][反應][>] [E]：[增添][1][A](你擁有的經驗值為6+時，才能使用此技能)。"
   },
   "iascylla": {
     "en": "Iascylla",
     "name": "婭希拉",
     "en_text": "When I hold, at the start of your next Main Phase, you may move an enemy unit to this battlefield.",
-    "text": "當我據守，在你下個主要階段開始時，你可以將1個敵方單位移動到此戰場。"
+    "text": "當我據守一處戰場，你的下一個主要階段開始時，你可以移動1個敵方單位到此戰場。"
   },
   "ivern, nurturer": {
     "en": "Ivern, Nurturer",
-    "name": "「自然恩賜」埃爾文",
+    "name": "「綠林之父」埃爾文",
     "en_text": "When you play me or when I hold, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. If you revealed a Bird, Cat, Dog or Poro, do this: [Buff] a friendly unit. (Give it a +1 [Might] buff if it doesn't have one.)",
-    "text": "當你打出我或我據守，查看你的主牌堆最上方3張卡牌。你可以揭示其中1張單位卡牌並抽取。回收其餘卡牌。若你揭示的是鳥、貓、狗或普羅，執行此效果：[強化]1個友方單位(若其尚無增益，給予其+1[M]增益)。"
+    "text": "當你打出我或當我據守一處戰場，查看你的主牌堆最上方3張卡牌。你可以從其中揭示1個單位，並抽取該牌，回收其餘卡牌。如果你揭示的單位為鳥、貓、狗或普羅，則執行：[強化]1個友方單位(如果該單位尚無增益，則獲得+1[M])。"
   },
   "nami, headstrong": {
     "en": "Nami, Headstrong",
-    "name": "「移海之志」娜米",
+    "name": "「任性海女」娜米",
     "en_text": "You may pay [Calm] as an additional cost to play me.\nWhen you play me, if you paid the additional cost, [Stun] an enemy unit. (It doesn't deal combat damage this turn.)\nWhen I hold, the next time you play a unit this turn, ready it and [Buff] it.",
-    "text": "你可以支付[Calm]作為打出我的額外費用。\n當你打出我，若你支付了額外費用，[暈眩]1個敵方單位。(該單位本回合不造成戰鬥傷害)\n當我據守，本回合你下一次打出單位時，活化該單位並[強化]它。"
+    "text": "你可以支付[Calm]作為打出我的額外費用。\n當你打出我，如果你支付了額外費用，[暈眩]1個敵方單位(該單位本回合不造成戰鬥傷害)。\n當我據守一處戰場，你下次在本回合打出單位時，活化並[強化]該單位。"
   },
   "scuttle crab": {
     "en": "Scuttle Crab",
     "name": "河蟹",
     "en_text": "(Units with 0 [might] can conquer and hold)\nWhen you play me draw 1.\n[Deathknell] Choose an opponent. They reveal their hand. You can look at their facedown cards this turn. Gain 1 XP. (When i die, get the effect.)",
-    "text": "(具備0[M]的單位也能征服和據守)\n當你打出我，抽1張卡牌。\n[喪鐘]選擇一位對手，使其揭示其手牌。本回合你可以查看其面朝下的卡牌。獲得1點經驗。(當我陣亡，獲得此效果)"
+    "text": "(0[M]單位可以征服和據守戰場)\n當你打出我，抽1張卡牌。\n[喪鐘][>] 選擇一位對手，使其揭示手牌。你本回合可以查看其牌面朝下的卡牌。獲得1點經驗值(當我陣亡，獲得此效果)。"
   },
   "tricksy tentacles": {
     "en": "Tricksy Tentacles",
     "name": "頑皮觸手",
     "en_text": "Move any number of enemy units with the same controller and a total Might of 8 or less to a single location.",
-    "text": "將任意數量、控制者相同且總戰力為8以下的敵方單位移動到同一地點。"
+    "text": "將屬於同一位控制者，且總戰力為8以下的任意數量敵方單位移至相同位置。"
   },
   "vex, mocking": {
     "en": "Vex, Mocking",
-    "name": "「玩世不恭」薇可絲",
+    "name": "「嘲諷」薇可絲",
     "en_text": "[Shield] (+1 [Might] while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nWhen you [Stun] an enemy unit at a battlefield, you may move me to that battlefield.",
-    "text": "[堅守](我為防守方時+1[M])\n[坦克](戰鬥傷害必須優先分配給我)\n當你在戰場上[暈眩]1個敵方單位，你可以將我移動到該戰場。"
+    "text": "[堅守](我為防守方時+1[M])\n[坦克](戰鬥傷害必須優先分配給我)\n當你[暈眩]一處戰場上的1個敵方單位，你可以移動我至該戰場。"
   },
   "yuumi, magical cat": {
     "en": "Yuumi, Magical Cat",
     "name": "「魔法靈貓」悠咪",
     "en_text": "When I attack or defend, give one of your other units here +3[Might] and [Tank] this turn. (It must be assigned combat damage first.)",
-    "text": "當我進攻或防守，本回合給予此處你的1個其他單位+3[M]和[坦克](戰鬥傷害必須優先分配給它)。"
+    "text": "當我進攻或防守，本回合給予你在此處的另一個單位+3[M]和[坦克](戰鬥傷害必須優先分配給該單位)。"
   },
   "alpha wildclaw": {
     "en": "Alpha Wildclaw",
-    "name": "狂爪虎王",
+    "name": "狂爪獅王",
     "en_text": "[Tank] (I must be assigned combat damage first.)\nYour units here with less Might than me can't be chosen by enemy spells and abilities.",
-    "text": "[坦克](戰鬥傷害必須優先分配給我)\n此處戰力低於我的你的單位無法被敵方法術和技能選擇。"
+    "text": "[坦克](戰鬥傷害必須優先分配給我)\n你在此處戰力低於我的單位，不會被敵方法術和技能選中。"
   },
   "lillia, protector of dreams": {
     "en": "Lillia, Protector of Dreams",
-    "name": "「夢境守護者」莉莉亞",
+    "name": "「夢境保護者」莉莉亞",
     "en_text": "When you play a token unit, give me +1[Might] this turn.\nYour token units have [Tank]",
-    "text": "當你打出1個衍生物單位，本回合給予我+1[M]。\n你的衍生物單位擁有[坦克]"
+    "text": "當你打出1個衍生物單位，本回合給予我+1[M]。\n你的衍生物單位擁有[坦克](戰鬥傷害必須優先分配給這些單位)。"
   },
   "master yi, unstoppable": {
     "en": "Master Yi, Unstoppable",
-    "name": "「人劍合一」易大師",
+    "name": "「萬人敵」易大師",
     "en_text": "[Level 3][>] I cost [2] [calm] less. (While you have 3+ XP, get the effect.)\n[Level 6][>] I cost [4] [calm] [calm] less instead.\n[Level 11][>] I cost [6] [calm] [calm] [calm] less instead.\n[Level 16][>] I can't be chosen by enemy spells and abilities.",
-    "text": "[等級 3][>] 我的費用減[2][Calm](當你擁有3點以上經驗，獲得此效果)。\n[等級 6][>] 改為我的費用減[4][Calm][Calm]。\n[等級 11][>] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16][>] 我無法被敵方法術和技能選擇。"
+    "text": "[等級 3][>] 我的費用減[2][Calm](你擁有的經驗值為3+時，獲得此效果)。\n[等級 6][>] 我的費用改為減[4][Calm][Calm]。\n[等級 11][>] 我的費用改為減[6][Calm][Calm][Calm]。\n[等級 16][>] 敵方法術和技能無法選中我。"
   },
   "vilemaw": {
     "en": "Vilemaw",
     "name": "威洛魔",
     "en_text": "[Ambush] (You may play me as a [reaction] to a battlefield where you have units)\nEnemy units here with less Might than me don't deal combat damage.\nWhen I hold, draw 1.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n此處戰力低於我的敵方單位不造成戰鬥傷害。\n當我據守，抽1張卡牌。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n此處戰力低於我的敵方單位，不會造成戰鬥傷害。\n當我據守一處戰場，抽1張卡牌。"
   },
   "downstage dramatics": {
     "en": "Downstage Dramatics",
@@ -3836,39 +3836,39 @@
   },
   "dramatic visionary": {
     "en": "Dramatic Visionary",
-    "name": "戲精遠見家",
+    "name": "澎湃幻視師",
     "en_text": "[Deathknell] [Predict 2]. (When I die, look at the top two cards of your Main Deck. Recycle any of them and put the rest back in any order.)",
-    "text": "[喪鐘][洞察 2]。(當我陣亡，查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)"
+    "text": "[喪鐘][>] [預測 2](當我陣亡，查看你的主牌堆最上方2張卡牌。回收其中任何卡牌，以任意順序放回其餘卡牌)"
   },
   "eclipse": {
     "en": "Eclipse",
-    "name": "月蝕",
+    "name": "日蝕",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -4 [Might] this turn.\n[Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位-4[M]。\n[洞察]。(查看你的主牌堆最上方1張卡牌。你可以將其回收。)"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位-4[M]。\n[預測](查看你的主牌堆最上方的卡牌。你可以回收該牌)"
   },
   "fate weaver": {
     "en": "Fate Weaver",
-    "name": "命運編織者",
+    "name": "織命師",
     "en_text": "When you play me, look at the top 4 cards of your Main Deck. You may reveal a spell with Energy cost [4] or more from among them and draw it.\nRecycle the rest.",
-    "text": "當你打出我，查看你的主牌堆最上方4張卡牌。你可以揭示其中1張能量費用為[4]以上的法術卡牌並抽取。\n回收其餘卡牌。"
+    "text": "當你打出我，查看你的主牌堆最上方的4張卡牌。你可以從其中揭示1個能量費用為[4]以上的法術，並抽取該牌，回收其餘卡牌。"
   },
   "icevale archer": {
     "en": "Icevale Archer",
     "name": "冰谷弓箭手",
     "en_text": "When I attack, you may pay [1] to give a unit here -1[Might] this turn.",
-    "text": "當我進攻，你可以支付[1]，本回合給予此處1個單位-1[M]。"
+    "text": "當我進攻，本回合你可以支付[1]，給予此處的1個單位-1[M]。"
   },
   "moonlight affliction": {
     "en": "Moonlight Affliction",
-    "name": "刺眼月光",
+    "name": "月光之殤",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -10 [might] this turn.",
     "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位-10[M]。"
   },
   "ruined rex": {
     "en": "Ruined Rex",
-    "name": "殞落狂鯊砲",
+    "name": "殞落狂鯊",
     "en_text": "[Deathknell] Deal 4 to an enemy unit. (When I die, get the effect.)",
-    "text": "[喪鐘]對1個敵方單位造成4點傷害。(當我陣亡，獲得此效果)"
+    "text": "[喪鐘][>] 對1個敵方單位造成4點傷害(當我陣亡，獲得此效果)。"
   },
   "spectral centaur": {
     "en": "Spectral Centaur",
@@ -3878,323 +3878,323 @@
   },
   "sprite burst": {
     "en": "Sprite Burst",
-    "name": "精靈迸發",
+    "name": "精靈爆發",
     "en_text": "Play two ready 3[Might] Sprite unit tokens with [Temporary]. (Kill each at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "打出兩位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
+    "text": "打出兩位活化狀態帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "turn to dust": {
     "en": "Turn to Dust",
-    "name": "化為灰燼",
+    "name": "化作塵埃",
     "en_text": "Give a gear [Temporary] . (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "給予1件裝備[瞬息]。(在其控制者的起始階段，計分之前將其摧毀)"
+    "text": "給予1件裝備[瞬息](在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "chakram dancer": {
     "en": "Chakram Dancer",
-    "name": "環刃舞者",
+    "name": "環刃靈使",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, give your other units here [Shield] this turn. (+1 [Might] while they're defenders.)",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當你打出我，本回合給予此處你的其他單位[堅守](它們為防守方時+1[M])。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當你打出我，本回合給予你在此處的其他單位[堅守](他們為防守方時+1[M])"
   },
   "crescent strike": {
     "en": "Crescent Strike",
     "name": "月牙衝擊",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nChoose a battlefield and an enemy unit there. Deal 4 to that unit and 1 to each other enemy unit there.",
-    "text": "[行動](可在你的回合或法術對決時打出)\n選擇一處戰場及其上的1個敵方單位。對該單位造成4點傷害，並對該處每個其他敵方單位造成1點傷害。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n選擇一處戰場和該處1個敵方單位，對該單位造成4點傷害，並對該處其他敵方單位造成1點傷害。"
   },
   "deadly flourish": {
     "en": "Deadly Flourish",
     "name": "致命伏筆",
     "en_text": "Deal 3 to an enemy unit. When it dies this turn, play a Gold gear token exhausted.\n(It has \"[Reaction] Kill this, [Tap]: [Add] [Rune].\")",
-    "text": "對1個敵方單位造成3點傷害。若其在本回合陣亡，打出1個休眠狀態的“黃金”裝備衍生物。\n(其擁有“[反應]摧毀此牌，[E]：[增添][A]”。)"
+    "text": "對1個敵方單位造成3點傷害。當該單位本回合陣亡，打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "frigid jewel": {
     "en": "Frigid Jewel",
-    "name": "冰封寶石",
+    "name": "冰寒寶石",
     "en_text": "When you draw your second card each turn, give a friendly unit +2 [might] this turn.",
-    "text": "當你在每回合抽第2張卡牌，本回合給予1個友方單位+2[M]。"
+    "text": "每回合抽第二張卡牌時，於該回合給予1個友方單位+2[M]。"
   },
   "gustwalker": {
     "en": "Gustwalker",
-    "name": "風行狐",
+    "name": "馭風靈狐",
     "en_text": "[Hunt 2] (When i conquer or hold, gain 2 XP.)\n[Level 3][>] I have +1 [might] and [ganking] . (While you have 3+ XP, get the effect. A [ganking] unit can move from battlefield to battlefield.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 3][>] 我獲得+1[M]和[遊走](當你擁有3點以上經驗，獲得此效果。[遊走]單位能夠在戰場之間移動)。"
+    "text": "[狩獵 2](當我征服或據守一處戰場，獲得2點經驗值)\n[等級 3][>] 我擁有+1[M]和[遊走](你擁有的經驗值為3+時，獲得此效果。帶有[遊走]的單位能夠在戰場之間移動)。"
   },
   "petal pixie": {
     "en": "Petal Pixie",
     "name": "花瓣仙子",
     "en_text": "I have +1 [Might] for each of your units with [Temporary] at my battlefield.",
-    "text": "我所在戰場上你每有1個具有[瞬息]的單位，我獲得+1[M]。"
+    "text": "我所在的戰場上，你每有1個帶有[瞬息]的單位，我擁有+1[M]。"
   },
   "soul shepherd": {
     "en": "Soul Shepherd",
     "name": "牧靈者",
     "en_text": "Your token units have +1 [might].",
-    "text": "你的衍生物單位獲得+1[M]。"
+    "text": "你的衍生物單位擁有+1[M]。"
   },
   "sprite fountain": {
     "en": "Sprite Fountain",
-    "name": "精靈提燈",
+    "name": "精靈泉水",
     "en_text": "[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nWhen you play this, play a ready 3 [Might] Sprite unit token with [Temporary] to your base.\n[Deathknell] Repeat this gear's play effect. (When this dies, get the effect.)",
-    "text": "[瞬息](在其控制者的起始階段，計分之前將其摧毀)\n當你打出此牌，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”。\n[喪鐘]重複此裝備的打出效果。(當此牌陣亡，獲得此效果。)"
+    "text": "[瞬息](在此牌控制者的下個起始階段，計分之前將此牌摧毀)\n當你打出此牌，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”。\n[喪鐘][>] 重施此裝備打出時的效果(當此牌陣亡，獲得該效果)。"
   },
   "diana, lunari": {
     "en": "Diana, Lunari",
-    "name": "「皎月化身」黛安娜",
+    "name": "「月環教」黛安娜",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗩𝗲𝗻𝗱𝗲𝘁𝘁𝗮 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\nWhen a showdown begins here, you may pay [1] to [Predict], then reveal the top card of your Main Deck. If it's a spell, draw it. (To Predict, look at the top card of your Main Deck. You may recycle it.)",
-    "text": "當此處的法術對決開始，你可以支付[1]來[洞察]，然後揭示你的主牌堆最上方的卡牌。若其為法術，抽取之。(進行[洞察]：查看你的主牌堆最上方1張卡牌，你可以將其回收。)"
+    "text": "當此處開始法術對決時，你可以支付[1]。如果你這麼做，[預測]，然後揭示你主牌堆最上方的卡牌。如果該牌是法術，抽取該牌(執行預測：查看你的主牌堆最上方的卡牌。你可以回收該牌)。"
   },
   "hwei, brooding painter": {
     "en": "Hwei, Brooding Painter",
-    "name": "「焚心繪華」赫威",
+    "name": "「陰鬱畫家」赫威",
     "en_text": "When I move, draw 1, then discard 1. Then, do the following based on the discarded card's type:\n* Spell - Draw 1\n* Gear - Ready up to 2 runes\n* Unit - Give me +3 [Might] this turn",
-    "text": "當我移動，抽1張卡牌，然後棄置1張卡牌。接著依據所棄置卡牌的類型執行下列效果：\n* 法術－抽1張卡牌\n* 裝備－活化最多2枚符文\n* 單位－本回合給予我+3[M]"
+    "text": "當我移動，抽1張卡牌，棄置1張卡牌，然後依據所棄置的卡牌類型執行下列其中一項：\n• 法術－抽1張卡牌。\n• 裝備－活化最多2枚符文。\n• 單位－本回合給予我+3[M]。"
   },
   "keeper of masks": {
     "en": "Keeper of Masks",
     "name": "面具看守者",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Hidden] (Hide now for [Rune] to react with later for [0].)\n[Temporary] (Kill me at the start of my controller's Beginning Phase, before scoring.)\nWhen you play me, play two Reflection unit tokens here. Then do this: They become copies of me.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[瞬息](在我的控制者的起始階段，計分之前將我摧毀)\n當你打出我，在此處打出兩名“鏡像分身”單位衍生物。接著執行此效果：它們成為我的複製品。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[瞬息](在我的控制者的下個起始階段，計分之前擊殺我)\n當你打出我，在此處打出2個“映像”，然後執行：映像會變成我的複製體。"
   },
   "lillia, fae fawn": {
     "en": "Lillia, Fae Fawn",
-    "name": "「仙靈小鹿」莉莉亞",
+    "name": "「鹿精靈」莉莉亞",
     "en_text": "[Accelerate] (You may pay [1][Mind] as an additional cost to have me enter ready.)\nWhen I move from a location, play a 3 [Might] Sprite unit token with [Temporary] there. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
+    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從一處位置移動時，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "smoke and mirrors": {
     "en": "Smoke and Mirrors",
-    "name": "鏡中幻影",
+    "name": "鏡花水月",
     "en_text": "[Hidden] (Hide now for [Rune] to react with later for [0].)\n[Action] (Play on your turn or in showdowns.)\nChoose a unit you control and another unit you control at a different location. If at least one of them has [Temporary], move each to the other's location. Draw 1.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n選擇你控制的1個單位，以及你控制、位於不同地點的另1個單位。若其中至少1個具有[瞬息]，將雙方移動到對方的地點。抽1張卡牌。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[行動](可在你的回合或法術對決時打出)\n選擇1個由你控制的單位，以及另一個在不同位置由你控制的單位。如果至少其中1個單位擁有[瞬息]，將兩者的位置對調。抽1張卡牌。"
   },
   "sprite queen": {
     "en": "Sprite Queen",
     "name": "精靈女王",
     "en_text": "When you play me or at the start of your Beginning Phase, play a ready 3 [Might] Sprite unit token with [Temporary] to your base. (Kill them at the start of their controller's next Beginning Phase, before scoring.)",
-    "text": "當你打出我或在你的起始階段開始時，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”。(在其控制者的下個起始階段，計分之前將其摧毀)"
+    "text": "當你打出我或你的起始階段開始時，在你的基地打出一位活化狀態帶有[瞬息]的3[M]“精靈”(在他們控制者的下個起始階段，計分之前將他們摧毀)。"
   },
   "sumpworks map": {
     "en": "Sumpworks Map",
     "name": "汙水坑地圖",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nWhen an opponent scores, draw 1.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n[瞬息](在其控制者的起始階段，計分之前將其摧毀)\n當對手得分，抽1張卡牌。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n[瞬息](在此牌控制者的下個起始階段，計分之前將此牌摧毀)\n當一位對手得分，抽1張卡牌。"
   },
   "zilean, time mage": {
     "en": "Zilean, Time Mage",
     "name": "「時間魔法師」極靈",
     "en_text": "Once each turn, if you would play a token unit while I'm at a battlefield, you may play that token and an additional copy of it instead.",
-    "text": "每回合一次，若你將要在我位於戰場時打出1個衍生物單位，你可以改為打出該衍生物及其額外1個複製品。"
+    "text": "每回合一次，我在戰場上時，如果你將打出1個衍生物，你可以改為打出該衍生物和額外1個複製體。"
   },
   "blue sentinel": {
     "en": "Blue Sentinel",
     "name": "遠古魔像",
     "en_text": "[Shield 2] (+2 [Might] while I'm a defender.)\nYour hold effects for holding here trigger an additional time.\nWhen I hold, [Add] [Rune] at the start of your next Main Phase. (Abilities that add resources can't be reacted to.)",
-    "text": "[堅守 2](我為防守方時+2[M])\n你在此處據守所觸發的據守效果額外觸發一次。\n當我據守，在你下個主要階段開始時[增添][A]。(增添資源的技能無法成為反應目標)"
+    "text": "[堅守 2](我為防守方時+2[M])\n你據守此處的據守效果會額外觸發一次。\n當我據守一處戰場，你的下一個主要階段開始時[增添][A](增添資源的技能無法成為反應目標)。"
   },
   "gutter palace": {
     "en": "Gutter Palace",
-    "name": "傾頹宮殿",
+    "name": "陰溝宮殿",
     "en_text": "At the start of your Beginning Phase, if you have exactly 4 cards in hand and exactly 4 units at battlefields, you win the game.\nDiscard 1, [tap] : Play a 1 [might] Bird unit Token with [deflect] . (Opponents must pay [rune] to choose it with a spell or ability.)",
-    "text": "在你的起始階段開始時，若你的手牌恰好有4張且你在戰場上恰好有4個單位，你贏得此局。\n棄置1張卡牌，[E]：打出一名具有[法盾]的1[M]“鳥”衍生物(對手必須支付[A]才能選擇它為法術或技能的目標)。"
+    "text": "你的起始階段開始時，如果你的手牌恰好為4張，且你在戰場上的單位也恰好為4個，則你贏得此局。\n棄置1張卡牌，[E]：打出1隻帶有[法盾]的1[M]“戰鷹”(對手必須支付[A]才能選擇牠為法術或技能的目標)。"
   },
   "jhin, meticulous killer": {
     "en": "Jhin, Meticulous Killer",
-    "name": "「匠心索命」燼",
+    "name": "「細膩殺手」燼",
     "en_text": "[Vision]  (When you play me, look at the top card of your deck. You may recycle it.)\n\nIf you've spent [4] or more to play a spell this turn, you may play me for [mind] .",
-    "text": "[預視](當你打出我，查看你的主牌堆最上方的卡牌，你可以將其回收)\n若你在本回合為打出法術而支付了[4]以上，你可以支付[Mind]打出我。"
+    "text": "[預視](當你打出我，查看你的主牌堆最上方的卡牌。你可以回收該牌)\n如果你在本回合曾打出1個消耗為[4]以上的法術，你可以支付[Mind]打出我。"
   },
   "leblanc, everywhere at once": {
     "en": "LeBlanc, Everywhere at Once",
-    "name": "「永珍歸宗」勒布朗",
+    "name": "「無處不在」勒布朗",
     "en_text": "[Backline] (I must be assigned combat damage last.)\nYour [Temporary] effects at my battlefield don't trigger.",
-    "text": "[後排](戰鬥傷害必須最後分配給我)\n我所在戰場上你的[瞬息]效果不會觸發。"
+    "text": "[後排](戰鬥傷害必須最後分配給我)\n在我所在的戰場上，你的[瞬息]效果不會觸發。"
   },
   "concentrate": {
     "en": "Concentrate",
-    "name": "聚心凝神",
+    "name": "聚精凝神",
     "en_text": "Draw 2.\n[Level 6][>] this costs [2] less. (While you have 6+ XP, get the effect.)\n[Level 11][>] this costs [4] less instead.",
-    "text": "抽2張卡牌。\n[等級 6][>] 此牌費用減[2](當你擁有6點以上經驗，獲得此效果)。\n[等級 11][>] 改為此牌費用減[4]。"
+    "text": "抽2張卡牌。\n[等級 6][>] 此牌費用減[2](你擁有的經驗值為6+時，獲得此效果)。\n[等級 11][>] 改為此牌費用減[4]。"
   },
   "demacian diplomat": {
     "en": "Demacian Diplomat",
-    "name": "蒂瑪西亞使節",
+    "name": "蒂瑪西亞外交官",
     "en_text": "When you play me, gain 1 XP.",
-    "text": "當你打出我，獲得1點經驗。"
+    "text": "當你打出我，獲得1點經驗值。"
   },
   "gemhand hunter": {
     "en": "Gemhand Hunter",
-    "name": "晶手獵人",
+    "name": "寶手獵人",
     "en_text": "[Hunt] (When i conquer or hold, gain 1 XP.)\n[Level 6][>] I have +1 [might] . (While you have 6+ XP, get the effect.)",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n[等級 6][>] 我獲得+1[M](當你擁有6點以上經驗，獲得此效果)。"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n[等級 6][>] 我擁有+1[M](你擁有的經驗值為6+時，獲得此效果)。"
   },
   "grim resolve": {
     "en": "Grim Resolve",
-    "name": "視死如歸",
+    "name": "堅毅決心",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +3 [Might] this turn. When it wins a combat this turn, gain 2 XP.",
-    "text": "[行動](可在你的回合或法術對決時打出)\n本回合給予1個友方單位+3[M]。若其在本回合贏得戰鬥，獲得2點經驗。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n本回合給予1個友方單位+3[M]。該單位本回合贏得戰鬥時，獲得2點經驗值。"
   },
   "hunter's machete": {
     "en": "Hunter's Machete",
-    "name": "獵人的寬刃刀",
+    "name": "狩獵者彎刀",
     "en_text": "[equip] ([body] : Attach this to a unit you control.)",
-    "text": "[裝配]([Body]：將此牌附加到1個由你控制的單位上)",
-    "effect": "[狩獵](當我征服或據守，獲得1點經驗)",
+    "text": "[裝配][Body]([Body]：將此牌附加到1個由你控制的單位上)",
+    "effect": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)",
     "bonus": 2
   },
   "kinkou initiate": {
     "en": "Kinkou Initiate",
-    "name": "均衡門徒",
+    "name": "均衡派學徒",
     "en_text": "When you play me, draw 1 if your other units have total Might 5 or more.",
-    "text": "當你打出我，若你的其他單位總戰力為5以上，抽1張卡牌。"
+    "text": "當你打出我，如果你的其他單位總戰力為5以上，抽1張卡牌。"
   },
   "targonian visionary": {
     "en": "Targonian Visionary",
-    "name": "巨石峰先知",
+    "name": "巨石峰幻視師",
     "en_text": "[Level 11][>] I have +4[Might]. (While you have 11+ XP, get this effect.)",
-    "text": "[等級 11][>] 我獲得+4[M](當你擁有11點以上經驗，獲得此效果)。"
+    "text": "[等級 11][>] 我擁有+4[M](你擁有的經驗值為11+時，獲得此效果)。"
   },
   "towering combatant": {
     "en": "Towering Combatant",
-    "name": "魁梧鬥士",
+    "name": "魁偉戰員",
     "en_text": "[Shield 2] (+2 [Might] while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)",
     "text": "[堅守 2](我為防守方時+2[M])\n[坦克](戰鬥傷害必須優先分配給我)"
   },
   "voracious gromp": {
     "en": "Voracious Gromp",
-    "name": "貪食啾吉",
+    "name": "貪婪啾吉",
     "en_text": "[Hunt 3] (When I conquer or hold, gain 3 XP.)",
-    "text": "[狩獵 3](當我征服或據守，獲得3點經驗)"
+    "text": "[狩獵 3](當我征服或據守一處戰場，獲得3點經驗值)"
   },
   "call to battle": {
     "en": "Call to Battle",
     "name": "戰鬥號令",
     "en_text": "Move a unit you control to a battlefield you control. Then, choose an opponent. They move a unit they control to the same battlefield.",
-    "text": "將你控制的1個單位移動到你控制的一處戰場。接著選擇一位對手，其將其控制的1個單位移動到同一處戰場。"
+    "text": "移動1個由你控制的單位到一處由你控制的戰場，然後選擇一位對手，該對手移動1個由其控制的單位到同一處戰場。"
   },
   "crowd favorite": {
     "en": "Crowd Favorite",
     "name": "人氣角鬥士",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nSpend 2 XP: [Buff] me. (Give me a +1 Buff if I dont have one.)",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n消耗2點經驗：[強化]我。(若我尚無增益，給予我+1增益)"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n消耗2點經驗值：[強化]我(如果我尚無增益，則獲得+1[M])。"
   },
   "disposal order": {
     "en": "Disposal Order",
     "name": "處置命令",
     "en_text": "[Reaction] (play any time, even before spells and abilities resolve.)\nChoose one -\n    •Choose up to 3 cards from opponents' trashes. \n     Their owners recycle them.\n    •Draw 1",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個－\n•從對手的棄牌堆中選擇最多3張卡牌。\n其擁有者回收它們。\n•抽1張卡牌"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個動作－\n• 從對手的棄牌堆中選擇最多3張卡牌。其擁有者將其回收。\n• 抽1張卡牌。"
   },
   "gentle gemdragon": {
     "en": "Gentle Gemdragon",
     "name": "溫柔寶石龍",
     "en_text": "When you play me or another Dragon, ready up to 2 runes.",
-    "text": "當你打出我或另一條龍族，活化最多2枚符文。"
+    "text": "當你打出我或另一個龍族時，活化最多2枚符文。"
   },
   "imposing challenger": {
     "en": "Imposing Challenger",
-    "name": "氣勢逼人的挑戰者",
+    "name": "威風挑戰者",
     "en_text": "When I move, you may move an enemy unit here with less Might than me to a different battlefield.",
-    "text": "當我移動，你可以將此處戰力低於我的1個敵方單位移動到另一處戰場。"
+    "text": "當我移動，你可以移動此處戰力低於我的1個敵方單位到另一處戰場。"
   },
   "repulse": {
     "en": "Repulse",
     "name": "擊退",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit at a battlefield. Counter an enemy spell or ability that chooses it and no other friendly unit.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇戰場上的1個友方單位。反制選擇了它且未選擇其他友方單位的1個敵方法術或技能。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇一處戰場上的1個友方單位。反制1個僅選擇該單位，而非其他友方單位為目標的敵方法術或技能。"
   },
   "stare down": {
     "en": "Stare Down",
-    "name": "對峙",
+    "name": "威嚇眼神",
     "en_text": "Choose a friendly unit and a battlefield. Move all enemy units at that battlefield with less Might than the chosen unit to their base. Gain 1 XP.",
-    "text": "選擇1個友方單位和一處戰場。將該戰場上戰力低於所選單位的所有敵方單位移至其基地。獲得1點經驗。"
+    "text": "選擇1個友方單位和一處戰場。移動該戰場上所有戰力低於選定單位的敵方單位到他們的基地。獲得1點經驗值。"
   },
   "wily newtfish": {
     "en": "Wily Newtfish",
     "name": "狡猾蠑螈",
     "en_text": "If you've gained XP this turn, I have +1[Might] and [Ganking]. (I can move from battlefield to battlefield.)",
-    "text": "若你在本回合獲得過經驗，我獲得+1[M]和[遊走]。(我能夠在戰場之間移動)"
+    "text": "如果你本回合曾獲得經驗值，我擁有+1[M]和[遊走](我能夠在戰場之間移動)。"
   },
   "blood rose": {
     "en": "Blood Rose",
-    "name": "猩紅玫瑰",
+    "name": "血玫瑰",
     "en_text": "When you play a unit, you may pay [1] to gain 1 XP.\nSpend 3 XP, [tap] : Ready a unit.",
-    "text": "當你打出1個單位，你可以支付[1]獲得1點經驗。\n消耗3點經驗，[E]：活化1個單位。"
+    "text": "當你打出1個單位，你可以支付[1]來獲得1點經驗值。\n消耗3點經驗值，[E]：活化1個單位。"
   },
   "clash of giants": {
     "en": "Clash of Giants",
-    "name": "猛獸大戰",
+    "name": "巨人之戰",
     "en_text": "Choose two units. They deal damage equal to their Mights to each other.",
-    "text": "選擇2個單位。它們各自對彼此造成等同於自身戰力的傷害。"
+    "text": "選擇2個單位。雙方對彼此造成等同於自身戰力的傷害。"
   },
   "determined sentry": {
     "en": "Determined Sentry",
-    "name": "堅定的哨兵",
+    "name": "堅守哨兵",
     "en_text": "I can't move to base.",
     "text": "我無法移動到基地。"
   },
   "irresistible faefolk": {
     "en": "Irresistible Faefolk",
-    "name": "誘人仙靈",
+    "name": "誘人茄妖",
     "en_text": "When I move to a battlefield, you may move an enemy unit to that battlefield.",
-    "text": "當我移動到一處戰場，你可以將1個敵方單位移動到該戰場。"
+    "text": "當我移動到一處戰場，你可以移動1個敵方單位到該戰場。"
   },
   "master yi, tempered": {
     "en": "Master Yi, Tempered",
-    "name": "「臻入化境」易大師",
+    "name": "「千錘百鍊」易大師",
     "en_text": "[Hunt 2] (When I conquer or hold. gain 2 XP.)\n[Level 6][>] I have [Deflect] and [Ganking]. (While you have 6+ XP, opponents must pay [Rune] to choose me with a spell or ability and I can move from battlefield to battlefield.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 6][>] 我獲得[法盾]和[遊走](當你擁有6點以上經驗，獲得此效果。對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
+    "text": "[狩獵 2](當我征服或據守一處戰場，獲得2點經驗值)\n[等級 6][>] 我獲得[法盾]和[遊走](你擁有的經驗值為6+時，對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
   },
   "nidalee, cat form": {
     "en": "Nidalee, Cat Form",
-    "name": "「靈貓形態」奈德麗",
+    "name": "「貓科形態」奈德麗",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen I win a combat, draw 1. (I win if I remain after combat.)",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當我贏得戰鬥，抽1張卡牌。(戰鬥結束後我仍留在場上即視為贏得戰鬥)"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我贏得1場戰鬥，抽1張卡牌(如果我在戰鬥結束後存活，我獲得勝利)。"
   },
   "nilah, joyful ascetic": {
     "en": "Nilah, Joyful Ascetic",
-    "name": "「歡歌破浪」淣菈",
+    "name": "「常樂苦行僧」淣菈",
     "en_text": "[Accelerate] (You may pay [1][Body] as an additional cost to have me enter ready.)\n[Ganking] (I can move from battlefield to battlefield.)\nWhen I move, gain 1 XP.",
-    "text": "[加速](你可以支付[1][Body]作為額外費用，讓我以活化狀態進場)\n[遊走](我能夠在戰場之間移動)\n當我移動，獲得1點經驗。"
+    "text": "[加速](你可以支付[1][Body]作為額外費用，讓我以活化狀態進場)\n[遊走](我能夠在戰場之間移動)\n當我移動，獲得1點經驗值。"
   },
   "poppy, paragon": {
     "en": "Poppy, Paragon",
-    "name": "「剛毅典範」波比",
+    "name": "「勇者」波比",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\nWhen you play me, if an opponent's score is within 3 points of the Victory Score, ready me and gain 3 XP.",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當你打出我，若某位對手的分數距離勝利分數在3分以內，活化我並獲得3點經驗。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當你打出我，如果一位對手的分數與勝利分數只差不到3點，活化我並獲得3點經驗值。"
   },
   "arachnoid horror": {
     "en": "Arachnoid Horror",
     "name": "八爪夢魘",
     "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)\nI can be played to an occupied battlefield if an enemy unit is alone there.\nFriendly unit can be played to an occupied battlefield if an enemy unit is alone there.",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n若此處僅有1個敵方單位，我可以被打出到有單位佔據的戰場。\n若此處僅有1個敵方單位，友方單位可以被打出到有單位佔據的戰場。"
+    "text": "[狩獵 2](當我征服或據守一處戰場，獲得2點經驗值)\n如果一處被占領的戰場上只有1個敵方單位，可以將我打到該戰場。\n如果一處被占領的戰場上只有1個敵方單位，可以將友方單位打到該戰場。"
   },
   "elder dragon": {
     "en": "Elder Dragon",
     "name": "遠古巨龍",
     "en_text": "Any amount of your damage is enough to kill enemy units.\nWhen you play me, choose up to one enemy unit at each location. Deal 1 to them.",
-    "text": "你造成的任何數量傷害都足以擊殺敵方單位。\n當你打出我，在每個地點選擇最多1個敵方單位。對它們各造成1點傷害。"
+    "text": "你造成的任何傷害量都能擊殺敵方單位。\n當你打出我，每個位置選擇最多1個敵方單位，並對其造成1點傷害。"
   },
   "kha'zix, evolving hunter": {
     "en": "Kha'Zix, Evolving Hunter",
-    "name": "「進化獵手」卡力斯",
+    "name": "「進化獵人」卡力斯",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)\nWhen I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n當我進攻，你可以消耗3點經驗值，對此處的1個敵方單位造成傷害，數值等同於我的戰力。"
   },
   "rengar, trophy hunter": {
     "en": "Rengar, Trophy Hunter",
-    "name": "「異獸獵手」雷葛爾",
+    "name": "「野獸獵人」雷葛爾",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nI can [Ambush] to a battlefield where there are enemy units, even if you don't have units there.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n即使你在那裡沒有單位，我也可以[伏擊]到有敵方單位的戰場。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n我可以[潛伏]至有敵方單位的戰場，即使該戰場沒有我方單位。"
   },
   "bewitching spirit": {
     "en": "Bewitching Spirit",
     "name": "魅惑之靈",
     "en_text": "When you play me, choose a player. They discard 1.",
-    "text": "當你打出我，選擇一位玩家。其棄置1張卡牌。"
+    "text": "當你打出我，選擇一位玩家。該玩家棄置1張卡牌。"
   },
   "crescent guardian": {
     "en": "Crescent Guardian",
     "name": "新月守護者",
     "en_text": "If you've played a spell this turn, you may pay [Chaos] as an additional cost to play me. If you do, I enter ready.",
-    "text": "若你在本回合打出過法術，你可以支付[Chaos]作為打出我的額外費用。若你這麼做，我進場時為活化狀態。"
+    "text": "如果你在本回合曾打出法術，你可以支付[Chaos]作為打出我的額外費用。如果你這麼做，我以活化狀態進場。"
   },
   "evershade stalker": {
     "en": "Evershade Stalker",
@@ -4204,9 +4204,9 @@
   },
   "isolate": {
     "en": "Isolate",
-    "name": "隔絕",
+    "name": "孤立",
     "en_text": "Move an enemy unit from a battlefield to its base. Then, if there's an enemy unit alone at that battlefield, draw 1.",
-    "text": "將一處戰場上的1個敵方單位移至其基地。接著，若該戰場上僅有1個敵方單位，抽1張卡牌。"
+    "text": "從一處戰場移動1個敵方單位到其基地，然後如果該戰場上有落單的敵方單位，抽1張卡牌。"
   },
   "lunar boon": {
     "en": "Lunar Boon",
@@ -4218,199 +4218,199 @@
     "en": "Megatusk",
     "name": "巨牙海怪",
     "en_text": "Spend 3 XP: Give your units here [ganking] this turn. (We can move from battlefield to battlefield.)",
-    "text": "消耗3點經驗：本回合給予此處你的單位[遊走](它們能夠在戰場之間移動)。"
+    "text": "消耗3點經驗值：本回合給予你在此處的單位[遊走](我們能夠在戰場之間移動)。"
   },
   "mister root": {
     "en": "Mister Root",
     "name": "樹根先生",
     "en_text": "[Accelerate] (You may pay [1][Chaos] as an additional cost to have me enter ready.)\nWhen I move to a battlefield, gain 2 XP.",
-    "text": "[加速](你可以支付[1][Chaos]作為額外費用，讓我以活化狀態進場)\n當我移動到一處戰場，獲得2點經驗。"
+    "text": "[加速](你可以支付[1][Chaos]作為額外費用，讓我以活化狀態進場)\n當我移動到一處戰場，獲得2點經驗值。"
   },
   "star-crossed": {
     "en": "Star-Crossed",
     "name": "造化弄人",
     "en_text": "[Reaction] (Play at any time, even before spells and abilities resolve.)\nReturn a friendly unit and an enemy unit to their owners hands.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n將1個友方單位和1個敵方單位返回其擁有者手牌。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n將1個友方單位和1個敵方單位返回其擁有者的手牌。"
   },
   "vicious snapjaws": {
     "en": "Vicious Snapjaws",
-    "name": "兇殘顎魚",
+    "name": "兇暴鉗嘴魚",
     "en_text": "When another friendly unit dies, gain 1 XP.",
-    "text": "當另一個友方單位陣亡，獲得1點經驗。"
+    "text": "當另一個友方單位陣亡，獲得1點經驗值。"
   },
   "walking roost": {
     "en": "Walking Roost",
-    "name": "移動棲木",
+    "name": "行走雛鳥",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\nWhen you play me, choose an opponent. They play a 1 [Might] Bird unit token with [Deflect].",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當你打出我，選擇一位對手。其打出一名具有[法盾]的1[M]“鳥”衍生物。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當你打出我，選擇一位對手，使其打出1隻帶有[法盾]的1[M]“戰鷹”。"
   },
   "abandon": {
     "en": "Abandon",
-    "name": "遺棄",
+    "name": "拋棄",
     "en_text": "[reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell. Return it to its owner's hand instead of putting it in their trash.\n[Predict] . (Look at the top card of your Main Deck. You may recycle it.)",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n反制1個法術。將其返回其擁有者手牌，而非放入其棄牌堆。\n[洞察]。(查看你的主牌堆最上方1張卡牌。你可以將其回收。)"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n反制1個法術。將其返回其擁有者手牌，而不是送到棄牌堆。\n[預測](查看你的主牌堆最上方的卡牌。你可以回收該牌)"
   },
   "angler beast": {
     "en": "Angler Beast",
-    "name": "提燈海煞",
+    "name": "鮟鱇怪",
     "en_text": "When you play me, return all units with 2 [Might] or less to their owners' hands.",
-    "text": "當你打出我，將所有戰力為2以下的單位返回其擁有者手牌。"
+    "text": "當你打出我，將所有2[M]以下的單位返回其擁有者的手牌。"
   },
   "blast cone": {
     "en": "Blast Cone",
-    "name": "噴射球果",
+    "name": "爆破毬果",
     "en_text": "When you play this, you may move an enemy unit. When you move an enemy unit, you may exhaust this to [Stun] it. (It doesn't deal combat damage this turn.)",
-    "text": "當你打出此牌，你可以移動1個敵方單位。當你移動1個敵方單位，你可以休眠此牌來[暈眩]該單位。(該單位本回合不造成戰鬥傷害)"
+    "text": "當你打出此牌，你可以移動1個敵方單位。\n當你移動1個敵方單位，你可以休眠此牌來[暈眩]該單位(該單位本回合不造成戰鬥傷害)。"
   },
   "existential dread": {
     "en": "Existential Dread",
-    "name": "存在危機",
+    "name": "生存焦慮",
     "en_text": "[Action] (Play on your turn or in showdowns.)\n[Repeat][2] (You may pay the additional cost to repeat this spell's effect.)\n[Stun] an attacking enemy unit. If it's already stunned, return it to its owner's hand instead. (A stunned unit doesn't deal combat damage this turn.)",
-    "text": "[行動](可在你的回合或法術對決時打出)\n[重施][2](你可以支付額外費用，重複該法術的效果)\n[暈眩]1個進攻中的敵方單位。若其已處於暈眩狀態，改為將其返回其擁有者手牌。(暈眩的單位本回合不造成戰鬥傷害)"
+    "text": "[行動](可在你的回合或法術對決時打出)\n[重施][2](你可以支付額外費用，重複該法術的效果)\n[暈眩]1個正在進攻的敵方單位。如果該單位已被暈眩，改為返回其擁有者手牌(被暈眩的單位本回合不造成戰鬥傷害)。"
   },
   "insightful investigator": {
     "en": "Insightful Investigator",
     "name": "新銳調查組員",
     "en_text": "When you play me, choose an opponent. They reveal their hand. You may pay 2 XP to choose a card from their hand. If you do, they discard that card and draw 1.",
-    "text": "當你打出我，選擇一位對手。其揭示其手牌。你可以消耗2點經驗來選擇其手牌中的1張卡牌。若你這麼做，其棄置該卡牌並抽1張卡牌。"
+    "text": "當你打出我，選擇一位對手，使其揭示手牌。你可以支付2點經驗值，從其手牌中選擇1張卡牌。如果你這麼做，對手棄置該張卡牌並抽1張卡牌。"
   },
   "scryer's bloom": {
     "en": "Scryer's Bloom",
     "name": "真知之花",
     "en_text": "This enters exhausted.\nKill this,[1] , [tap] : [Predict 2], then draw 1. Gain 1 XP. (To Predict 2, look at the top two cards of your Main Deck. Recycle any of them and put the rest back in any order.)",
-    "text": "此牌進場時為休眠狀態。\n摧毀此牌，[1]，[E]：[洞察 2]，然後抽1張卡牌。獲得1點經驗。(進行[洞察 2]：查看你的主牌堆最上方2張卡牌，回收其中任意張，其餘以任意順序放回。)"
+    "text": "此牌進場時為休眠狀態。\n摧毀此牌，[1]，[E]：[預測 2]，然後抽1張卡牌。獲得1點經驗值(執行預測2：查看你的主牌堆最上方2張卡牌。回收其中任何卡牌，以任意順序放回其餘卡牌)。"
   },
   "sinister poro": {
     "en": "Sinister Poro",
     "name": "凶厄普羅",
     "en_text": "When I attack, you may pay [1] to move an enemy unit here to its base.",
-    "text": "當我進攻，你可以支付[1]，將此處1個敵方單位移至其基地。"
+    "text": "當我進攻，你可以支付[1]，移動此處的1個敵方單位到其基地。"
   },
   "the list": {
     "en": "The List",
-    "name": "殺戮名單",
+    "name": "名單",
     "en_text": "As you play this, name a tag. (For example, Miss Fortune, Demacia, and Poro are tags.)\n[Tap]: Give a unit with the named tag -2 [Might] this turn.",
-    "text": "你打出此牌的同時，指定1個標籤。(例如：好運姐、蒂瑪西亞與普羅皆為標籤。)\n[E]：本回合給予1個具有該標籤的單位-2[M]。"
+    "text": "你打出此牌的同時，選擇一個標籤(舉例來說，好運姐、蒂瑪西亞、普羅都是標籤)。\n[E]：本回合給予1個帶有所選標籤的單位-2[M]。"
   },
   "bone skewer": {
     "en": "Bone Skewer",
-    "name": "刺骨串叉",
+    "name": "透骨尖釘",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Hidden] (Hide now for [Rune] to react with later for [0].)\nChoose a battlefield. An opponent reveals their hand. You may choose a unit from it. They play that unit to that battlefield, ignoring any and all costs. If they do, then do this: [Stun] it. (It doesn't deal combat damage this turn.)",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n選擇一處戰場。一位對手揭示其手牌。你可以從中選擇1個單位。其無視一切費用將該單位打到該戰場。若其這麼做，執行此效果：[暈眩]該單位。(該單位本回合不造成戰鬥傷害)"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n選擇一處戰場，讓一位對手揭示其手牌，你可以選擇其中1個單位。該對手將該單位打到該處戰場，無視其所有費用。如果對手這麼做，則執行：[暈眩]該單位(該單位本回合不造成戰鬥傷害)。"
   },
   "conscription": {
     "en": "Conscription",
-    "name": "徵兵",
+    "name": "強制徵召",
     "en_text": "You may spend 5 XP as an additional cost to play this.\nChoose an enemy unit at a battlefield with 3  or less. If you paid the additional cost, choose any enemy unit at a battlefield instead. Take control of it, exhaust it, and recall it.",
-    "text": "打出此牌時，你可以消耗5點經驗作為額外費用。\n選擇一處戰場上戰力為3以下的1個敵方單位。若你支付了額外費用，改為選擇一處戰場上的任意敵方單位。獲得其控制權、休眠並召回它。"
+    "text": "你可以支付5點經驗值，當作打出此牌的額外費用。\n選擇一處戰場上的1個3[M]以下敵方單位。如果你支付了額外費用，改為選擇戰場上的任何敵方單位。獲得其控制權並將其休眠及召回。"
   },
   "evelynn, entrancing": {
     "en": "Evelynn, Entrancing",
-    "name": "「攝人心魄」伊芙琳",
+    "name": "「誘人魅力」伊芙琳",
     "en_text": "[Hidden] (Hide now for [rune] to react with later for [0] .)\n[Backline] (I must be assigned combat damage last.)\nWhen you play me from facedown on your turn, you may move an enemy unit at a different location to my battlefield.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n當你在你的回合從面朝下狀態打出我，你可以將位於不同地點的1個敵方單位移動到我所在的戰場。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n當你在自己的回合以牌面朝下打出我，你可以移動1個位於不同位置的敵方單位到我所在的戰場。"
   },
   "heedless resurrection": {
     "en": "Heedless Resurrection",
-    "name": "強行復甦",
+    "name": "強行復活",
     "en_text": "[Reaction] (Play at any time, even before spells and abilities resolve.)\nAs an additional cost to play this, kill a friendly unit.\nPlay a unit from the trash that costs no more Energy and no more Power that the killed unit, ignoring its cost.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n擊殺1個友方單位，作為打出此牌的額外費用。\n無視費用，從棄牌堆打出1個能量費用與符能費用皆不高於該被擊殺單位的單位。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n擊殺1個友方單位作為打出此牌的額外費用。\n你可以無視其費用，從你的棄牌堆打出1個單位，其能量和符能費用不超過被擊殺單位。"
   },
   "kha'zix, mutating horror": {
     "en": "Kha'Zix, Mutating Horror",
-    "name": "「恐怖畸變」卡力斯",
+    "name": "「突變怪物」卡力斯",
     "en_text": "[Ambush] (You nay play me as a [Reaction] to a battlefield where you have units.)\nWhen I attack or defend, if an enemy unit is alone here, give me +2 [Might] this turn and gain 2 XP.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當我進攻或防守，若此處僅有1個敵方單位，本回合給予我+2[M]並獲得2點經驗。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我進攻或防守，如果此處只有1個敵方單位，本回合給予我+2[M]並獲得2點經驗值。"
   },
   "maduli the gatekeeper": {
     "en": "Maduli the Gatekeeper",
-    "name": "守門者馬杜裡",
+    "name": "守門者馬杜利",
     "en_text": "I can't be readied.\n[chaos] : Move me to an occupied enemy battlefield if my Might is greater than the total Might of enemy units there.",
-    "text": "我無法被活化。\n[Chaos]：若我的戰力大於有單位佔據的敵方戰場上敵方單位的總戰力，將我移動到該戰場。"
+    "text": "我無法活化。\n[Chaos]：如果我的戰力，大於一處被占領敵方戰場上的敵方單位總戰力，移動我到該戰場。"
   },
   "pyke, returned": {
     "en": "Pyke, Returned",
-    "name": "「深淵再臨」派克",
+    "name": "「返魂怨靈」派克",
     "en_text": "[Hidden] (Hide now for [Rune] to react with later for [0].)\n[Backline] (I must be assigned combat damage last.)\nOnce each turn, when an enemy unit dies while I'm at a battlefield, play a Gold gear token exhausted. (It has \"[Reaction] Kill this, [Tap]: [Add] [Rune].\")",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n每回合一次，當我位於戰場時1個敵方單位陣亡，打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應]摧毀此牌，[E]：[增添][A]”。)"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n每回合一次，當我在戰場上有敵方單位陣亡時，打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "syndra, transcendent": {
     "en": "Syndra, Transcendent",
     "name": "「卓越」星朵拉",
     "en_text": "While I'm in a showdown, your spells have [Repeat] . (You may pay the additional cost to repeat the spell's effect.)",
-    "text": "當我處於法術對決中，你的法術具有[重施]。(你可以支付額外費用，重複該法術的效果。)"
+    "text": "我進行法術對決時，你的法術擁有[重施][2][Chaos](你可以支付額外費用，重複該法術的效果)。"
   },
   "baron nashor": {
     "en": "Baron Nashor",
     "name": "巴龍",
     "en_text": "As you play me, add the Baron Pit battlefield token to the board if it's not there already. If you do, I enter there. (It has \"Units can move here from anywhere\".)\nI can't be chosen by enemy spells and abilities.\nOther friendly units have +2 [Might].",
-    "text": "你打出我的同時，若“巴龍巢穴”戰場衍生物尚未在場上，將其加入場上。若你這麼做，我進場至該處。(其擁有“單位可從任何地方移動至此”。)\n我無法被敵方法術和技能選擇。\n其他友方單位獲得+2[M]。"
+    "text": "你打出我的同時，如果場上尚未有“巴龍巢穴”戰場衍生物，將其增添至盤面。如果你這麼做，我進入該處(它擁有「單位可以從任何地方移動至此處」)。\n敵方法術和技能無法選中我。\n其他友方單位擁有+2[M]。"
   },
   "cursed sarcophagus": {
     "en": "Cursed Sarcophagus",
-    "name": "受詛咒的石棺",
+    "name": "詛咒石棺",
     "en_text": "When you play this, banish all units from your trash.\n[Tap]: Play a unit banished with this. (You must pay its costs.)",
-    "text": "當你打出此牌，放逐你棄牌堆中的所有單位。\n[E]：打出1個被此牌放逐的單位。(你必須支付其費用。)"
+    "text": "當你打出此牌，從你的棄牌堆放逐所有單位。\n[E]：打出1個被此牌放逐的單位(你必須支付其費用)。"
   },
   "diana, no longer human": {
     "en": "Diana, No Longer human",
-    "name": "「超脫凡界」黛安娜",
+    "name": "「不再為人」黛安娜",
     "en_text": "[Ambush]\nWhen you play a spell, give me +2 [Might] this turn.",
-    "text": "[伏擊]\n當你打出1個法術，本回合給予我+2[M]。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當你打出1個法術，本回合給予我+2[M]。"
   },
   "vex, apathetic": {
     "en": "Vex, Apathetic",
-    "name": "「冷眼旁觀」薇可絲",
+    "name": "「孤絕厭世」薇可絲",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\nWhen an opponent plays a unit while I'm at a battlefield, [Stun] it. They can't move it this turn.\n(It doesn't deal combat damage this turn.)",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當我位於戰場時，對手打出1個單位，[暈眩]該單位。其本回合無法移動它。\n(該單位本回合不造成戰鬥傷害)"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當我在戰場上有一位對手打出1個單位時，[暈眩]該單位。該對手本回合無法移動該單位。(該單位在本回合不會造成戰鬥傷害)。"
   },
   "bandle soldier": {
     "en": "Bandle Soldier",
     "name": "班德爾士兵",
     "en_text": "[Level 3][>] I enter ready. (While you have 3+ XP, get the effect.)",
-    "text": "[等級 3][>] 我進場時為活化狀態。(當你擁有3點以上經驗，獲得此效果)"
+    "text": "[等級 3][>] 我以活化狀態進場(你擁有的經驗值為3+時，獲得此效果)。"
   },
   "black rose dignitary": {
     "en": "Black Rose Dignitary",
-    "name": "黑玫瑰要員",
+    "name": "黑玫瑰顯要",
     "en_text": "[Assault] (+1 [Might] while I'm an attacker.)\n[Deathknell] Channel 1 rune exhausted. (When I die, get the effect.)",
-    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘]召喚1枚休眠狀態的符文。(當我陣亡，獲得此效果)"
+    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘][>] 召喚1枚休眠狀態的符文(當我陣亡，獲得此效果)。"
   },
   "carrion dredger": {
     "en": "Carrion Dredger",
-    "name": "腐泥疏浚工",
+    "name": "掘腐機",
     "en_text": "[Deathknell] Play a 1 [Might] Bird token with [Deflect] to your base. (When I die, get the effect. Opponents must pay [Rune] to choose a [Deflect] unit with a spell or ability.)",
-    "text": "[喪鐘]在你的基地打出一名具有[法盾]的1[M]“鳥”衍生物。(當我陣亡，獲得此效果。對手必須支付[A]才能選擇[法盾]單位為法術或技能的目標。)"
+    "text": "[喪鐘][>] 在你的基地打出1隻帶有[法盾]的1[M]“戰鷹”。(當我陣亡，獲得此效果。對手必須支付[A]才能選擇1個[法盾]單位為法術或效果的目標)"
   },
   "crimson pigeons": {
     "en": "Crimson Pigeons",
-    "name": "猩紅飛鴿",
+    "name": "緋紅信鴿",
     "en_text": "I have +2  while I'm attacking with another unit.",
-    "text": "當我與另一個單位一同進攻，獲得+2[M]。"
+    "text": "當我與另一個單位一同進攻，我擁有+2[M]。"
   },
   "heroic charge": {
     "en": "Heroic Charge",
     "name": "英勇衝鋒",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +1 [Might] this turn and [Stun] an enemy unit at its location. (A stunned unit doesn't deal combat damage this turn.)",
-    "text": "[行動](可在你的回合或法術對決時打出)\n本回合給予1個友方單位+1[M]，並[暈眩]其所在地點的1個敵方單位。(暈眩的單位本回合不造成戰鬥傷害)"
+    "text": "[行動](可在你的回合或法術對決時打出)\n本回合給予1個友方單位+1[M]，並[暈眩]其所在位置的1個敵方單位(被暈眩的單位本回合不造成戰鬥傷害)。"
   },
   "loyal poro": {
     "en": "Loyal Poro",
-    "name": "忠忠普羅",
+    "name": "忠誠普羅",
     "en_text": "[Deathknell] If I didn't die alone, draw 1. (When I die, get the effect. I wasn't alone if there were other friendly units here.)",
-    "text": "[喪鐘]若我並非單獨陣亡，抽1張卡牌。(當我陣亡，獲得此效果。若此處有其他友方單位，即視為我並非單獨陣亡。)"
+    "text": "[喪鐘][>] 如果我並非單獨陣亡，抽1張卡牌(當我陣亡，獲得此效果。如果此處沒有其他友方單位，則視我為單獨存在)。"
   },
   "scrutinizing sergeant": {
     "en": "Scrutinizing Sergeant",
-    "name": "細心徵兵官",
+    "name": "細細慎視的中士",
     "en_text": "When you play me, gain 1 XP for each friendly unit.",
-    "text": "當你打出我，你每有1個友方單位，獲得1點經驗。"
+    "text": "當你打出我，每有1個友方單位便獲得1點經驗值。"
   },
   "shepherd's heirloom": {
     "en": "Shepherd's Heirloom",
-    "name": "牧人的傳家寶",
+    "name": "牧羊人的傳家寶",
     "en_text": "When you play this, gain 1 XP.\n[Equip] — Spend 1 XP (Pay the cost: Attach this to a unit you control.)",
-    "text": "當你打出此牌，獲得1點經驗。\n[裝配]－消耗1點經驗(支付費用：將此牌附加到1個由你控制的單位上。)",
+    "text": "當你打出此牌，獲得1點經驗值。\n[裝配]－消耗1點經驗值(支付費用：將此牌附加到1個由你控制的單位上)。",
     "effect": "",
     "bonus": 2
   },
@@ -4418,127 +4418,127 @@
     "en": "Soul Harvest",
     "name": "靈魂收割",
     "en_text": "Kill a unit at a battlefield with 3 [Might] or less.",
-    "text": "擊殺一處戰場上戰力為3以下的1個單位。"
+    "text": "擊殺一處戰場的1個3[M]以下單位。"
   },
   "ultrasoft poro": {
     "en": "Ultrasoft Poro",
-    "name": "毛茸茸普羅",
+    "name": "超柔普羅",
     "en_text": "[Tap]: Play two 1[Might] Bird unit tokens with [deflect].\nUse this ability only while I'm at a battlefield.\n(Opponents must pay [Rune] to choose a [Deflect] unit with a spell or ability.)",
-    "text": "[E]：打出兩名具有[法盾]的1[M]“鳥”單位衍生物。\n僅在我位於戰場時才能使用此技能。\n(對手必須支付[A]才能選擇[法盾]單位為法術或技能的目標。)"
+    "text": "[E]：打出2隻帶有[法盾]的1[M]“戰鷹”。我在戰場上時才能使用此技能(對手必須支付[A]才能選擇1個[法盾]單位為法術或效果的目標)。"
   },
   "divining shells": {
     "en": "Divining Shells",
     "name": "占卜貝殼",
     "en_text": "[Vision] (When you play this, look at the top card of your Main Deck. You may recycle it.)\n[Action] Kill this, [tap] : Give a unit +2 [might] this turn.",
-    "text": "[預視](當你打出我，查看你的主牌堆最上方的卡牌，你可以將其回收)\n[行動]摧毀此牌，[E]：本回合給予1個單位+2[M]。"
+    "text": "[預視](當你打出此牌，查看你的主牌堆最上方的卡牌。你可以回收該牌)\n[行動][>] 摧毀此牌，[E]：本回合給予1個單位+2[M]。"
   },
   "enthralling protector": {
     "en": "Enthralling Protector",
-    "name": "驚豔守護者",
+    "name": "迷魅守護者",
     "en_text": "[Hunt] (When i conquer or hold, gain 1 XP.)\nSpend 2 XP: [Buff] me. (Give me a +1 buff if i dont have one.)",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n消耗2點經驗：[強化]我。(若我尚無增益，給予我+1增益)"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n消耗2點經驗值：[強化]我(如果我尚無增益，則獲得+1[M])。"
   },
   "mageseeker investigator": {
     "en": "Mageseeker Investigator",
     "name": "狙魔調查員",
     "en_text": "Opponents must pay [Rune] for each unit beyond the first to move multiple units to my battlefield at the same time.",
-    "text": "若對手要同時將多個單位移動到我所在的戰場，除第一個單位外，每多1個單位都必須支付[A]。"
+    "text": "對手若同時將多個單位移動到我所在的戰場，除了第一個單位，每個都必須支付[A]。"
   },
   "safety inspector": {
     "en": "Safety Inspector",
-    "name": "安檢員",
+    "name": "安全檢查員",
     "en_text": "You may spend 3 XP as an additional cost to play me.\nWhen you play me, each player must kill one of their units. If you paid my additional cost, you don't kill a unit this way.",
-    "text": "打出我時，你可以消耗3點經驗作為額外費用。\n當你打出我，每位玩家必須擊殺其1個單位。若你支付了我的額外費用，你不需以此方式擊殺單位。"
+    "text": "你可以支付3點經驗值，作為打出我的額外費用。\n當你打出我，每位玩家必須擊殺1個自己的單位。如果你支付了我的額外費用，你不會以此方式擊殺1個單位。"
   },
   "shadow's call": {
     "en": "Shadow's Call",
-    "name": "暗影的召喚",
+    "name": "闇影召喚",
     "en_text": "Choose a friendly unit without [temporary] .\nGive it [temporary] . Draw 2. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "選擇1個沒有[瞬息]的友方單位。\n給予其[瞬息]。抽2張卡牌。(在其控制者的起始階段，計分之前將其摧毀)"
+    "text": "選擇1個未有[瞬息]的友方單位。給予其[瞬息]。抽2張卡牌(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "stalking wolf": {
     "en": "Stalking Wolf",
     "name": "潛行狼",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗩𝗲𝗻𝗱𝗲𝘁𝘁𝗮 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\n[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nAs an additional cost to play me, kill a Bird, Cat, Dog, or Poro you control. You may [Ambush] me to its battlefield, even if you don't have other units there.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n擊殺你控制的一名鳥、貓、狗或普羅，作為打出我的額外費用。即使你在該戰場沒有其他單位，也可以將我[伏擊]到其所在的戰場。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n擊殺你控制的1隻鳥、貓、狗或普羅，作為打出我的額外費用。你可以將我打到該單位所在的戰場(即使你在該處沒有其他單位)。"
   },
   "starhound": {
     "en": "Starhound",
-    "name": "星獒",
+    "name": "星獵犬",
     "en_text": "When you play me, return a Bird, Cat, Dog, or Poro from your trash to your hand.",
-    "text": "當你打出我，將一名鳥、貓、狗或普羅從你的棄牌堆返回你的手牌。"
+    "text": "當你打出我，將1隻鳥、貓、狗或普羅從你的棄牌堆返回你的手牌。"
   },
   "undying loyalty": {
     "en": "Undying Loyalty",
-    "name": "忠誠不渝",
+    "name": "忠心耿耿",
     "en_text": "This costs [2] less if you choose a Bird, Cat, Dog or Poro.\nPlay a unit with cost no more than [2] and no more than [Rune] from your trash, ignoring its cost.",
-    "text": "若你選擇的是鳥、貓、狗或普羅，此牌費用減[2]。\n無視費用，從你的棄牌堆打出1個能量費用不高於[2]且符能費用不高於[A]的單位。"
+    "text": "如果你選擇的單位為鳥、貓、狗或普羅，此牌費用減[2]。\n你可以無視其費用，從你的棄牌堆打出1個費用不超過[2]且不超過[A]的單位。"
   },
   "ashe, focused": {
     "en": "Ashe, Focused",
-    "name": "「凜如寒芒」艾希",
+    "name": "「全神貫注」艾希",
     "en_text": "When you play me, choose an opponent. They reveal their hand. Choose a card revealed this way and banish it. When they hold, return it to their hand (even if I'm no longer on the board).",
-    "text": "當你打出我，選擇一位對手。其揭示其手牌。選擇以此法揭示的1張卡牌並將其放逐。當其據守，將該卡牌返回其手牌(即使我已不在場上)。"
+    "text": "當你打出我，選擇一位對手。使其揭示手牌。選擇放逐1張揭示的卡牌。當該對手據守時，將該牌返回其手牌(即使我已不在盤面上)。"
   },
   "atakhan": {
     "en": "Atakhan",
     "name": "亞塔坎",
     "en_text": "You may kill a friendly unit as an additional cost to play me. If you do, I cost [1] less for each Energy it costs and [order] less for each Power it costs.\n[ganking] (I can move from battlefield to battlefield.)\nWhen i attack, the defender must kill one of their units here.",
-    "text": "你可以擊殺1個友方單位，作為打出我的額外費用。若你這麼做，其每有1點能量費用，我的費用減[1]；其每有1點符能費用，我的費用減[Order]。\n[遊走](我能夠在戰場之間移動)\n當我進攻，防守方必須擊殺其在此處的1個單位。"
+    "text": "你可以擊殺1個友方單位，作為打出我的額外費用。如果你這麼做，則該單位每消耗1點能量，我的費用減[1]；該單位每消耗1點符能，我的費用減[Order]。\n[遊走](我能夠在戰場之間移動)\n當我進攻，防守方必須擊殺其在此處的1個單位。"
   },
   "galio, indefatigable": {
     "en": "Galio, Indefatigable",
-    "name": "「不屈衛士」加里歐",
+    "name": "「不屈不撓」加里歐",
     "en_text": "[Deflect] (Opponents must pay [Rune] to choose me with a spell or ability.)\n[Tank] (I must be assigned combat damage first.)\nI don't deal combat damage.",
     "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[坦克](戰鬥傷害必須優先分配給我)\n我不造成戰鬥傷害。"
   },
   "leblanc, fragmented": {
     "en": "LeBlanc, Fragmented",
-    "name": "「殘影之殤」勒布朗",
+    "name": "「碎裂」勒布朗",
     "en_text": "[Assault] (+1 [Might] while I'm an attacker.)\n[Deathknell] Draw 1. If it's your Beginning Phase, draw 2 instead. (When I die, get the effect.)",
-    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘]抽1張卡牌。若現在是你的起始階段，改為抽2張卡牌。(當我陣亡，獲得此效果)"
+    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘][>] 抽1張卡牌。如果現在是你的起始階段，改為抽2張卡牌(當我陣亡，獲得此效果)。"
   },
   "sacrifice": {
     "en": "Sacrifice",
     "name": "犧牲",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, kill a friendly [Mighty] unit. (A unit is Mighty while it has 5+[Might].)\nDraw 2 and channel 1 rune exhausted.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n擊殺1個友方[強大]單位，作為打出此牌的額外費用。(具備5[M]以上的單位為強大單位)\n抽2張卡牌並召喚1枚休眠狀態的符文。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n擊殺1個友方[強大]單位，作為打出此牌的額外費用(擁有5+[M]即為強大單位)。\n抽2張卡牌並召喚1枚休眠狀態的符文。"
   },
   "shard of undoing": {
     "en": "Shard of Undoing",
-    "name": "逆轉碎片",
+    "name": "終結碎片",
     "en_text": "The first time a friendly unit dies during your Beginning Phase each turn, each opponent must kill one of their units.",
-    "text": "每回合你的起始階段中第一次有友方單位陣亡時，每位對手必須擊殺其1個單位。"
+    "text": "每回合你的起始階段中，首次有友方單位陣亡時，每位對手都必須擊殺1個自己的單位。"
   },
   "tactical retreat": {
     "en": "Tactical Retreat",
-    "name": "戰術撤退",
+    "name": "戰術性撤退",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it would die this turn, heal it, exhaust it, and recall it instead.\n(Send it to base. This isn't a move.)",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個友方單位。本回合其下一次即將陣亡時，改為治療、休眠並召回它。\n(將其送至基地，此舉不視為移動)"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n選擇1個友方單位。該單位本回合下次即將陣亡時，改為治療、休眠並召回該單位(將其送至基地，此舉不視為移動)。"
   },
   "vi, peacekeeper": {
     "en": "Vi, Peacekeeper",
-    "name": "「和平衛士」菲艾",
+    "name": "「治安官」菲艾",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen I attack, [Stun] an enemy unit here. (It doesn't deal combat damage this turn.)",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當我進攻，[暈眩]此處1個敵方單位。(該單位本回合不造成戰鬥傷害)"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我進攻，[暈眩]此處的1個敵方單位(該單位本回合不造成戰鬥傷害)。"
   },
   "ivern, friend to all": {
     "en": "Ivern, Friend to all",
     "name": "「萬物之友」埃爾文",
     "en_text": "As you play me, choose Bird, Cat, Dog, or Poro.\nI gain that tag.\nWhen i conquer or hold, score 1 point if your units have all of the following tags among them - Bird, Cat, Dog, and Poro.",
-    "text": "你打出我的同時，選擇鳥、貓、狗或普羅。\n我獲得該標籤。\n當我征服或據守，若你的單位合計擁有下列所有標籤——鳥、貓、狗與普羅，得1分。"
+    "text": "你打出我的同時，選擇鳥、貓、狗或普羅。我獲得該標籤。\n當我征服或據守一處戰場，如果你的單位同時擁有鳥、貓、狗與普羅這四種標籤，獲得1分。"
   },
   "poppy, defender of the meek": {
     "en": "Poppy, Defender of the Meek",
-    "name": "「扶弱使者」波比",
+    "name": "「濟弱扶傾」波比",
     "en_text": "You may spend 3 XP as an additional cost to play me. If you do, I cost less.\n[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\n[Tank] (I must be assigned combat damage first.)",
-    "text": "打出我時，你可以消耗3點經驗作為額外費用。若你這麼做，我的費用減少。\n[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n[坦克](戰鬥傷害必須優先分配給我)"
+    "text": "你可以支付3點經驗值，作為打出我的額外費用。如果你這麼做，我的費用減[3]。\n[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n[坦克](戰鬥傷害必須優先分配給我)"
   },
   "rift herald": {
     "en": "Rift Herald",
     "name": "預示者",
     "en_text": "When I move to a battlefield, look at the top 3 cards of your Main Deck, You may reveal a unit from among them and draw it. Recycle the rest.\n[Deathknell] Play a unit from your hand to your base, ignoring its Energy cost (When I die, get the effect, You must still pay its Power cost.)",
-    "text": "當我移動到一處戰場，查看你的主牌堆最上方3張卡牌。你可以揭示其中1張單位卡牌並抽取。回收其餘卡牌。\n[喪鐘]無視能量費用，將你手牌中的1個單位打到你的基地。(當我陣亡，獲得此效果。你仍須支付其符能費用。)"
+    "text": "當我移動到一處戰場，查看你的主牌堆最上方3張卡牌。你可以從其中揭示1個單位，並抽取該牌，回收其餘卡牌。\n[喪鐘][>] 從你的手牌打出1個單位到你的基地，無視其能量費用(當我陣亡，獲得此效果。你仍須支付其符能費用)。"
   },
   "the ruination": {
     "en": "The Ruination",
@@ -4550,13 +4550,13 @@
     "en": "Jhin, Virtuoso",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent [4] or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
+    "text": "當你打出1個消耗為[4]以上的法術，你可以將其放逐。接著，如果有4個法術與我一同被放逐，將它們放到各自的棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "curtain call": {
     "en": "Curtain Call",
     "name": "華麗謝幕",
     "en_text": "[Repeat] -[1] / [rune] / [1] [rune] (You may pay each additional cost to repeat this spell's effect.) \n\nChoose one you haven't already chosen -\n    ᛫ Draw 1\n    ᛫ Deal 2 to a unit at a battlefield.\n    ᛫ Deal 3 to a unit at a base.\n    ᛫ Give a unit at a Battlefield -4 [might] this turn.",
-    "text": "[重施]－[1]／[A]／[1][A](你可以支付各項額外費用，重複該法術的效果。)\n選擇1個你尚未選過的效果－\n᛫ 抽1張卡牌\n᛫ 對一處戰場上的1個單位造成2點傷害。\n᛫ 對基地中的1個單位造成3點傷害。\n᛫ 本回合給予一處戰場上的1個單位-4[M]。"
+    "text": "[重施]－[1]/[A]/[1][A](你可以支付各額外費用，重複該法術的效果)\n選擇1個未選的動作－\n• 抽1張卡牌。\n• 對一處戰場上的1個單位造成2點傷害。\n• 對一處基地的1個單位造成3點傷害。\n• 本回合給予一處戰場上的1個單位-4[M]。"
   },
   "rengar, pridestalker": {
     "en": "Rengar, Pridestalker",
@@ -4568,39 +4568,39 @@
     "en": "Thrill of the Hunt",
     "name": "血性獵殺",
     "en_text": "[Reaction] (Play an time, even before spells and abilities resolve.)\n\nBanish a friendly unit, then its owner plays it to any battlefield, ignoring the cost.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n放逐1個友方單位，然後其擁有者無視費用將其打到任一戰場。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n放逐1個友方單位，然後其擁有者無視其費用，將該單位打到任一處戰場。"
   },
   "pyke, bloodharbor ripper": {
     "en": "Pyke, Bloodharbor Ripper",
     "name": "「血港開膛手」派克",
     "en_text": "[1], [Tap]: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted. (It has \"[Reaction] Kill this, [Tap]: [Add] [Rune].\")",
-    "text": "[1]，[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應]摧毀此牌，[E]：[增添][A]”。)"
+    "text": "[1]、[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "death from below": {
     "en": "Death from Below",
     "name": "汪洋死域",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\nKill a unit at a battlefield. Then, if it had 3 [Might] or less, do this: You may play this from your trash for [Rune].",
-    "text": "擊殺一處戰場上的1個單位。接著，若其戰力為3以下，執行此效果：你可以支付[A]從你的棄牌堆打出此牌。"
+    "text": "擊殺一處戰場上的1個單位。然後，如果該單位為3[M]以下，則執行：你可以支付[A]從你的棄牌堆打出此牌。"
   },
   "vi, piltover enforcer": {
     "en": "Vi, Piltover Enforcer",
     "name": "「鐵腕特警」菲艾",
     "en_text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
-    "text": "當你征服一處戰場，若你分配了3點以上的溢出傷害，你可以休眠我來活化1個單位。"
+    "text": "當你征服一處戰場，如果你分配了3點以上過量傷害，你可以休眠我來活化1個單位。"
   },
   "hextech gauntlets": {
     "en": "Hextech Gauntlets",
-    "name": "海克斯科技護手",
+    "name": "海克斯科技拳套",
     "en_text": "[Equip][3][Rune]. This ability's Energy cost is reduced by the Might of the unit you choose. (Pay the cost: Attach this to a unit you control.)",
-    "text": "[裝配][3][A]。此技能的能量費用減少所選單位的戰力。(支付費用：將此牌附加到1個由你控制的單位上)",
-    "effect": "當我征服一處戰場，若你分配了3點以上的溢出傷害，抽1張卡牌。",
+    "text": "[裝配][3][A]。減少此技能的能量費用，數值等同於你所選擇單位的戰力(支付費用：將此牌附加到1個由你控制的單位上)。",
+    "effect": "當我征服一處戰場，如果你分配了3點以上過量傷害，抽1張卡牌。",
     "bonus": 3
   },
   "lillia, bashful bloom": {
     "en": "Lillia, Bashful Bloom",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": "[4], [tap]: Play a ready 3[might] Sprite unit Token with [temporary] . This ability costs [1] less for each friendly unit with [temporary] .",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]、[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”。每有1個帶有[瞬息]的友方單位，此技能的費用減[1]。"
   },
   "lilting lullaby": {
     "en": "Lilting Lullaby",
@@ -4612,187 +4612,187 @@
     "en": "Master Yi, Wuju Master",
     "name": "「無極劍聖」易大師",
     "en_text": "[Level 6][>] Your units have +1 [Might]. (While you have 6+ XP, get the effect.)\n[Level 11][>] Your units enter ready.",
-    "text": "[等級 6][>] 你的單位獲得+1[M](當你擁有6點以上經驗，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
+    "text": "[等級 6][>] 你的單位擁有+1[M](你擁有的經驗值為6+時，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "alpha strike": {
     "en": "Alpha Strike",
     "name": "先聲奪人",
     "en_text": "[Action] (Play on your turn or in showdown.)\nChoose a friendly unit. It deals damage equal to its Might split among enemy units at battlefields.\nThen for each unit this kills. do this: Gain 1 XP.",
-    "text": "[行動](可在你的回合或法術對決時打出)\n選擇1個友方單位。其將等同於自身戰力的傷害分配給戰場上的敵方單位。\n接著，每有1個單位因此被擊殺，執行此效果：獲得1點經驗。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n選擇1個友方單位。該單位造成等同於其戰力的傷害，此傷害由戰場上的敵方單位分攤。此牌每擊殺1個單位，則執行：獲得1點經驗值。"
   },
   "vex, gloomist": {
     "en": "Vex, Gloomist",
     "name": "「愁霧影巫」薇可絲",
     "en_text": "When you or an ally hold, you may exhaust me to draw 1.",
-    "text": "當你或盟友據守，你可以休眠我來抽1張卡牌。"
+    "text": "當你或一位盟友據守一處戰場，你可以休眠我來抽1張卡牌。"
   },
   "shadow": {
     "en": "Shadow",
     "name": "黯影",
     "en_text": "If you play me to a battlefield, I enter ready.\n[Action] [1][Rune], [Tap]: [Stun] an enemy unit attacking here. (It doesn't deal combat damage this turn.)",
-    "text": "若你將我打到戰場，我進場時為活化狀態。\n[行動][1][A]，[E]：[暈眩]此處1個進攻中的敵方單位。(該單位本回合不造成戰鬥傷害)"
+    "text": "如果你將我打到一處戰場，我以活化狀態進場。\n[行動][>] [1][A]、[E]：[暈眩]進攻此處的1個敵方單位(該單位本回合不造成戰鬥傷害)。"
   },
   "ivern, green father": {
     "en": "Ivern, Green Father",
     "name": "「綠林之父」埃爾文",
     "en_text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token. (Bird, Cat, Dog, Poro, and Ivern units have +1 [might] in Brush. It can be swapped back when scored.)",
-    "text": "當你征服或據守，你可以休眠我，將該戰場替換為“草叢”戰場衍生物。(鳥、貓、狗、普羅和埃爾文單位在草叢中獲得+1[M]。計分時可換回原戰場。)"
+    "text": "當你征服或據守一處戰場，你可以休眠我，以1個“草叢”戰場衍生物取代該戰場(鳥、貓、狗、普羅與埃爾文單位在草叢擁有+1[M]。得分後可以換回原戰場)。"
   },
   "daisy!": {
     "en": "Daisy!",
     "name": "黛西！",
     "en_text": "I enter ready.\nReduce my cost by [1] for each of the following tags among your units — Bird, Cat, Dog, and Poro.\nWhen I attack while your units have all 4 tags, [Stun] an enemy unit here. (It doesn't deal combat damage this turn.)",
-    "text": "我進場時為活化狀態。\n你的單位每具有下列標籤之一——鳥、貓、狗、普羅，我的費用便減少[1]。\n當我進攻時，若你的單位具有全部4種標籤，[暈眩]此處1個敵方單位。(該單位本回合不造成戰鬥傷害)"
+    "text": "我以活化狀態進場。\n你的單位中每有1個鳥、貓、狗或普羅標籤，我的費用減[1]。\n當我進攻，你的單位同時擁有4種標籤時，[暈眩]此處的1個敵方單位(該單位本回合不造成戰鬥傷害)。"
   },
   "diana, scorn of the moon": {
     "en": "Diana, Scorn of the Moon",
     "name": "「輕藐之月」黛安娜",
     "en_text": "[reaction] [tap]: [add] [1] . Spend this Energy only during showdowns. (Abilities that add recources can't be reacted to.)",
-    "text": "[反應][E]：[增添][1]。此能量僅能在法術對決期間花費。(增添資源的技能無法成為反應目標)"
+    "text": "[反應][>] [E]：[增添][1]。此能量僅能在法術對決期間消耗(增添資源的技能無法成為反應目標)。"
   },
   "moonfall": {
     "en": "Moonfall",
     "name": "月隕",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nChoose a battlefield where you have units. You may move up to one enemy unit to that battlefield. Then give enemy units there -2 [Might] this turn.",
-    "text": "[行動](可在你的回合或法術對決時打出)\n選擇一處你擁有單位的戰場。你可以將最多1個敵方單位移動到該戰場。接著本回合給予該處的敵方單位-2[M]。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n選擇一處你有單位的戰場。你可以移動最多1個敵方單位到該戰場。本回合給予該處的敵方單位-2[M]。"
   },
   "leblanc, deceiver": {
     "en": "LeBlanc, Deceiver",
     "name": "「詐欺師」勒布朗",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\nWhen you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. Then do this: It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出一名活化狀態的“鏡像分身”單位衍生物。接著執行此效果：其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守一處戰場，你可以棄置1張卡牌並讓我休眠，於該處打出1個活化狀態的“映像”。然後執行：此映像於該處變成另一個單位的複製體。給予其[瞬息]。"
   },
   "mirror image": {
     "en": "Mirror Image",
     "name": "鏡像",
     "en_text": "𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗨𝗻𝗹𝗲𝗮𝘀𝗵𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:\nChoose a unit. Play a ready Reflection unit token to your base. Then do this: It becomes a copy of that unit. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "選擇1個單位。在你的基地打出一名活化狀態的“鏡像分身”單位衍生物。接著執行此效果：其成為該單位的複製品。給予其[瞬息]。(在其控制者的起始階段，計分之前將其摧毀)"
+    "text": "選擇1個單位。將1個活化狀態的“映像”打到你的基地，然後執行：該映像變成所選單位的複製體。給予其[瞬息](在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "kha'zix, voidreaver": {
     "en": "Kha'Zix, Voidreaver",
     "name": "「虛空掠食者」卡力斯",
     "en_text": "When you win a combat, gain 1 XP.\nSpend 1 XP, [tap]: [Buff] a unit.\nSpend 2 XP, [tap]: Move and exhausted friendly unit from a battlefield to its base.",
-    "text": "當你贏得戰鬥，獲得1點經驗。\n消耗1點經驗，[E]：[強化]1個單位。\n消耗2點經驗，[E]：將一處戰場上休眠狀態的1個友方單位移至其基地。"
+    "text": "當你贏得1場戰鬥，獲得1點經驗值。\n消耗1點經驗值，[E]：[強化]1個單位。\n消耗2點經驗值，[E]：從一處戰場移動1個休眠狀態的友方單位到其基地。"
   },
   "void assault": {
     "en": "Void Assault",
     "name": "虛空突襲",
     "en_text": "Move a friendly unit, then move an enemy unit. (If they both move to a battlefield you don't control, you're the attacker.)",
-    "text": "移動1個友方單位，然後移動1個敵方單位。(若它們都移動到你未控制的戰場，你為進攻方。)"
+    "text": "移動1個友方單位，然後移動1個敵方單位(如果兩者皆移動到並非由你控制的戰場，你為進攻方)。"
   },
   "poppy, keeper of the hammer": {
     "en": "Poppy, Keeper of the Hammer",
     "name": "「聖鎚守護者」波比",
     "en_text": "When you hold, gain 1 XP.\nSpend 3 XP, [Tap]: Draw 1.",
-    "text": "當你據守，獲得1點經驗。\n消耗3點經驗，[E]：抽1張卡牌。"
+    "text": "當你據守一處戰場，獲得1點經驗值。\n消耗3點經驗值，[E]：抽1張卡牌。"
   },
   "keeper's verdict": {
     "en": "Keeper's Verdict",
     "name": "守護者裁決",
     "en_text": "[Action] (Play on your turn or in showdowns.)\nChoose an enemy unit at a battlefield. Its owner places it on the top or bottom of their Main Deck",
-    "text": "[行動](可在你的回合或法術對決時打出)\n選擇一處戰場上的1個敵方單位。其擁有者將其放置於其主牌堆頂端或底端。"
+    "text": "[行動](可在你的回合或法術對決時打出)\n選擇一處戰場上的1個敵方單位，其擁有者將該單位放到主牌堆的最上方或最下方。"
   },
   "abandoned hall": {
     "en": "Abandoned Hall",
     "name": "廢棄大廳",
     "en_text": "When a player plays a spell, they may give a unit they control here +1 [Might] this turn.",
-    "text": "當玩家打出1個法術，其可以本回合給予其控制的此處1個單位+1[M]。"
+    "text": "當一位玩家打出法術，本回合他可以給予此處由他所控制的1個單位+1[M]。"
   },
   "altar of blood": {
     "en": "Altar of Blood",
-    "name": "鮮血祭壇",
+    "name": "血之祭壇",
     "en_text": "If a unit here would die during combat, its controller may pay [rune] [rune] [rune] to heal it, exhaust it, and recall it instead.",
-    "text": "若此處1個單位在戰鬥中即將陣亡，其控制者可以支付[A][A][A]，改為治療、休眠並召回它。"
+    "text": "如果此處的1個單位在戰鬥期間陣亡，其控制者可以支付[A][A][A]，改為治療、休眠並召回該單位。"
   },
   "amateur recital": {
     "en": "Amateur Recital",
-    "name": "業餘排練廳",
+    "name": "業餘獨奏會",
     "en_text": "When you hold here, you may move a unit at a battlefield to its base.",
-    "text": "當你據守此處，你可以將一處戰場上的1個單位移至其基地。"
+    "text": "當你據守此處，你可以移動一處戰場上的1個單位到其基地。"
   },
   "black flame altar": {
     "en": "Black Flame Altar",
     "name": "黑焰祭壇",
     "en_text": "Units here with [temporary] have [shield] . (+1 while they're defenders)",
-    "text": "此處具有[瞬息]的單位獲得[堅守]。(為防守方時+1[M])"
+    "text": "此處帶有[瞬息]的單位擁有[堅守](他們為防守方時+1[M])。"
   },
   "dusk rose lab": {
     "en": "Dusk Rose Lab",
     "name": "暮色玫瑰實驗室",
     "en_text": "At the start of your Beginning Phase, you may kill a unit you control here to draw 1. (This happens before scoring.)",
-    "text": "在你的起始階段開始時，你可以擊殺你控制的此處1個單位來抽1張卡牌。(此事件發生在計分之前)"
+    "text": "你的起始階段開始時，你可以在此處擊殺1個由你控制的單位來抽1張卡牌(此動作在計算得分之前進行)。"
   },
   "forbidding waste": {
     "en": "Forbidding Waste",
     "name": "禁忌荒原",
     "en_text": "While a unit here is defending alone, it has -2 [Might] . (It's alone if there are no other friendly untis here.)",
-    "text": "當此處1個單位單獨防守，其獲得-2[M]。(若此處沒有其他友方單位，即視為單獨)"
+    "text": "只有1個單位在此處防守時，該單位-2[M](此處沒有其他友方單位，即視為落單)。"
   },
   "forgotten library": {
     "en": "Forgotten Library",
-    "name": "失落書庫",
+    "name": "遺落書庫",
     "en_text": "While you control this battlefield, when you play a spell, if you spend [4] or more [predict] . (Look at the top card of your Main Deck. You may recycle it.)",
-    "text": "當你控制此戰場，你打出1個法術時，若你支付了[4]以上，進行[洞察]。(查看你的主牌堆最上方1張卡牌。你可以將其回收。)"
+    "text": "當你控制此戰場，打出1個消耗為[4]以上法術時，進行[預測](查看你的主牌堆最上方的卡牌。你可以回收該牌)。"
   },
   "frozen fortress": {
     "en": "Frozen Fortress",
     "name": "冰霜要塞",
     "en_text": "At the start of each player's Beginning Phase, deal 1 to each unit here. (This happens before scoring.)",
-    "text": "在每位玩家的起始階段開始時，對此處每個單位造成1點傷害。(此事件發生在計分之前)"
+    "text": "在每位玩家的起始階段開始時，對此處所有單位造成1點傷害(此動作在計算得分之前進行)。"
   },
   "gardens of becoming": {
     "en": "Gardens of Becoming",
     "name": "蛻變花園",
     "en_text": "Units here have \"[Tap]: Gain 1 XP.\"",
-    "text": "此處的單位擁有“[E]：獲得1點經驗。”"
+    "text": "此處的單位擁有「[E]：獲得1點經驗值。」"
   },
   "ripper's bay": {
     "en": "Ripper's Bay",
     "name": "開膛手海灣",
     "en_text": "When a unit here is returned to a player's hand, that player may pay [1] to channel 1 rune exhausted.",
-    "text": "當此處1個單位被返回玩家手牌，該玩家可以支付[1]，召喚1枚休眠狀態的符文。"
+    "text": "當此處的1個單位返回一位玩家手牌，該玩家可以支付[1]來召喚1枚休眠狀態的符文。"
   },
   "star spring": {
     "en": "Star Spring",
-    "name": "星泉",
+    "name": "燦星之泉",
     "en_text": "The first time a player plays a non-token unit here each turn, they may move another unit they control here to its base.",
-    "text": "每回合玩家第一次在此處打出非衍生物單位時，其可以將其控制的此處另1個單位移至其基地。"
+    "text": "玩家每回合首次在此處打出非衍生物單位時，該玩家可以移動此處另一個由其控制的單位到其基地。"
   },
   "the academy": {
     "en": "The Academy",
-    "name": "皮爾托福學院",
+    "name": "學院",
     "en_text": "When you hold here, give your next spell this turn [repeat] equal to its base cost. (You may pay the additional cost to repeat the spell's effect.)",
-    "text": "當你據守此處，本回合你的下一個法術獲得等同於其基本費用的[重施]。(你可以支付額外費用，重複該法術的效果。)"
+    "text": "當你據守此處，給予你本回合打出的下一張法術牌等同於其基礎費用的[重施](你可以支付額外費用，重複該法術的效果)。"
   },
   "trapping grounds": {
     "en": "Trapping Grounds",
     "name": "捕獵場",
     "en_text": "When you conquer here, if you assigned 3 or more excess damage, play a 1 [might] Bird unit token with [Deflect] .",
-    "text": "當你征服此處，若你分配了3點以上的溢出傷害，打出一名具有[法盾]的1[M]“鳥”單位衍生物。"
+    "text": "當你征服此處，如果你分配了3點以上過量傷害，打出1隻帶有[法盾]的1[M]“戰鷹”。"
   },
   "valley of idols": {
     "en": "Valley of Idols",
-    "name": "偶像谷",
+    "name": "神像之谷",
     "en_text": "When a player plays a unit here, they may pay [1] to [buff] it. (Give it a +1 [might] buff if it doesn't have one.)",
-    "text": "當玩家在此處打出1個單位，其可以支付[1]來[強化]該單位。(若其尚無增益，給予其+1[M]增益。)"
+    "text": "當一位玩家於此處打出1個單位，該玩家可以支付[1]來[強化]該單位(如果該單位尚無增益，則獲得+1[M])。"
   },
   "vaults of helia": {
     "en": "Vaults of Helia",
     "name": "希利亞寶庫",
     "en_text": "When you hold here, your non-token units cost [1] more to play this turn.",
-    "text": "當你據守此處，本回合你打出非衍生物單位的費用增加[1]。"
+    "text": "當你據守此處，你在本回合打出非衍生物單位的費用增加[1]。"
   },
   "baron pit": {
     "en": "Baron Pit",
     "name": "巴龍巢穴",
     "en_text": "(You can't start the game with a token battlefield.)\nUnits can move here from anywhere.",
-    "text": "(你無法以衍生物戰場開始遊戲。)\n單位可從任何地方移動至此。"
+    "text": "(開局不能使用衍生物戰場)\n單位可以從任何地方移動至此處。"
   },
   "brush": {
     "en": "Brush",
     "name": "草叢",
     "en_text": "Bird, Cat, Dog, Poro and Ivern units here have +1[Might].\nWhen you score here, you may replace this with the battlefield it replaced.",
-    "text": "此處的鳥、貓、狗、普羅和埃爾文單位獲得+1[M]。\n當你在此處得分，你可以將此牌替換回其所取代的戰場。"
+    "text": "此處的鳥、貓、狗、普羅與埃爾文單位+1[M]。\n當你在此處得分，你可以使用被此牌替代的戰場來替代此牌。"
   },
   "baccai sandspinner": {
     "en": "Baccai Sandspinner",
@@ -4896,7 +4896,7 @@
     "en": "Morgana, Vindictive",
     "name": "「復仇天使」魔甘娜",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, deal damage to a unit equal to the damage marked on it.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當你打出我，對1個單位造成等同於其身上已標記傷害的傷害。"
+    "text": "[潛伏](你可以將我當作[反應]，打到你擁有單位的戰場)\n當你打出我，對1個單位造成等同於其身上已標記傷害的傷害。"
   },
   "rage amplifier": {
     "en": "Rage Amplifier",
@@ -5078,7 +5078,7 @@
     "en": "Apprentice Mage",
     "name": "見習法師",
     "en_text": "[Empower][2] ([2]: Empower me, Use only if not Empowered.)\nWhen I become [Empowered], [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Empowered][>] I have +1[Might]",
-    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[獲得賦能][>] 我獲得+1[M]。"
+    "text": "[賦能][2] ([2]：使我獲得賦能。僅在尚未獲得賦能時可使用。)\n當我[獲得賦能]，[預測 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[獲得賦能][>] 我獲得+1[M]。"
   },
   "cloud drake": {
     "en": "Cloud Drake",
@@ -5132,7 +5132,7 @@
     "en": "Clairvoyance",
     "name": "千里眼",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Predict 5]. (Look at the top 5 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\nDraw 2.",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n[洞察 5]。(查看你的主牌堆最上方5張卡牌。回收其中任意張，其餘以任意順序放回。)\n抽2張卡牌。"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n[預測 5]。(查看你的主牌堆最上方5張卡牌。回收其中任意張，其餘以任意順序放回。)\n抽2張卡牌。"
   },
   "covert informant": {
     "en": "Covert Informant",
@@ -5536,7 +5536,7 @@
     "en": "Soulspinner",
     "name": "織魂者",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)"
+    "text": "[潛伏](你可以將我當作[反應]，打到你擁有單位的戰場)"
   },
   "escaped grayback": {
     "en": "Escaped Grayback",
@@ -5946,7 +5946,7 @@
     "en": "Consult the Heavens",
     "name": "求問天界",
     "en_text": "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit [Shield 2] this turn. (+2 [Might] while it's a defender.)\n[Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
-    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位[堅守 2]。(其為防守方時+2[M])\n[洞察]。(查看你的主牌堆最上方1張卡牌。你可以將其回收。)"
+    "text": "[反應](可在任何時間打出，甚至可先於法術和技能的結算)\n本回合給予1個單位[堅守 2]。(其為防守方時+2[M])\n[預測]。(查看你的主牌堆最上方1張卡牌。你可以將其回收。)"
   },
   "entrenched boar": {
     "en": "Entrenched Boar",
@@ -6096,7 +6096,7 @@
     "en": "Mysterious Chronomancer",
     "name": "神秘的時間法師",
     "en_text": "When you play me, [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Disarm 2] (When I attack, give an enemy unit here -2[Might] this turn.)",
-    "text": "當你打出我，[洞察 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[解除武裝 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)"
+    "text": "當你打出我，[預測 2]。(查看你的主牌堆最上方2張卡牌。回收其中任意張，其餘以任意順序放回。)\n[解除武裝 2] (當我進攻，本回合給予此處1個敵方單位-2[M]。)"
   },
   "parallel convergence": {
     "en": "Parallel Convergence",
@@ -6114,7 +6114,7 @@
     "en": "Strigian Oracle",
     "name": "翼之神諭者",
     "en_text": "When I become exhausted, [Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
-    "text": "當我被休眠，[洞察]。(查看你的主牌堆最上方1張卡牌。你可以將其回收。)"
+    "text": "當我被休眠，[預測]。(查看你的主牌堆最上方1張卡牌。你可以將其回收。)"
   },
   "trinket peddler": {
     "en": "Trinket Peddler",
@@ -6156,7 +6156,7 @@
     "en": "The Empyrean",
     "name": "蒼天龍",
     "en_text": "[亮出] a card. (As you play me, you may reveal a card from your hand or pick another friendly one.)\nWhen you play me, if you showed off a card, [Predict] equal to its Power cost, then draw 2. (Look at that many cards from your Main Deck. Recycle any of them and put the rest back in any order.)",
-    "text": "[炫示]1張卡牌。(你打出我的同時，可以從手牌揭示1張卡牌，或選擇另1張友方卡牌。)\n當你打出我，若你進行了炫示，進行等同於該卡牌符能費用的[洞察]，然後抽2張卡牌。(查看你主牌堆最上方相同數量的卡牌。回收其中任意張，其餘以任意順序放回。)"
+    "text": "[炫示]1張卡牌。(你打出我的同時，可以從手牌揭示1張卡牌，或選擇另1張友方卡牌。)\n當你打出我，若你進行了炫示，進行等同於該卡牌符能費用的[預測]，然後抽2張卡牌。(查看你主牌堆最上方相同數量的卡牌。回收其中任意張，其餘以任意順序放回。)"
   },
   "ekko, ingenious": {
     "en": "Ekko, Ingenious",
@@ -6198,7 +6198,7 @@
     "en": "Clocktower Guardian",
     "name": "鐘塔守護者",
     "en_text": "When you play me or when I hold, [Predict 3].\n[Deathknell] Banish the top card of your Main Deck. You may play it, ignoring its Energy cost.",
-    "text": "當你打出我或我據守，[洞察 3]。\n[喪鐘]放逐你主牌堆最上方的1張卡牌。你可以無視其能量費用將其打出。"
+    "text": "當你打出我或我據守，[預測 3]。\n[喪鐘]放逐你主牌堆最上方的1張卡牌。你可以無視其能量費用將其打出。"
   },
   "orianna, mechanical marvel": {
     "en": "Orianna, Mechanical Marvel",
@@ -6338,7 +6338,7 @@
     "en": "Evelynn, Consuming",
     "name": "「噬魂蝕骨」伊芙琳",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play a card from face down, ready me and give me +1[Might] this turn.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當你從面朝下狀態打出1張卡牌，活化我並本回合給予我+1[M]。"
+    "text": "[潛伏](你可以將我當作[反應]，打到你擁有單位的戰場)\n當你從面朝下狀態打出1張卡牌，活化我並本回合給予我+1[M]。"
   },
   "jarvan iv, martial paragon": {
     "en": "Jarvan IV, Martial Paragon",
@@ -6512,7 +6512,7 @@
     "en": "Hunting Dog",
     "name": "狩獵犬",
     "en_text": "[Deathknell] Play a 1 [Might] Bird unit token with [Deflect] to your base. (When I die, get the efefct. Opponents must pay [Rune] to choose a [Deflect] unit with a spell or ability.)",
-    "text": "[喪鐘]在你的基地打出一名具有[法盾]的1[M]“鳥”單位衍生物。(當我陣亡，獲得此效果。對手必須支付[A]才能選擇[法盾]單位為法術或技能的目標。)"
+    "text": "[喪鐘]在你的基地打出1隻帶有[法盾]的1[M]“戰鷹”。(當我陣亡，獲得此效果。對手必須支付[A]才能選擇[法盾]單位為法術或技能的目標。)"
   },
   "meticulous restorationist": {
     "en": "Meticulous Restorationist",
@@ -6792,7 +6792,7 @@
     "en": "Rakelstake",
     "name": "拉克斯塔克",
     "en_text": "For each player, the first time they play a unit or gear here each turn, they [Predict]. (They look at the top card of their Main Deck. They may recycle it.)",
-    "text": "對每位玩家而言，其每回合第一次在此處打出單位或裝備時，進行[洞察]。(查看其主牌堆最上方1張卡牌。其可以將其回收。)"
+    "text": "對每位玩家而言，其每回合第一次在此處打出單位或裝備時，進行[預測]。(查看其主牌堆最上方1張卡牌。其可以將其回收。)"
   },
   "ruined monastery": {
     "en": "Ruined Monastery",
@@ -8242,411 +8242,411 @@
   },
   "jhin - murderous artist": {
     "en": "Jhin - Murderous Artist",
-    "name": "「致命藝術」燼",
+    "name": "「致命藝術家」燼",
     "en_text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)[Ganking] (I can move from battlefield to battlefield.)When I move, [Add] :rb_energy_1::rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)",
     "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[遊走](我能夠在戰場之間移動)\n當我移動，[增添][1][A](增添資源的技能無法成為反應目標)。"
   },
   "jhin - murderous artist (alternate art)": {
     "en": "Jhin - Murderous Artist (Alternate Art)",
-    "name": "「致命藝術」燼",
+    "name": "「致命藝術家」燼",
     "en_text": "[Deflect][Ganking]When I move, [Add] :rb_energy_1::rb_rune_rainbow:.",
-    "text": "[法盾]\n[遊走]\n當我移動，[增添][1][A]。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[遊走](我能夠在戰場之間移動)\n當我移動，[增添][1][A](增添資源的技能無法成為反應目標)。"
   },
   "katarina - reckless": {
     "en": "Katarina - Reckless",
-    "name": "「暗裡藏刀」卡特蓮娜",
+    "name": "「魯莽」卡特蓮娜",
     "en_text": "When you hide a card, ready me.When you play a card from face down, deal 2 to an enemy unit.",
     "text": "當你覆蓋1張卡牌，活化我。\n當你以牌面朝下打出1張卡牌，對1個敵方單位造成2點傷害。"
   },
   "rengar - unseen": {
     "en": "Rengar - Unseen",
-    "name": "「隱匿殺機」雷葛爾",
+    "name": "「無蹤」雷葛爾",
     "en_text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)[Assault 2] (+2 :rb_might: while I'm an attacker.)[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)[Ganking] (I can move from battlefield to battlefield.)",
     "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場)\n[強襲 2](我為進攻方時+2[M])\n[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[遊走](我能夠在戰場之間移動)"
   },
   "rengar - unseen (alternate art)": {
     "en": "Rengar - Unseen (Alternate Art)",
-    "name": "「隱匿殺機」雷葛爾",
+    "name": "「無蹤」雷葛爾",
     "en_text": "[Accelerate][Assault 2][Deflect][Ganking]",
-    "text": "[加速]\n[強襲 2]\n[法盾]\n[遊走]"
+    "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場)\n[強襲 2](我為進攻方時+2[M])\n[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[遊走](我能夠在戰場之間移動)"
   },
   "xerath - freed": {
     "en": "Xerath - Freed",
-    "name": "「無邊能量」齊勒斯",
+    "name": "「掙脫束縛」齊勒斯",
     "en_text": ":rb_rune_fury:, :rb_exhaust:: Deal 3 to a unit. Use this ability only while I'm at a battlefield.",
-    "text": "[Fury]，[E]：對1個單位造成3點傷害。只能在我位於戰場時使用此技能。"
+    "text": "[Fury]、[E]：對1個單位造成3點傷害。我在戰場上時才能使用此技能。"
   },
   "pyke - dockside butcher": {
     "en": "Pyke - Dockside Butcher",
-    "name": "「碼頭屠夫」派克",
+    "name": "「海港屠夫」派克",
     "en_text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)[Ganking] (I can move from battlefield to battlefield.)You may pay :rb_rune_fury: as an additional cost to play me.When you play me, if you paid the additional cost, ready me and give me +2 :rb_might: this turn.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[遊走](我能夠在戰場之間移動)\n你可以支付[Fury]作為額外費用來打出我。\n當你打出我，若你支付了額外費用，活化我並於本回合給予我+2[M]。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[遊走](我能夠在戰場之間移動)\n你可以支付[Fury]作為打出我的額外費用。\n當你打出我，如果你支付了額外費用，活化我並且本回合給予我+2[M]。"
   },
   "pyke - dockside butcher (alternate art)": {
     "en": "Pyke - Dockside Butcher (Alternate Art)",
-    "name": "「碼頭屠夫」派克",
+    "name": "「海港屠夫」派克",
     "en_text": "[Hidden][Ganking]You may pay :rb_rune_fury: as an additional cost to play me.When you play me, if you paid the additional cost, ready me and give me +2 :rb_might: this turn.",
-    "text": "[待命]\n[遊走]\n你可以支付[Fury]作為額外費用來打出我。\n當你打出我，若你支付了額外費用，活化我並於本回合給予我+2[M]。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[遊走](我能夠在戰場之間移動)\n你可以支付[Fury]作為打出我的額外費用。\n當你打出我，如果你支付了額外費用，活化我並且本回合給予我+2[M]。"
   },
   "red brambleback (alternate art)": {
     "en": "Red Brambleback (Alternate Art)",
     "name": "樹精長老",
     "en_text": "[Accelerate]Your conquer effects for conquering here trigger an additional time.When I conquer, [Buff] a friendly unit.",
-    "text": "[加速]\n你在此處征服戰場所觸發的征服效果額外觸發1次。\n當我征服一處戰場，強化1個友方單位。"
+    "text": "[加速](你可以支付[1][Fury]作為額外費用，讓我以活化狀態進場)\n你征服此處時的征服效果會額外觸發一次。\n當我征服一處戰場，[強化]1個友方單位(如果該單位尚無增益，則獲得+1[M])。"
   },
   "vi - hotheaded": {
     "en": "Vi - Hotheaded",
-    "name": "「火爆鐵拳」菲艾",
+    "name": "「火爆」菲艾",
     "en_text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.):rb_energy_2::rb_rune_fury:: Double my Might this turn.",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[2][Fury]：本回合使我的戰力加倍。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[2][Fury]：我本回合戰力加倍。"
   },
   "vi - hotheaded (alternate art)": {
     "en": "Vi - Hotheaded (Alternate Art)",
-    "name": "「火爆鐵拳」菲艾",
+    "name": "「火爆」菲艾",
     "en_text": "[Deflect]:rb_energy_2::rb_rune_fury:: Double my Might this turn.",
-    "text": "[法盾]\n[2][Fury]：本回合使我的戰力加倍。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[2][Fury]：我本回合戰力加倍。"
   },
   "ivern - nurturer": {
     "en": "Ivern - Nurturer",
-    "name": "「自然恩賜」埃爾文",
+    "name": "「綠林之父」埃爾文",
     "en_text": "When you play me or when I hold, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. Then if you revealed a Bird, Cat, Dog, or Poro, do this: [Buff] a friendly unit. (Give it a +1 :rb_might: buff if it doesn't have one.)",
-    "text": "當你打出我或我據守，查看你的主牌堆最上方3張卡牌。你可以揭示其中1張單位卡牌並抽取。回收其餘卡牌。接著，若你揭示的是鳥、貓、狗或普羅，執行此效果：[強化]1個友方單位(若其尚無增益，給予其+1[M]增益)。"
+    "text": "當你打出我或當我據守一處戰場，查看你的主牌堆最上方3張卡牌。你可以從其中揭示1個單位，並抽取該牌，回收其餘卡牌。如果你揭示的單位為鳥、貓、狗或普羅，則執行：[強化]1個友方單位(如果該單位尚無增益，則獲得+1[M])。"
   },
   "ivern - nurturer (alternate art)": {
     "en": "Ivern - Nurturer (Alternate Art)",
-    "name": "「自然恩賜」埃爾文",
+    "name": "「綠林之父」埃爾文",
     "en_text": "When you play me or when I hold, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. Then if you revealed a Bird, Cat, Dog, or Poro, do this: [Buff] a friendly unit.",
-    "text": "當你打出我或我據守，查看你的主牌堆最上方3張卡牌。你可以揭示其中1張單位卡牌並抽取。回收其餘卡牌。接著，若你揭示的是鳥、貓、狗或普羅，執行此效果：[強化]1個友方單位。"
+    "text": "當你打出我或當我據守一處戰場，查看你的主牌堆最上方3張卡牌。你可以從其中揭示1個單位，並抽取該牌，回收其餘卡牌。如果你揭示的單位為鳥、貓、狗或普羅，則執行：[強化]1個友方單位(如果該單位尚無增益，則獲得+1[M])。"
   },
   "nami - headstrong": {
     "en": "Nami - Headstrong",
-    "name": "「移海之志」娜米",
+    "name": "「任性海女」娜米",
     "en_text": "You may pay :rb_rune_calm: as an additional cost to play me.When you play me, if you paid the additional cost, [Stun] an enemy unit. (It doesn't deal combat damage this turn.)When I hold, the next time you play a unit this turn, ready it and [Buff] it.",
-    "text": "你可以支付[Calm]作為打出我的額外費用。\n當你打出我，若你支付了額外費用，[暈眩]1個敵方單位。(該單位本回合不造成戰鬥傷害)\n當我據守，本回合你下一次打出單位時，活化該單位並[強化]它。"
+    "text": "你可以支付[Calm]作為打出我的額外費用。\n當你打出我，如果你支付了額外費用，[暈眩]1個敵方單位(該單位本回合不造成戰鬥傷害)。\n當我據守一處戰場，你下次在本回合打出單位時，活化並[強化]該單位。"
   },
   "vex - mocking": {
     "en": "Vex - Mocking",
-    "name": "「玩世不恭」薇可絲",
+    "name": "「嘲諷」薇可絲",
     "en_text": "[Shield] (+1 :rb_might: while I'm a defender.)[Tank] (I must be assigned combat damage first.)When you [Stun] an enemy unit at a battlefield, you may move me to that battlefield.",
-    "text": "[堅守](我為防守方時+1[M])\n[坦克](戰鬥傷害必須優先分配給我)\n當你在戰場上[暈眩]1個敵方單位，你可以將我移動到該戰場。"
+    "text": "[堅守](我為防守方時+1[M])\n[坦克](戰鬥傷害必須優先分配給我)\n當你[暈眩]一處戰場上的1個敵方單位，你可以移動我至該戰場。"
   },
   "vex - mocking (alternate art)": {
     "en": "Vex - Mocking (Alternate Art)",
-    "name": "「玩世不恭」薇可絲",
+    "name": "「嘲諷」薇可絲",
     "en_text": "[Shield][Tank]When you [Stun] an enemy unit at a battlefield, you may move me to that battlefield.",
-    "text": "[堅守]\n[坦克]\n當你在戰場上[暈眩]1個敵方單位，你可以將我移動到該戰場。"
+    "text": "[堅守](我為防守方時+1[M])\n[坦克](戰鬥傷害必須優先分配給我)\n當你[暈眩]一處戰場上的1個敵方單位，你可以移動我至該戰場。"
   },
   "yuumi - magical cat": {
     "en": "Yuumi - Magical Cat",
     "name": "「魔法靈貓」悠咪",
     "en_text": "When I attack or defend, give one of your other units here +3 :rb_might: and [Tank] this turn. (It must be assigned combat damage first.)",
-    "text": "當我進攻或防守，本回合給予此處你的1個其他單位+3[M]和[坦克](戰鬥傷害必須優先分配給它)。"
+    "text": "當我進攻或防守，本回合給予你在此處的另一個單位+3[M]和[坦克](戰鬥傷害必須優先分配給該單位)。"
   },
   "lillia - protector of dreams": {
     "en": "Lillia - Protector of Dreams",
-    "name": "「夢境守護者」莉莉亞",
+    "name": "「夢境保護者」莉莉亞",
     "en_text": "When you play a token unit, give me +1 :rb_might: this turn.Your token units have [Tank]. (They must be assigned combat damage first.)",
-    "text": "當你打出1個衍生物單位，本回合給予我+1[M]。\n你的衍生物單位擁有[坦克](戰鬥傷害必須優先分配給它們)。"
+    "text": "當你打出1個衍生物單位，本回合給予我+1[M]。\n你的衍生物單位擁有[坦克](戰鬥傷害必須優先分配給這些單位)。"
   },
   "lillia - protector of dreams (alternate art)": {
     "en": "Lillia - Protector of Dreams (Alternate Art)",
-    "name": "「夢境守護者」莉莉亞",
+    "name": "「夢境保護者」莉莉亞",
     "en_text": "When you play a token unit, give me +1 :rb_might: this turn.Your token units have [Tank].",
-    "text": "當你打出1個衍生物單位，本回合給予我+1[M]。\n你的衍生物單位擁有[坦克]。"
+    "text": "當你打出1個衍生物單位，本回合給予我+1[M]。\n你的衍生物單位擁有[坦克](戰鬥傷害必須優先分配給這些單位)。"
   },
   "master yi - unstoppable": {
     "en": "Master Yi - Unstoppable",
-    "name": "「人劍合一」易大師",
+    "name": "「萬人敵」易大師",
     "en_text": "[Level 3][&gt;] I cost :rb_energy_2::rb_rune_calm: less. (While you have 3+ XP, get the effect.)[Level 6][&gt;] I cost :rb_energy_4::rb_rune_calm::rb_rune_calm: less instead.[Level 11][&gt;] I cost :rb_energy_6::rb_rune_calm::rb_rune_calm::rb_rune_calm: less instead.[Level 16][&gt;] I can't be chosen by enemy spells and abilities.",
-    "text": "[等級 3][>] 我的費用減[2][Calm](當你擁有3點以上經驗，獲得此效果)。\n[等級 6][>] 改為我的費用減[4][Calm][Calm]。\n[等級 11][>] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16][>] 我無法被敵方法術和技能選擇。"
+    "text": "[等級 3][>] 我的費用減[2][Calm](你擁有的經驗值為3+時，獲得此效果)。\n[等級 6][>] 我的費用改為減[4][Calm][Calm]。\n[等級 11][>] 我的費用改為減[6][Calm][Calm][Calm]。\n[等級 16][>] 敵方法術和技能無法選中我。"
   },
   "master yi - unstoppable (alternate art)": {
     "en": "Master Yi - Unstoppable (Alternate Art)",
-    "name": "「人劍合一」易大師",
+    "name": "「萬人敵」易大師",
     "en_text": "[Level 3][&gt;] I cost :rb_energy_2::rb_rune_calm: less.[Level 6][&gt;] I cost :rb_energy_4::rb_rune_calm::rb_rune_calm: less instead.[Level 11][&gt;] I cost :rb_energy_6::rb_rune_calm::rb_rune_calm::rb_rune_calm: less instead.[Level 16][&gt;] I can't be chosen by enemy spells and abilities.",
-    "text": "[等級 3][>] 我的費用減[2][Calm]。\n[等級 6][>] 改為我的費用減[4][Calm][Calm]。\n[等級 11][>] 改為我的費用減[6][Calm][Calm][Calm]。\n[等級 16][>] 我無法被敵方法術和技能選擇。"
+    "text": "[等級 3][>] 我的費用減[2][Calm](你擁有的經驗值為3+時，獲得此效果)。\n[等級 6][>] 我的費用改為減[4][Calm][Calm]。\n[等級 11][>] 我的費用改為減[6][Calm][Calm][Calm]。\n[等級 16][>] 敵方法術和技能無法選中我。"
   },
   "vilemaw (alternate art)": {
     "en": "Vilemaw (Alternate Art)",
     "name": "威洛魔",
     "en_text": "[Ambush]Enemy units here with less Might than me don't deal combat damage.When I hold, draw 1.",
-    "text": "[伏擊]\n此處戰力低於我的敵方單位不造成戰鬥傷害。\n當我據守，抽1張卡牌。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n此處戰力低於我的敵方單位，不會造成戰鬥傷害。\n當我據守一處戰場，抽1張卡牌。"
   },
   "diana - lunari": {
     "en": "Diana - Lunari",
-    "name": "「皎月化身」黛安娜",
+    "name": "「月環教」黛安娜",
     "en_text": "When a showdown begins here, you may pay :rb_energy_1:. If you do, [Predict], then reveal the top card of your Main Deck. If it's a spell, draw it. (To Predict, look at the top card of your Main Deck. You may recycle it.)",
-    "text": "當此處的法術對決開始，你可以支付[1]。若你這麼做，[洞察]，然後揭示你的主牌堆最上方的卡牌。若其為法術，抽取之。(進行[洞察]：查看你的主牌堆最上方1張卡牌，你可以將其回收。)"
+    "text": "當此處開始法術對決時，你可以支付[1]。如果你這麼做，[預測]，然後揭示你主牌堆最上方的卡牌。如果該牌是法術，抽取該牌(執行預測：查看你的主牌堆最上方的卡牌。你可以回收該牌)。"
   },
   "diana - lunari (alternate art)": {
     "en": "Diana - Lunari (Alternate Art)",
-    "name": "「皎月化身」黛安娜",
+    "name": "「月環教」黛安娜",
     "en_text": "When a showdown begins here, you may pay :rb_energy_1:. If you do, [Predict], then reveal the top card of your Main Deck. If it's a spell, draw it.",
-    "text": "當此處的法術對決開始，你可以支付[1]。若你這麼做，[洞察]，然後揭示你的主牌堆最上方的卡牌。若其為法術，抽取之。"
+    "text": "當此處開始法術對決時，你可以支付[1]。如果你這麼做，[預測]，然後揭示你主牌堆最上方的卡牌。如果該牌是法術，抽取該牌(執行預測：查看你的主牌堆最上方的卡牌。你可以回收該牌)。"
   },
   "hwei - brooding painter": {
     "en": "Hwei - Brooding Painter",
-    "name": "「焚心繪華」赫威",
+    "name": "「陰鬱畫家」赫威",
     "en_text": "When I move, draw 1, then discard 1. Then, do the following based on the discarded card's type:Spell — Draw 1.Gear — Ready up to 2 runes.Unit — Give me +3 :rb_might: this turn.",
-    "text": "當我移動，抽1張卡牌，然後棄置1張卡牌。接著依據所棄置卡牌的類型執行下列效果：\n* 法術－抽1張卡牌。\n* 裝備－活化最多2枚符文。\n* 單位－本回合給予我+3[M]。"
+    "text": "當我移動，抽1張卡牌，棄置1張卡牌，然後依據所棄置的卡牌類型執行下列其中一項：\n• 法術－抽1張卡牌。\n• 裝備－活化最多2枚符文。\n• 單位－本回合給予我+3[M]。"
   },
   "lillia - fae fawn": {
     "en": "Lillia - Fae Fawn",
-    "name": "「仙靈小鹿」莉莉亞",
+    "name": "「鹿精靈」莉莉亞",
     "en_text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)When I move from a location, play a 3 :rb_might: Sprite unit token with [Temporary] there. (Kill it at the start of its controller's Beginning Phase, before scoring.)",
-    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的起始階段，計分之前將其摧毀)。"
+    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從一處位置移動時，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "lillia - fae fawn (alternate art)": {
     "en": "Lillia - Fae Fawn (Alternate Art)",
-    "name": "「仙靈小鹿」莉莉亞",
+    "name": "「鹿精靈」莉莉亞",
     "en_text": "[Accelerate]When I move from a location, play a 3 :rb_might: Sprite unit token with [Temporary] there.",
-    "text": "[加速]\n當我從1個地點移動，在該處打出一位帶有[瞬息]的3[M]“精靈”。"
+    "text": "[加速](你可以支付[1][Mind]作為額外費用，讓我以活化狀態進場)\n當我從一處位置移動時，在該處打出一位帶有[瞬息]的3[M]“精靈”(在其控制者的下個起始階段，計分之前將其摧毀)。"
   },
   "zilean - time mage": {
     "en": "Zilean - Time Mage",
     "name": "「時間魔法師」極靈",
     "en_text": "Once each turn, if you would play a token unit while I'm at a battlefield, you may play that token and an additional copy of it instead.",
-    "text": "每回合一次，若你將要在我位於戰場時打出1個衍生物單位，你可以改為打出該衍生物及其額外1個複製品。"
+    "text": "每回合一次，我在戰場上時，如果你將打出1個衍生物，你可以改為打出該衍生物和額外1個複製體。"
   },
   "blue sentinel (alternate art)": {
     "en": "Blue Sentinel (Alternate Art)",
     "name": "遠古魔像",
     "en_text": "[Shield 2]Your hold effects for holding here trigger an additional time.When I hold, [Add] :rb_rune_rainbow: at the start of your next Main Phase.",
-    "text": "[堅守 2]\n你在此處據守所觸發的據守效果額外觸發一次。\n當我據守，在你下個主要階段開始時[增添][A]。"
+    "text": "[堅守 2](我為防守方時+2[M])\n你據守此處的據守效果會額外觸發一次。\n當我據守一處戰場，你的下一個主要階段開始時[增添][A](增添資源的技能無法成為反應目標)。"
   },
   "jhin - meticulous killer": {
     "en": "Jhin - Meticulous Killer",
-    "name": "「匠心索命」燼",
+    "name": "「細膩殺手」燼",
     "en_text": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)If you've spent :rb_energy_4: or more to play a spell this turn, you may play me for :rb_rune_mind:.",
-    "text": "[預視](當你打出我，查看你的主牌堆最上方的卡牌，你可以將其回收)\n若你在本回合為打出法術而支付了[4]以上，你可以支付[Mind]打出我。"
+    "text": "[預視](當你打出我，查看你的主牌堆最上方的卡牌。你可以回收該牌)\n如果你在本回合曾打出1個消耗為[4]以上的法術，你可以支付[Mind]打出我。"
   },
   "jhin - meticulous killer (alternate art)": {
     "en": "Jhin - Meticulous Killer (Alternate Art)",
-    "name": "「匠心索命」燼",
+    "name": "「細膩殺手」燼",
     "en_text": "[Vision]If you've spent :rb_energy_4: or more to play a spell this turn, you may play me for :rb_rune_mind:.",
-    "text": "[預視]\n若你在本回合為打出法術而支付了[4]以上，你可以支付[Mind]打出我。"
+    "text": "[預視](當你打出我，查看你的主牌堆最上方的卡牌。你可以回收該牌)\n如果你在本回合曾打出1個消耗為[4]以上的法術，你可以支付[Mind]打出我。"
   },
   "leblanc - everywhere at once": {
     "en": "LeBlanc - Everywhere At Once",
-    "name": "「永珍歸宗」勒布朗",
+    "name": "「無處不在」勒布朗",
     "en_text": "[Backline] (I must be assigned combat damage last.)Your [Temporary] effects at my battlefield don't trigger.",
-    "text": "[後排](戰鬥傷害必須最後分配給我)\n我所在戰場上你的[瞬息]效果不會觸發。"
+    "text": "[後排](戰鬥傷害必須最後分配給我)\n在我所在的戰場上，你的[瞬息]效果不會觸發。"
   },
   "leblanc - everywhere at once (alternate art)": {
     "en": "LeBlanc - Everywhere At Once (Alternate Art)",
-    "name": "「永珍歸宗」勒布朗",
+    "name": "「無處不在」勒布朗",
     "en_text": "[Backline]Your [Temporary] effects at my battlefield don't trigger.",
-    "text": "[後排]\n我所在戰場上你的[瞬息]效果不會觸發。"
+    "text": "[後排](戰鬥傷害必須最後分配給我)\n在我所在的戰場上，你的[瞬息]效果不會觸發。"
   },
   "dragonsoul sage": {
     "en": "Dragonsoul Sage",
     "name": "龍魂賢者",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to.)",
-    "text": "[反應][>][E]：[增添][1]。(增添資源的技能無法成為反應目標)"
+    "text": "[反應][>] [E]：[增添][1](增添資源的技能無法成為反應目標)。"
   },
   "master yi - tempered": {
     "en": "Master Yi - Tempered",
-    "name": "「臻入化境」易大師",
+    "name": "「千錘百鍊」易大師",
     "en_text": "[Hunt 2] (When I conquer or hold, gain 2 XP.)[Level 6][&gt;] I have [Deflect] and [Ganking]. (While you have 6+ XP, opponents must pay :rb_rune_rainbow: to choose me with a spell or ability and I can move from battlefield to battlefield.)",
-    "text": "[狩獵 2](當我征服或據守，獲得2點經驗)\n[等級 6][>] 我獲得[法盾]和[遊走](當你擁有6點以上經驗，獲得此效果。對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
+    "text": "[狩獵 2](當我征服或據守一處戰場，獲得2點經驗值)\n[等級 6][>] 我獲得[法盾]和[遊走](你擁有的經驗值為6+時，對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
   },
   "master yi - tempered (alternate art)": {
     "en": "Master Yi - Tempered (Alternate Art)",
-    "name": "「臻入化境」易大師",
+    "name": "「千錘百鍊」易大師",
     "en_text": "[Hunt 2][Level 6][&gt;] I have [Deflect] and [Ganking].",
-    "text": "[狩獵 2]\n[等級 6][>] 我獲得[法盾]和[遊走]。"
+    "text": "[狩獵 2](當我征服或據守一處戰場，獲得2點經驗值)\n[等級 6][>] 我獲得[法盾]和[遊走](你擁有的經驗值為6+時，對手必須支付[A]才能選擇我為法術或技能的目標，且我能夠在戰場之間移動)。"
   },
   "nidalee - cat form": {
     "en": "Nidalee - Cat Form",
-    "name": "「靈貓形態」奈德麗",
+    "name": "「貓科形態」奈德麗",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)When I win a combat, draw 1. (I win if I remain after combat.)",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當我贏得戰鬥，抽1張卡牌。(戰鬥結束後我仍留在場上即視為贏得戰鬥)"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我贏得1場戰鬥，抽1張卡牌(如果我在戰鬥結束後存活，我獲得勝利)。"
   },
   "nilah - joyful ascetic": {
     "en": "Nilah - Joyful Ascetic",
-    "name": "「歡歌破浪」淣菈",
+    "name": "「常樂苦行僧」淣菈",
     "en_text": "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)[Ganking] (I can move from battlefield to battlefield.)When I move, gain 1 XP.",
-    "text": "[加速](你可以支付[1][Body]作為額外費用，讓我以活化狀態進場)\n[遊走](我能夠在戰場之間移動)\n當我移動，獲得1點經驗。"
+    "text": "[加速](你可以支付[1][Body]作為額外費用，讓我以活化狀態進場)\n[遊走](我能夠在戰場之間移動)\n當我移動，獲得1點經驗值。"
   },
   "poppy - paragon": {
     "en": "Poppy - Paragon",
-    "name": "「剛毅典範」波比",
+    "name": "「勇者」波比",
     "en_text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)When you play me, if an opponent's score is within 3 points of the Victory Score, ready me and gain 3 XP.",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當你打出我，若某位對手的分數距離勝利分數在3分以內，活化我並獲得3點經驗。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當你打出我，如果一位對手的分數與勝利分數只差不到3點，活化我並獲得3點經驗值。"
   },
   "poppy - paragon (alternate art)": {
     "en": "Poppy - Paragon (Alternate Art)",
-    "name": "「剛毅典範」波比",
+    "name": "「勇者」波比",
     "en_text": "[Deflect]When you play me, if an opponent's score is within 3 points of the Victory Score, ready me and gain 3 XP.",
-    "text": "[法盾]\n當你打出我，若某位對手的分數距離勝利分數在3分以內，活化我並獲得3點經驗。"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當你打出我，如果一位對手的分數與勝利分數只差不到3點，活化我並獲得3點經驗值。"
   },
   "elder dragon (alternate art)": {
     "en": "Elder Dragon (Alternate Art)",
     "name": "遠古巨龍",
     "en_text": "Any amount of your damage is enough to kill enemy units.When you play me, choose up to one enemy unit at each location. Deal 1 to them.",
-    "text": "你造成的任何數量傷害都足以擊殺敵方單位。\n當你打出我，在每個地點選擇最多1個敵方單位。對它們各造成1點傷害。"
+    "text": "你造成的任何傷害量都能擊殺敵方單位。\n當你打出我，每個位置選擇最多1個敵方單位，並對其造成1點傷害。"
   },
   "kha'zix - evolving hunter": {
     "en": "Kha'Zix - Evolving Hunter",
-    "name": "「進化獵手」卡力斯",
+    "name": "「進化獵人」卡力斯",
     "en_text": "[Hunt] (When I conquer or hold, gain 1 XP.)When I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
-    "text": "[狩獵](當我征服或據守，獲得1點經驗)\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n當我進攻，你可以消耗3點經驗值，對此處的1個敵方單位造成傷害，數值等同於我的戰力。"
   },
   "kha'zix - evolving hunter (alternate art)": {
     "en": "Kha'Zix - Evolving Hunter (Alternate Art)",
-    "name": "「進化獵手」卡力斯",
+    "name": "「進化獵人」卡力斯",
     "en_text": "[Hunt]When I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.",
-    "text": "[狩獵]\n當我進攻，你可以消耗3點經驗，對此處1個敵方單位造成等同於我戰力的傷害。"
+    "text": "[狩獵](當我征服或據守一處戰場，獲得1點經驗值)\n當我進攻，你可以消耗3點經驗值，對此處的1個敵方單位造成傷害，數值等同於我的戰力。"
   },
   "rengar - trophy hunter": {
     "en": "Rengar - Trophy Hunter",
-    "name": "「異獸獵手」雷葛爾",
+    "name": "「野獸獵人」雷葛爾",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)I can be played to a battlefield where there are enemy units (even if you don't have units there).",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n我可以被打到有敵方單位的戰場(即使你在那裡沒有單位)。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n我可以[潛伏]至有敵方單位的戰場，即使該戰場沒有我方單位。"
   },
   "rengar - trophy hunter (alternate art)": {
     "en": "Rengar - Trophy Hunter (Alternate Art)",
-    "name": "「異獸獵手」雷葛爾",
+    "name": "「野獸獵人」雷葛爾",
     "en_text": "[Ambush]I can be played to a battlefield where there are enemy units.",
-    "text": "[伏擊]\n我可以被打到有敵方單位的戰場。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n我可以[潛伏]至有敵方單位的戰場，即使該戰場沒有我方單位。"
   },
   "evelynn - entrancing": {
     "en": "Evelynn - Entrancing",
-    "name": "「攝人心魄」伊芙琳",
+    "name": "「誘人魅力」伊芙琳",
     "en_text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)[Backline] (I must be assigned combat damage last.)When you play me from face down on your turn, you may move an enemy unit at a different location to my battlefield.",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n當你在你的回合從面朝下狀態打出我，你可以將位於不同地點的1個敵方單位移動到我所在的戰場。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n當你在自己的回合以牌面朝下打出我，你可以移動1個位於不同位置的敵方單位到我所在的戰場。"
   },
   "kha'zix - mutating horror": {
     "en": "Kha'Zix - Mutating Horror",
-    "name": "「恐怖畸變」卡力斯",
+    "name": "「突變怪物」卡力斯",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)When I attack or defend, if an enemy unit is alone here, give me +2 :rb_might: this turn and gain 2 XP.",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當我進攻或防守，若此處僅有1個敵方單位，本回合給予我+2[M]並獲得2點經驗。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我進攻或防守，如果此處只有1個敵方單位，本回合給予我+2[M]並獲得2點經驗值。"
   },
   "kha'zix - mutating horror (alternate art)": {
     "en": "Kha'Zix - Mutating Horror (Alternate Art)",
-    "name": "「恐怖畸變」卡力斯",
+    "name": "「突變怪物」卡力斯",
     "en_text": "[Ambush]When I attack or defend, if an enemy unit is alone here, give me +2 :rb_might: this turn and gain 2 XP.",
-    "text": "[伏擊]\n當我進攻或防守，若此處僅有1個敵方單位，本回合給予我+2[M]並獲得2點經驗。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我進攻或防守，如果此處只有1個敵方單位，本回合給予我+2[M]並獲得2點經驗值。"
   },
   "pyke - returned": {
     "en": "Pyke - Returned",
-    "name": "「深淵再臨」派克",
+    "name": "「返魂怨靈」派克",
     "en_text": "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)[Backline] (I must be assigned combat damage last.)Once each turn, when an enemy unit dies while I'm at a battlefield, play a Gold gear token exhausted. (It has &quot;[Reaction][&gt;] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.&quot;)",
-    "text": "[待命](支付[A]覆蓋此牌，之後可以支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n每回合一次，當我位於戰場時1個敵方單位陣亡，打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應][>]摧毀此牌，[E]：[增添][A]”。)"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n每回合一次，當我在戰場上有敵方單位陣亡時，打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "pyke - returned (alternate art)": {
     "en": "Pyke - Returned (Alternate Art)",
-    "name": "「深淵再臨」派克",
+    "name": "「返魂怨靈」派克",
     "en_text": "[Hidden][Backline]Once each turn, when an enemy unit dies while I'm at a battlefield, play a Gold gear token exhausted.",
-    "text": "[待命]\n[後排]\n每回合一次，當我位於戰場時1個敵方單位陣亡，打出1個休眠狀態的“黃金”裝備衍生物。"
+    "text": "[待命](支付[A]覆蓋此牌，之後可支付[0]使其重新成為反應牌)\n[後排](戰鬥傷害必須最後分配給我)\n每回合一次，當我在戰場上有敵方單位陣亡時，打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "syndra - transcendent": {
     "en": "Syndra - Transcendent",
     "name": "「卓越」星朵拉",
     "en_text": "While I'm in a showdown, your spells have [Repeat] :rb_energy_2::rb_rune_chaos:. (You may pay the additional cost to repeat the spell's effect.)",
-    "text": "當我處於法術對決中，你的法術具有[重施][2][Chaos]。(你可以支付額外費用，重複該法術的效果。)"
+    "text": "我進行法術對決時，你的法術擁有[重施][2][Chaos](你可以支付額外費用，重複該法術的效果)。"
   },
   "baron nashor (alternate art)": {
     "en": "Baron Nashor (Alternate Art)",
     "name": "巴龍",
     "en_text": "As you play me, add the Baron Pit battlefield token to the board if it's not there already. If you do, I enter there.I can't be chosen by enemy spells and abilities.Other friendly units have +2 :rb_might:.",
-    "text": "你打出我的同時，若“巴龍巢穴”戰場衍生物尚未在場上，將其加入場上。若你這麼做，我進場至該處。\n我無法被敵方法術和技能選擇。\n其他友方單位獲得+2[M]。"
+    "text": "你打出我的同時，如果場上尚未有“巴龍巢穴”戰場衍生物，將其增添至盤面。如果你這麼做，我進入該處(它擁有「單位可以從任何地方移動至此處」)。\n敵方法術和技能無法選中我。\n其他友方單位擁有+2[M]。"
   },
   "diana - no longer human": {
     "en": "Diana - No Longer Human",
-    "name": "「超脫凡界」黛安娜",
+    "name": "「不再為人」黛安娜",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)When you play a spell, give me +2 :rb_might: this turn.",
-    "text": "[伏擊]\n當你打出1個法術，本回合給予我+2[M]。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當你打出1個法術，本回合給予我+2[M]。"
   },
   "diana - no longer human (alternate art)": {
     "en": "Diana - No Longer Human (Alternate Art)",
-    "name": "「超脫凡界」黛安娜",
+    "name": "「不再為人」黛安娜",
     "en_text": "[Ambush]When you play a spell, give me +2 :rb_might: this turn.",
-    "text": "[伏擊]\n當你打出1個法術，本回合給予我+2[M]。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當你打出1個法術，本回合給予我+2[M]。"
   },
   "vex - apathetic": {
     "en": "Vex - Apathetic",
-    "name": "「冷眼旁觀」薇可絲",
+    "name": "「孤絕厭世」薇可絲",
     "en_text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)When an opponent plays a unit while I'm at a battlefield, [Stun] it. They can't move it this turn. (It doesn't deal combat damage this turn.)",
-    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當我位於戰場時，對手打出1個單位，[暈眩]該單位。其本回合無法移動它。\n(該單位本回合不造成戰鬥傷害)"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當我在戰場上有一位對手打出1個單位時，[暈眩]該單位。該對手本回合無法移動該單位。(該單位在本回合不會造成戰鬥傷害)。"
   },
   "vex - apathetic (alternate art)": {
     "en": "Vex - Apathetic (Alternate Art)",
-    "name": "「冷眼旁觀」薇可絲",
+    "name": "「孤絕厭世」薇可絲",
     "en_text": "[Deflect]When an opponent plays a unit while I'm at a battlefield, [Stun] it. They can't move it this turn.",
-    "text": "[法盾]\n當我位於戰場時，對手打出1個單位，[暈眩]該單位。其本回合無法移動它。\n"
+    "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n當我在戰場上有一位對手打出1個單位時，[暈眩]該單位。該對手本回合無法移動該單位。(該單位在本回合不會造成戰鬥傷害)。"
   },
   "ashe - focused": {
     "en": "Ashe - Focused",
-    "name": "「凜如寒芒」艾希",
+    "name": "「全神貫注」艾希",
     "en_text": "When you play me, choose an opponent. They reveal their hand. Choose a card revealed this way and banish it. When they hold, return it to their hand (even if I'm no longer on the board).",
-    "text": "當你打出我，選擇一位對手。其揭示其手牌。選擇以此法揭示的1張卡牌並將其放逐。當其據守，將該卡牌返回其手牌(即使我已不在場上)。"
+    "text": "當你打出我，選擇一位對手。使其揭示手牌。選擇放逐1張揭示的卡牌。當該對手據守時，將該牌返回其手牌(即使我已不在盤面上)。"
   },
   "galio - indefatigable": {
     "en": "Galio - Indefatigable",
-    "name": "「不屈衛士」加里歐",
+    "name": "「不屈不撓」加里歐",
     "en_text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)[Tank] (I must be assigned combat damage first.)I don't deal combat damage.",
     "text": "[法盾](對手必須支付[A]才能選擇我為法術或技能的目標)\n[坦克](戰鬥傷害必須優先分配給我)\n我不造成戰鬥傷害。"
   },
   "leblanc - fragmented": {
     "en": "LeBlanc - Fragmented",
-    "name": "「殘影之殤」勒布朗",
+    "name": "「碎裂」勒布朗",
     "en_text": "[Assault] (+1 :rb_might: while I'm an attacker.)[Deathknell][&gt;] Draw 1. If it's your Beginning Phase, draw 2 instead. (When I die, get the effect.)",
-    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘][>]抽1張卡牌。若現在是你的起始階段，改為抽2張卡牌。(當我陣亡，獲得此效果)"
+    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘][>] 抽1張卡牌。如果現在是你的起始階段，改為抽2張卡牌(當我陣亡，獲得此效果)。"
   },
   "leblanc - fragmented (alternate art)": {
     "en": "LeBlanc - Fragmented (Alternate Art)",
-    "name": "「殘影之殤」勒布朗",
+    "name": "「碎裂」勒布朗",
     "en_text": "[Assault][Deathknell][&gt;] Draw 1. If it's your Beginning Phase, draw 2 instead.",
-    "text": "[強襲]\n[喪鐘][>]抽1張卡牌。若現在是你的起始階段，改為抽2張卡牌。"
+    "text": "[強襲](我為進攻方時+1[M])\n[喪鐘][>] 抽1張卡牌。如果現在是你的起始階段，改為抽2張卡牌(當我陣亡，獲得此效果)。"
   },
   "vi - peacekeeper": {
     "en": "Vi - Peacekeeper",
-    "name": "「和平衛士」菲艾",
+    "name": "「治安官」菲艾",
     "en_text": "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)When I attack, [Stun] an enemy unit here. (It doesn't deal combat damage this turn.)",
-    "text": "[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n當我進攻，[暈眩]此處1個敵方單位。(該單位本回合不造成戰鬥傷害)"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我進攻，[暈眩]此處的1個敵方單位(該單位本回合不造成戰鬥傷害)。"
   },
   "vi - peacekeeper (alternate art)": {
     "en": "Vi - Peacekeeper (Alternate Art)",
-    "name": "「和平衛士」菲艾",
+    "name": "「治安官」菲艾",
     "en_text": "[Ambush]When I attack, [Stun] an enemy unit here.",
-    "text": "[伏擊]\n當我進攻，[暈眩]此處1個敵方單位。"
+    "text": "[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n當我進攻，[暈眩]此處的1個敵方單位(該單位本回合不造成戰鬥傷害)。"
   },
   "ivern - friend to all": {
     "en": "Ivern - Friend to All",
     "name": "「萬物之友」埃爾文",
     "en_text": "As you play me, choose Bird, Cat, Dog, or Poro. I gain that tag.When I conquer or hold, score 1 point if your units have all of the following tags among them — Bird, Cat, Dog, and Poro.",
-    "text": "你打出我的同時，選擇鳥、貓、狗或普羅。\n我獲得該標籤。\n當我征服或據守，若你的單位合計擁有下列所有標籤——鳥、貓、狗與普羅，得1分。"
+    "text": "你打出我的同時，選擇鳥、貓、狗或普羅。我獲得該標籤。\n當我征服或據守一處戰場，如果你的單位同時擁有鳥、貓、狗與普羅這四種標籤，獲得1分。"
   },
   "ivern - friend to all (alternate art)": {
     "en": "Ivern - Friend to All (Alternate Art)",
     "name": "「萬物之友」埃爾文",
     "en_text": "As you play me, choose Bird, Cat, Dog, or Poro. I gain that tag.When I conquer or hold, score 1 point if your units have all of the following tags among them — Bird, Cat, Dog, and Poro.",
-    "text": "你打出我的同時，選擇鳥、貓、狗或普羅。\n我獲得該標籤。\n當我征服或據守，若你的單位合計擁有下列所有標籤——鳥、貓、狗與普羅，得1分。"
+    "text": "你打出我的同時，選擇鳥、貓、狗或普羅。我獲得該標籤。\n當我征服或據守一處戰場，如果你的單位同時擁有鳥、貓、狗與普羅這四種標籤，獲得1分。"
   },
   "poppy - defender of the meek": {
     "en": "Poppy - Defender of the Meek",
-    "name": "「扶弱使者」波比",
+    "name": "「濟弱扶傾」波比",
     "en_text": "You may spend 3 XP as an additional cost to play me. If you do, I cost :rb_energy_3: less.[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)[Tank] (I must be assigned combat damage first.)",
-    "text": "打出我時，你可以消耗3點經驗作為額外費用。若你這麼做，我的費用減[3]。\n[伏擊](你可以將我當作[反應]，打到你擁有單位的戰場)\n[坦克](戰鬥傷害必須優先分配給我)"
+    "text": "你可以支付3點經驗值，作為打出我的額外費用。如果你這麼做，我的費用減[3]。\n[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n[坦克](戰鬥傷害必須優先分配給我)"
   },
   "poppy - defender of the meek (alternate art)": {
     "en": "Poppy - Defender of the Meek (Alternate Art)",
-    "name": "「扶弱使者」波比",
+    "name": "「濟弱扶傾」波比",
     "en_text": "You may spend 3 XP as an additional cost to play me. If you do, I cost :rb_energy_3: less.[Ambush][Tank]",
-    "text": "打出我時，你可以消耗3點經驗作為額外費用。若你這麼做，我的費用減[3]。\n[伏擊]\n[坦克]"
+    "text": "你可以支付3點經驗值，作為打出我的額外費用。如果你這麼做，我的費用減[3]。\n[潛伏](你可以將我當作[反應]打到你有單位的戰場)\n[坦克](戰鬥傷害必須優先分配給我)"
   },
   "rift herald (alternate art)": {
     "en": "Rift Herald (Alternate Art)",
     "name": "預示者",
     "en_text": "When I move to a battlefield, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest.[Deathknell][&gt;] Play a unit from your hand to your base, ignoring its Energy cost.",
-    "text": "當我移動到一處戰場，查看你的主牌堆最上方3張卡牌。你可以揭示其中1張單位卡牌並抽取。回收其餘卡牌。\n[喪鐘][>]無視能量費用，將你手牌中的1個單位打到你的基地。"
+    "text": "當我移動到一處戰場，查看你的主牌堆最上方3張卡牌。你可以從其中揭示1個單位，並抽取該牌，回收其餘卡牌。\n[喪鐘][>] 從你的手牌打出1個單位到你的基地，無視其能量費用(當我陣亡，獲得此效果。你仍須支付其符能費用)。"
   },
   "jhin - virtuoso": {
     "en": "Jhin - Virtuoso",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
+    "text": "當你打出1個消耗為[4]以上的法術，你可以將其放逐。接著，如果有4個法術與我一同被放逐，將它們放到各自的棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "rengar - pridestalker": {
     "en": "Rengar - Pridestalker",
@@ -8658,61 +8658,61 @@
     "en": "Pyke - Bloodharbor Ripper",
     "name": "「血港開膛手」派克",
     "en_text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted. (It has &quot;[Reaction][&gt;] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.&quot;)",
-    "text": "[1]，[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物。(其擁有“[反應][>]摧毀此牌，[E]：[增添][A]”。)"
+    "text": "[1]、[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "vi - piltover enforcer": {
     "en": "Vi - Piltover Enforcer",
     "name": "「鐵腕特警」菲艾",
     "en_text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
-    "text": "當你征服一處戰場，若你分配了3點以上的溢出傷害，你可以休眠我來活化1個單位。"
+    "text": "當你征服一處戰場，如果你分配了3點以上過量傷害，你可以休眠我來活化1個單位。"
   },
   "lillia - bashful bloom": {
     "en": "Lillia - Bashful Bloom",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]、[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”。每有1個帶有[瞬息]的友方單位，此技能的費用減[1]。"
   },
   "master yi - wuju master": {
     "en": "Master Yi - Wuju Master",
     "name": "「無極劍聖」易大師",
     "en_text": "[Level 6][&gt;] Your units have +1 :rb_might:. (While you have 6+ XP, get the effect.)[Level 11][&gt;] Your units enter ready.",
-    "text": "[等級 6][>] 你的單位獲得+1[M](當你擁有6點以上經驗，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
+    "text": "[等級 6][>] 你的單位擁有+1[M](你擁有的經驗值為6+時，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "vex - gloomist": {
     "en": "Vex - Gloomist",
     "name": "「愁霧影巫」薇可絲",
     "en_text": "When you or an ally hold, you may exhaust me to draw 1.",
-    "text": "當你或盟友據守，你可以休眠我來抽1張卡牌。"
+    "text": "當你或一位盟友據守一處戰場，你可以休眠我來抽1張卡牌。"
   },
   "ivern - green father": {
     "en": "Ivern - Green Father",
     "name": "「綠林之父」埃爾文",
     "en_text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token. (Bird, Cat, Dog, Poro, and Ivern units have +1 :rb_might: in Brush. It can be swapped back when scored.)",
-    "text": "當你征服或據守，你可以休眠我，將該戰場替換為“草叢”戰場衍生物。(鳥、貓、狗、普羅和埃爾文單位在草叢中獲得+1[M]。計分時可換回原戰場。)"
+    "text": "當你征服或據守一處戰場，你可以休眠我，以1個“草叢”戰場衍生物取代該戰場(鳥、貓、狗、普羅與埃爾文單位在草叢擁有+1[M]。得分後可以換回原戰場)。"
   },
   "diana - scorn of the moon": {
     "en": "Diana - Scorn of the Moon",
     "name": "「輕藐之月」黛安娜",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns. (Abilities that add resources can't be reacted to.)",
-    "text": "[反應][>][E]：[增添][1]。此能量僅能在法術對決期間花費。(增添資源的技能無法成為反應目標)"
+    "text": "[反應][>] [E]：[增添][1]。此能量僅能在法術對決期間消耗(增添資源的技能無法成為反應目標)。"
   },
   "leblanc - deceiver": {
     "en": "LeBlanc - Deceiver",
     "name": "「詐欺師」勒布朗",
     "en_text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出一名活化狀態的“鏡像分身”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守一處戰場，你可以棄置1張卡牌並讓我休眠，於該處打出1個活化狀態的“映像”。然後執行：此映像於該處變成另一個單位的複製體。給予其[瞬息]。"
   },
   "kha'zix - voidreaver": {
     "en": "Kha'Zix - Voidreaver",
     "name": "「虛空掠食者」卡力斯",
     "en_text": "When you win a combat, gain 1 XP.Spend 1 XP, :rb_exhaust:: [Buff] a unit.Spend 2 XP, :rb_exhaust:: Move an exhausted friendly unit from a battlefield to its base.",
-    "text": "當你贏得戰鬥，獲得1點經驗。\n消耗1點經驗，[E]：[強化]1個單位。\n消耗2點經驗，[E]：將一處戰場上休眠狀態的1個友方單位移至其基地。"
+    "text": "當你贏得1場戰鬥，獲得1點經驗值。\n消耗1點經驗值，[E]：[強化]1個單位。\n消耗2點經驗值，[E]：從一處戰場移動1個休眠狀態的友方單位到其基地。"
   },
   "poppy - keeper of the hammer": {
     "en": "Poppy - Keeper of the Hammer",
     "name": "「聖鎚守護者」波比",
     "en_text": "When you hold, gain 1 XP.Spend 3 XP, :rb_exhaust:: Draw 1.",
-    "text": "當你據守，獲得1點經驗。\n消耗3點經驗，[E]：抽1張卡牌。"
+    "text": "當你據守一處戰場，獲得1點經驗值。\n消耗3點經驗值，[E]：抽1張卡牌。"
   },
   "pouty poro (overnumbered)": {
     "en": "Pouty Poro (Overnumbered)",
@@ -8754,13 +8754,13 @@
     "en": "Jhin - Virtuoso (Signature)",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
+    "text": "當你打出1個消耗為[4]以上的法術，你可以將其放逐。接著，如果有4個法術與我一同被放逐，將它們放到各自的棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "jhin - virtuoso (overnumbered)": {
     "en": "Jhin - Virtuoso (Overnumbered)",
     "name": "「炫技大師」燼",
     "en_text": "When you play a spell, if you spent :rb_energy_4: or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.",
-    "text": "當你打出1個法術，若你支付了[4]以上，你可以將其放逐。接著，若有4個法術被我放逐，將它們各自放入棄牌堆，召喚4枚符文，並抽1張卡牌。"
+    "text": "當你打出1個消耗為[4]以上的法術，你可以將其放逐。接著，如果有4個法術與我一同被放逐，將它們放到各自的棄牌堆，召喚4枚符文，並抽1張卡牌。"
   },
   "rengar - pridestalker (signature)": {
     "en": "Rengar - Pridestalker (Signature)",
@@ -8778,121 +8778,121 @@
     "en": "Pyke - Bloodharbor Ripper (Signature)",
     "name": "「血港開膛手」派克",
     "en_text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted.",
-    "text": "[1]，[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物。"
+    "text": "[1]、[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "pyke - bloodharbor ripper (overnumbered)": {
     "en": "Pyke - Bloodharbor Ripper (Overnumbered)",
     "name": "「血港開膛手」派克",
     "en_text": ":rb_energy_1:, :rb_exhaust:: Return a friendly unit at a battlefield to its owner's hand. Play a Gold gear token exhausted.",
-    "text": "[1]，[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物。"
+    "text": "[1]、[E]：將一處戰場上的1個友方單位返回其擁有者手牌。打出1個休眠狀態的“黃金”裝備衍生物(它擁有「[反應][>] 摧毀此牌，[E]：[增添][A]」)。"
   },
   "vi - piltover enforcer (signature)": {
     "en": "Vi - Piltover Enforcer (Signature)",
     "name": "「鐵腕特警」菲艾",
     "en_text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
-    "text": "當你征服一處戰場，若你分配了3點以上的溢出傷害，你可以休眠我來活化1個單位。"
+    "text": "當你征服一處戰場，如果你分配了3點以上過量傷害，你可以休眠我來活化1個單位。"
   },
   "vi - piltover enforcer (overnumbered)": {
     "en": "Vi - Piltover Enforcer (Overnumbered)",
     "name": "「鐵腕特警」菲艾",
     "en_text": "When you conquer, if you assigned 3 or more excess damage, you may exhaust me to ready a unit.",
-    "text": "當你征服一處戰場，若你分配了3點以上的溢出傷害，你可以休眠我來活化1個單位。"
+    "text": "當你征服一處戰場，如果你分配了3點以上過量傷害，你可以休眠我來活化1個單位。"
   },
   "lillia - bashful bloom (signature)": {
     "en": "Lillia - Bashful Bloom (Signature)",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]、[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”。每有1個帶有[瞬息]的友方單位，此技能的費用減[1]。"
   },
   "lillia - bashful bloom (overnumbered)": {
     "en": "Lillia - Bashful Bloom (Overnumbered)",
     "name": "「羞赧綻華」莉莉亞",
     "en_text": ":rb_energy_4:, :rb_exhaust:: Play a ready 3 :rb_might: Sprite unit token with [Temporary]. This ability costs :rb_energy_1: less for each friendly unit with [Temporary].",
-    "text": "[4]，[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”單位衍生物。你每有1個具有[瞬息]的友方單位，此技能費用減[1]。"
+    "text": "[4]、[E]：打出一位活化狀態帶有[瞬息]的3[M]“精靈”。每有1個帶有[瞬息]的友方單位，此技能的費用減[1]。"
   },
   "master yi - wuju master (signature)": {
     "en": "Master Yi - Wuju Master (Signature)",
     "name": "「無極劍聖」易大師",
     "en_text": "[Level 6][&gt;] Your units have +1 :rb_might:.[Level 11][&gt;] Your units enter ready.",
-    "text": "[等級 6][>] 你的單位獲得+1[M]。\n[等級 11][>] 你的單位進場時為活化狀態。"
+    "text": "[等級 6][>] 你的單位擁有+1[M](你擁有的經驗值為6+時，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "master yi - wuju master (overnumbered)": {
     "en": "Master Yi - Wuju Master (Overnumbered)",
     "name": "「無極劍聖」易大師",
     "en_text": "[Level 6][&gt;] Your units have +1 :rb_might:.[Level 11][&gt;] Your units enter ready.",
-    "text": "[等級 6][>] 你的單位獲得+1[M]。\n[等級 11][>] 你的單位進場時為活化狀態。"
+    "text": "[等級 6][>] 你的單位擁有+1[M](你擁有的經驗值為6+時，獲得此效果)。\n[等級 11][>] 你的單位進場時為活化狀態。"
   },
   "vex - gloomist (signature)": {
     "en": "Vex - Gloomist (Signature)",
     "name": "「愁霧影巫」薇可絲",
     "en_text": "When you or an ally hold, you may exhaust me to draw 1.",
-    "text": "當你或盟友據守，你可以休眠我來抽1張卡牌。"
+    "text": "當你或一位盟友據守一處戰場，你可以休眠我來抽1張卡牌。"
   },
   "vex - gloomist (overnumbered)": {
     "en": "Vex - Gloomist (Overnumbered)",
     "name": "「愁霧影巫」薇可絲",
     "en_text": "When you or an ally hold, you may exhaust me to draw 1.",
-    "text": "當你或盟友據守，你可以休眠我來抽1張卡牌。"
+    "text": "當你或一位盟友據守一處戰場，你可以休眠我來抽1張卡牌。"
   },
   "ivern - green father (signature)": {
     "en": "Ivern - Green Father (Signature)",
     "name": "「綠林之父」埃爾文",
     "en_text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token.",
-    "text": "當你征服或據守，你可以休眠我，將該戰場替換為“草叢”戰場衍生物。"
+    "text": "當你征服或據守一處戰場，你可以休眠我，以1個“草叢”戰場衍生物取代該戰場(鳥、貓、狗、普羅與埃爾文單位在草叢擁有+1[M]。得分後可以換回原戰場)。"
   },
   "ivern - green father (overnumbered)": {
     "en": "Ivern - Green Father (Overnumbered)",
     "name": "「綠林之父」埃爾文",
     "en_text": "When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token.",
-    "text": "當你征服或據守，你可以休眠我，將該戰場替換為“草叢”戰場衍生物。"
+    "text": "當你征服或據守一處戰場，你可以休眠我，以1個“草叢”戰場衍生物取代該戰場(鳥、貓、狗、普羅與埃爾文單位在草叢擁有+1[M]。得分後可以換回原戰場)。"
   },
   "diana - scorn of the moon (signature)": {
     "en": "Diana - Scorn of the Moon (Signature)",
     "name": "「輕藐之月」黛安娜",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns.",
-    "text": "[反應][>][E]：[增添][1]。此能量僅能在法術對決期間花費。"
+    "text": "[反應][>] [E]：[增添][1]。此能量僅能在法術對決期間消耗(增添資源的技能無法成為反應目標)。"
   },
   "diana - scorn of the moon (overnumbered)": {
     "en": "Diana - Scorn of the Moon (Overnumbered)",
     "name": "「輕藐之月」黛安娜",
     "en_text": "[Reaction][&gt;] :rb_exhaust:: [Add] :rb_energy_1:. Spend this Energy only during showdowns.",
-    "text": "[反應][>][E]：[增添][1]。此能量僅能在法術對決期間花費。"
+    "text": "[反應][>] [E]：[增添][1]。此能量僅能在法術對決期間消耗(增添資源的技能無法成為反應目標)。"
   },
   "leblanc - deceiver (signature)": {
     "en": "LeBlanc - Deceiver (Signature)",
     "name": "「詐欺師」勒布朗",
     "en_text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出一名活化狀態的“鏡像分身”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守一處戰場，你可以棄置1張卡牌並讓我休眠，於該處打出1個活化狀態的“映像”。然後執行：此映像於該處變成另一個單位的複製體。給予其[瞬息]。"
   },
   "leblanc - deceiver (overnumbered)": {
     "en": "LeBlanc - Deceiver (Overnumbered)",
     "name": "「詐欺師」勒布朗",
     "en_text": "When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].",
-    "text": "當你征服或據守，你可以棄置1張卡牌並休眠我，在該處打出一名活化狀態的“鏡像分身”單位衍生物。其成為該處另1個單位的複製品。給予其[瞬息]。"
+    "text": "當你征服或據守一處戰場，你可以棄置1張卡牌並讓我休眠，於該處打出1個活化狀態的“映像”。然後執行：此映像於該處變成另一個單位的複製體。給予其[瞬息]。"
   },
   "kha'zix - voidreaver (signature)": {
     "en": "Kha'Zix - Voidreaver (Signature)",
     "name": "「虛空掠食者」卡力斯",
     "en_text": "When you win a combat, gain 1 XP.Spend 1 XP, :rb_exhaust:: [Buff] a unit.Spend 2 XP, :rb_exhaust:: Move an exhausted friendly unit from a battlefield to its base.",
-    "text": "當你贏得戰鬥，獲得1點經驗。\n消耗1點經驗，[E]：[強化]1個單位。\n消耗2點經驗，[E]：將一處戰場上休眠狀態的1個友方單位移至其基地。"
+    "text": "當你贏得1場戰鬥，獲得1點經驗值。\n消耗1點經驗值，[E]：[強化]1個單位。\n消耗2點經驗值，[E]：從一處戰場移動1個休眠狀態的友方單位到其基地。"
   },
   "kha'zix - voidreaver (overnumbered)": {
     "en": "Kha'Zix - Voidreaver (Overnumbered)",
     "name": "「虛空掠食者」卡力斯",
     "en_text": "When you win a combat, gain 1 XP.Spend 1 XP, :rb_exhaust:: [Buff] a unit.Spend 2 XP, :rb_exhaust:: Move an exhausted friendly unit from a battlefield to its base.",
-    "text": "當你贏得戰鬥，獲得1點經驗。\n消耗1點經驗，[E]：[強化]1個單位。\n消耗2點經驗，[E]：將一處戰場上休眠狀態的1個友方單位移至其基地。"
+    "text": "當你贏得1場戰鬥，獲得1點經驗值。\n消耗1點經驗值，[E]：[強化]1個單位。\n消耗2點經驗值，[E]：從一處戰場移動1個休眠狀態的友方單位到其基地。"
   },
   "poppy - keeper of the hammer (signature)": {
     "en": "Poppy - Keeper of the Hammer (Signature)",
     "name": "「聖鎚守護者」波比",
     "en_text": "When you hold, gain 1 XP.Spend 3 XP, :rb_exhaust:: Draw 1.",
-    "text": "當你據守，獲得1點經驗。\n消耗3點經驗，[E]：抽1張卡牌。"
+    "text": "當你據守一處戰場，獲得1點經驗值。\n消耗3點經驗值，[E]：抽1張卡牌。"
   },
   "poppy - keeper of the hammer (overnumbered)": {
     "en": "Poppy - Keeper of the Hammer (Overnumbered)",
     "name": "「聖鎚守護者」波比",
     "en_text": "When you hold, gain 1 XP.Spend 3 XP, :rb_exhaust:: Draw 1.",
-    "text": "當你據守，獲得1點經驗。\n消耗3點經驗，[E]：抽1張卡牌。"
+    "text": "當你據守一處戰場，獲得1點經驗值。\n消耗3點經驗值，[E]：抽1張卡牌。"
   },
   "baron nashor (ultimate)": {
     "en": "Baron Nashor (Ultimate)",
@@ -9060,7 +9060,7 @@
     "en": "XP Tracker",
     "name": "經驗追蹤",
     "en_text": "Track gained XP here.\nSome cards get bonuses based on your [Level].\nSome cards can spend XP for powerful effects.",
-    "text": "在此記錄獲得的經驗。\n部分卡牌會依據你的[等級]獲得加成。\n部分卡牌可以消耗經驗來發動強大的效果。"
+    "text": "於此處記錄累積的經驗值。\n部分卡牌會根據你的[等級]獲得增益。\n部分卡牌可以消耗經驗值來發揮強力效果。"
   },
   "bird": {
     "en": "Bird",
@@ -9076,9 +9076,9 @@
   },
   "reflection": {
     "en": "Reflection",
-    "name": "鏡像分身",
+    "name": "映像",
     "en_text": "(I become a copy of something when played. I don't get that card's play effects)",
-    "text": "(我在打出時會成為某個對象的複製品。我不會獲得該卡牌的打出效果)"
+    "text": "(當我被打出，我會成為某個單位的複製體。我不會獲得該牌打出時的效果)"
   },
   "mech": {
     "en": "Mech",
