@@ -2890,6 +2890,7 @@ async function setOwnC3(d,v,silent){if(!d||!d.deck)return;var cur=d.deck.c3||'';
 #owl .owt .owk{position:absolute;left:6px;top:6px;min-width:26px;height:26px;padding:0 7px;border-radius:13px;background:var(--ac);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 #owl .owt.no .owk{display:none}
 #owl .owt .owv{position:absolute;right:6px;top:6px;border:0;border-radius:9px;background:rgba(10,10,10,.72);color:#fff;font-size:12px;padding:3px 7px;cursor:pointer}
+#owl .owt .owk{left:50%;top:32%;transform:translate(-50%,-50%);box-sizing:border-box;width:54px;min-width:0;height:54px;padding:0;border-radius:50%;font-size:26px;line-height:1;border:3px solid #fff;box-shadow:0 2px 12px rgba(0,0,0,.65);pointer-events:none}#owl .owt.bf .owk{top:46%}#owl .owt .owk.l3{font-size:19px}#owl .owt:not(.bf) .owv{top:auto;right:8%;bottom:46.5%}
 #owl .owt .bpill{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);display:flex;align-items:center;gap:2px;padding:1px 3px;border-radius:10px;background:rgba(10,10,10,.8);color:#fff}
 #owl .owt .bpill button{border:0;background:transparent;color:#fff;font-size:16px;line-height:24px;width:26px;padding:0;cursor:pointer}
 #owl .owt .bpill b{min-width:18px;text-align:center;font-size:14px}
@@ -2930,7 +2931,7 @@ L.sort(function(a,b){return a[0].id<b[0].id?-1:1});
 var MAX=OWQ.all?9999:60,sh=L.slice(0,MAX);
 E.innerHTML=L.length?'<div class="owg">'+sh.map(function(g){var c=g[0],t=0,e=encodeURIComponent(c.id),vn=g.length;g.forEach(function(x){t+=ownQ(x.id)});
 var oth=t-ownQ(c.id);return'<div class="owt'+(t?'':' no')+(c.type==='Battlefield'?' bf':'')+'" onclick="openCard(\''+e+'\')">'+(pic(c)?'<img loading="lazy" src="'+esc(pic(c))+'" data-o="'+esc(c.img)+'" alt="" onerror="if(this.dataset.f||!this.dataset.o){this.remove()}else{this.dataset.f=1;this.src=this.dataset.o}">':'<div class="shnm">'+NH(c)+'</div>')
-+'<span class="owk">'+t+'</span>'+(vn>1?'<button class="owv" onclick="event.stopPropagation();ownVer(\''+e+'\')">'+vn+' 個版本'+(oth?'・含'+oth+'張':'')+'</button>':'')
++'<span class="owk'+(t>99?' l3':'')+'">'+t+'</span>'+(vn>1?'<button class="owv" onclick="event.stopPropagation();ownVer(\''+e+'\')">'+vn+' 個版本'+(oth?'・含'+oth+'張':'')+'</button>':'')
 +'<div class="bpill"><button onclick="event.stopPropagation();ownStep(\''+e+'\',-1)">−</button><b>'+ownQ(c.id)+'</b><button onclick="event.stopPropagation();ownStep(\''+e+'\',1)">＋</button></div></div>'}).join('')+'</div>'+(L.length>MAX?'<div class="c" style="text-align:center;margin-top:12px"><button class="btn" style="flex:none;width:auto;padding:8px 18px" onclick="OWQ.all=1;rown()">顯示全部 '+L.length+' 張</button></div>':''):'<div class="c m">沒有符合的卡片。</div>'}
 /* 戰場、符文各自獨立；無色的非戰場卡（例如 RAD-167）不受領域篩選影響，永遠會顯示 */
 function owDomOk(c){var ty=c.type,d=c.dom||[];if(ty==='Battlefield')return!!OWQ.d.Battlefield;if(d.indexOf('Colorless')>-1)return true;return d.some(function(x){return OWQ.d[x]})}
