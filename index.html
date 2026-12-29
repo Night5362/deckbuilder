@@ -3055,7 +3055,9 @@ var rd=rdeck0;rdeck0=window.rdeck0=function(){rd();var p=$('dp1');if(!p)return;v
 .hbxsp{flex:none;display:flex;align-items:center}.hbxsp button{width:34px;height:34px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:8px;font-size:18px;cursor:pointer}.hbxsp button:disabled{opacity:.3}.hbxsp b{width:30px;text-align:center}
 .hbxr.on span{font-weight:700}.hbxr.on .hbxsp b{color:var(--ac)}
 .hbxc{flex:1;font-size:14px;font-weight:700}.hbxc.ok{color:var(--ok)}.hbxc.no{color:var(--no)}
-.impbg.udbg{z-index:9500}.hbxr.gone span{color:var(--mu)}.hbxs{color:var(--mu);font-size:13px;line-height:1.6}@media(max-width:620px){.hbxv{padding:8px}.hbxd{max-height:calc(100dvh - 16px)}}
+.impbg.udbg{z-index:9500}.hbxtt{display:flex;align-items:center;gap:6px;flex:1;min-width:0;padding:4px 0;border:0;background:none;color:var(--tx);font:inherit;text-align:left;cursor:pointer}.hbxtt small{color:var(--mu);font-size:13px}.hbxv2{flex:none;color:var(--mu);transition:transform .15s}.hbxg:not(.fold) .hbxtt .hbxv2,.hbxm.open .hbxl .hbxv2{transform:rotate(180deg)}.hbxg.fold .hbxm{display:none}.hbxg.fold .hbxh{margin-bottom:0}
+button.hbxl{width:100%;border:0;background:none;color:var(--tx);font:inherit;text-align:left;cursor:pointer}.hbxm:not(.open) .hbxb{display:none}.hbxm.open .hbxl{border-bottom:1px solid var(--bd)}.hbxsm{flex:none;display:flex;gap:8px;font-size:14px;font-weight:700}.hbxsm i{font-style:normal;color:var(--no)}.hbxsm u{text-decoration:none;color:var(--ok)}.hbxed{display:flex;justify-content:flex-end;padding:8px 10px;border-top:1px solid var(--bd)}
+.hbxr.gone span{color:var(--mu)}.hbxs{color:var(--mu);font-size:13px;line-height:1.6}@media(max-width:620px){.hbxv{padding:8px}.hbxd{max-height:calc(100dvh - 16px)}}
 </style>
 <script>
 /* 換備筆記：存在牌組資料的 sb（[{leg,out,in,tx}]），隨牌組同步雲端，只有自己看得到；
@@ -3069,10 +3071,16 @@ function sum(o){var s=0;for(var k in o)s+=o[k];return s}
 function rows(o,src){var h='';for(var k in o){var c=nm(k),g=(src[k]||0)<o[k];if(c)h+='<div class="hbxr'+(g?' gone':'')+'"'+(g?' title="'+t('目前牌組裡的張數不足','Not enough copies in the current deck')+'"':'')+'>'+art(c)+'<span>'+esc(N(c))+(g?' ⚠':'')+'</span><em>×'+o[k]+'</em></div>'}return h||'<div class="hbxs">'+t('無','None')+'</div>'}
 var BS='flex:none;width:auto;padding:5px 12px';
 window.sbOf=function(d){return d&&d.deck&&d.deck.v===2&&Array.isArray(d.deck.sb)?d.deck.sb:[]};
-window.sbGo=function(){var e=document.querySelector('.hbxg');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})};
-window.sbOpen=function(i){viewDeck(i);setTimeout(function(){var e=document.querySelector('.hbxg');if(e)e.scrollIntoView({block:'center'})},80)};
-window.sbCard=function(d){var g=sbOf(d),u=unpack(d.deck);return'<div class="c hbxg"><div class="hbxh"><b>'+t('換備筆記','Sideboard notes')+'</b><button class="btn" style="'+BS+'" onclick="sbEdit(-1)">'+t('＋ 新增對局','＋ Add matchup')+'</button></div>'+(g.length?'':'<div class="hbxs">'+t('可以為每個對到的傳奇，記下要換的牌和注意事項。','Note which cards to swap and what to watch for against each legend.')+'</div>')
- +g.map(function(m,i){var c=nm(m.leg),s=sp(c);return'<div class="hbxm"><div class="hbxl">'+art(c)+'<div class="n"><small>'+t('對上','VS')+'</small><strong>'+esc(s[0])+(s[1]?'<small style="display:inline;margin-left:6px">'+esc(s[1])+'</small>':'')+'</strong></div><button class="btn" style="'+BS+'" onclick="sbEdit('+i+')">'+t('編輯','Edit')+'</button></div><div class="hbxx"><div class="hbxo"><div class="hbxk">'+t('－ 換下 '+sum(m.out)+' 張','－ Out: '+sum(m.out))+'</div>'+rows(m.out,u.main)+'</div><div class="hbxi"><div class="hbxk">'+t('＋ 換上 '+sum(m.in)+' 張','＋ In: '+sum(m.in))+'</div>'+rows(m.in,u.side)+'</div></div>'+(m.tx?'<div class="hbxn"><span class="utx">'+esc(m.tx)+'</span></div>':'')+'</div>'}).join('')+'</div>'};
+window.sbGo=function(){sbFold(false);var e=document.querySelector('.hbxg');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})};
+window.sbOpen=function(i){try{localStorage.setItem(FK,'0')}catch(e){}viewDeck(i);setTimeout(function(){var e=document.querySelector('.hbxg');if(e)e.scrollIntoView({block:'center'})},80)};
+var OP={},FK='rb_sbfold';
+function folded(){try{return localStorage.getItem(FK)==='1'}catch(e){return false}}
+function chev(){return'<svg class="hbxv2" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>'}
+/* 折疊：整個區塊的狀態記在這台裝置；各對局預設收合，展開狀態只留到重新整理 */
+window.sbFold=function(v){var e=document.querySelector('.hbxg');if(!e)return;var f=v===undefined?!e.classList.contains('fold'):v;e.classList.toggle('fold',f);e.querySelector('.hbxtt').setAttribute('aria-expanded',!f);try{localStorage.setItem(FK,f?'1':'0')}catch(x){}};
+window.sbTog=function(b,i){var e=b.closest('.hbxm'),o=!e.classList.contains('open'),d=vDeck();e.classList.toggle('open',o);b.setAttribute('aria-expanded',o);if(d)(OP[d.name]=OP[d.name]||{})[i]=o};
+window.sbCard=function(d){var g=sbOf(d),u=unpack(d.deck),f=g.length>0&&folded(),op=OP[d.name]||{};return'<div class="c hbxg'+(f?' fold':'')+'"><div class="hbxh"><button type="button" class="hbxtt" aria-expanded="'+!f+'"'+(g.length?' onclick="sbFold()"':'')+'>'+(g.length?chev():'')+'<b>'+t('換備筆記','Sideboard notes')+'</b>'+(g.length?'<small>'+t(g.length+' 個對局',g.length+(g.length>1?' matchups':' matchup'))+'</small>':'')+'</button><button class="btn" style="'+BS+'" onclick="sbEdit(-1)">'+t('＋ 新增對局','＋ Add matchup')+'</button></div>'+(g.length?'':'<div class="hbxs">'+t('可以為每個對到的傳奇，記下要換的牌和注意事項。','Note which cards to swap and what to watch for against each legend.')+'</div>')
+ +g.map(function(m,i){var c=nm(m.leg),s=sp(c);return'<div class="hbxm'+(op[i]?' open':'')+'"><button type="button" class="hbxl" aria-expanded="'+!!op[i]+'" onclick="sbTog(this,'+i+')">'+art(c)+'<div class="n"><small>'+t('對上','VS')+'</small><strong>'+esc(s[0])+(s[1]?'<small style="display:inline;margin-left:6px">'+esc(s[1])+'</small>':'')+'</strong></div><span class="hbxsm"><i>－'+sum(m.out)+'</i><u>＋'+sum(m.in)+'</u></span>'+chev()+'</button><div class="hbxb"><div class="hbxx"><div class="hbxo"><div class="hbxk">'+t('－ 換下 '+sum(m.out)+' 張','－ Out: '+sum(m.out))+'</div>'+rows(m.out,u.main)+'</div><div class="hbxi"><div class="hbxk">'+t('＋ 換上 '+sum(m.in)+' 張','＋ In: '+sum(m.in))+'</div>'+rows(m.in,u.side)+'</div></div>'+(m.tx?'<div class="hbxn"><span class="utx">'+esc(m.tx)+'</span></div>':'')+'<div class="hbxed"><button class="btn" style="'+BS+'" onclick="sbEdit('+i+')">'+t('編輯','Edit')+'</button></div></div></div>'}).join('')+'</div>'};
 async function store(name,fn){var d=saved.filter(function(x){return x.name===name})[0];if(!d){uiMsg('',t('找不到這副牌組，筆記沒有儲存。','Deck not found. The notes were not saved.'));return false}
  if(!d.deck||d.deck.v!==2){var u=unpack(d.deck);d.deck={v:2,main:u.main,side:u.side,champ:u.champ,t:0}}
  var g=sbOf(d).slice();fn(g);if(g.length)d.deck.sb=g;else delete d.deck.sb;
@@ -3103,8 +3111,8 @@ window.sbEdit=function(i){var d=vDeck();if(!d||VSRC)return;var name=d.name,u=unp
   else if(x.k){var s=m[x.g];s[x.k]=(s[x.k]||0)+ +x.d;if(s[x.k]<=0)delete s[x.k]}
   else if(x.a==='p')pick=true;
   else if(x.a==='x'){if(pick&&m.leg)pick=false;else{quit();return}}
-  else if(x.a==='d'){if(!(await uiDlg({title:t('刪除這個對局的筆記？','Delete this matchup?'),ok:t('刪除','Delete')})))return;close();store(name,function(g){g.splice(i,1)});return}
-  else if(x.a==='s'){m.tx=m.tx.trim();close();store(name,function(g){if(i<0||i>=g.length)g.push(m);else g[i]=m});return}
+  else if(x.a==='d'){if(!(await uiDlg({title:t('刪除這個對局的筆記？','Delete this matchup?'),ok:t('刪除','Delete')})))return;close();delete OP[name];store(name,function(g){g.splice(i,1)});return}
+  else if(x.a==='s'){m.tx=m.tx.trim();close();try{localStorage.setItem(FK,'0')}catch(x){}store(name,function(g){var k=i;if(i<0||i>=g.length){k=g.length;g.push(m)}else g[i]=m;(OP[name]=OP[name]||{})[k]=true});return}
   else return;draw()};
  draw()};
 })();
