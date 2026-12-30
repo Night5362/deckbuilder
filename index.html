@@ -1106,7 +1106,7 @@ function eqBox(c){var q=Z(c);if(!q||typeof q.bonus!=='number')return'';var bx='b
    卡拍拍：只放連結（他們的條款 3.2 允許），不抓取也不顯示價格。卡拍拍沒有單卡網址，所以開該彈數頁並先複製卡號 */
 function kpp(c){if(L!=='zh'){var q=String(c.name||'').replace(/ - /g,', ').replace(/\s*\((alternate art|signature|overnumbered)\)$/i,'');return q?'<div class="kpp"><a class="btn" href="https://www.tcgplayer.com/search/riftbound-league-of-legends-trading-card-game/product?productLineName=riftbound-league-of-legends-trading-card-game&amp;view=grid&amp;q='+encodeURIComponent(q)+'" target="_blank" rel="noopener noreferrer">Check price on TCGplayer ↗</a><span>External site, prices in USD</span></div>':''}
 var m=/^(ogn|ogs|sfd|unl)-([a-z]?\d+)/i.exec(c.id);if(!m)return'';var s=m[1].toUpperCase(),n=s+'-'+m[2].toUpperCase();
-return'<div class="kpp"><a class="btn" href="https://trade.kapaipai.tw/pack/loltw/'+s+'" target="_blank" rel="noopener noreferrer" onclick="kppCopy(\''+n+'\')">去卡拍拍查價 ↗</a><span>會複製卡號 '+n+'，到對方的搜尋框貼上即可（外部網站）</span></div>'}
+return'<div class="kpp"><a class="btn" href="https://trade.kapaipai.tw/pack/loltw/'+s+'" target="_blank" rel="noopener noreferrer" onclick="kppCopy(\''+n+'\')">去卡拍拍查價 ↗</a><span>會自動複製卡號，請手動貼上搜尋</span></div>'}
 function kppCopy(n){function old(){var t=document.createElement('textarea');t.value=n;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove()}
 try{navigator.clipboard.writeText(n).catch(old)}catch(e){old()}}
 function openCard(e,re){var c=nm(decodeURIComponent(e)),o=$('cm'),u=pic(c);
