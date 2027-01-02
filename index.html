@@ -1049,9 +1049,6 @@ html body{padding-left:16px;padding-right:16px}
 .nvz .vg2{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:10px}.nvz .vg2 .vcd{width:auto}
 .vp{right:4px;bottom:auto;top:8px;background:var(--cr);color:var(--ink);border:0;border-radius:6px;padding:4px 7px;font:750 15px/1 var(--nf);box-shadow:0 2px 0 rgba(0,0,0,.35)}.vt{background:var(--ac);color:var(--ink);border-radius:0 0 5px 5px;z-index:2}.vcd.hl .vp{top:26px}
 .nvz .vg{grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:12px}
-.nvc{display:grid!important;grid-auto-flow:column;grid-auto-columns:minmax(92px,132px);grid-template-columns:none!important;gap:14px!important;overflow-x:auto;padding:12px 4px 12px;margin:-8px -4px -8px;align-items:start;scrollbar-width:thin}
-.nvk{display:flex;align-items:center;gap:8px;margin-bottom:10px;color:var(--mu);font-size:15px;white-space:nowrap}.nvk b{width:32px;height:32px;border-radius:50%;background:var(--cr);color:var(--ink);display:grid;place-items:center;font:750 15px/1 var(--nf)}
-.nvc .vcd+.vcd{margin-top:-66%}.nvc .vcd{transition:transform .18s}@media(hover:hover){.nvc .vcd:hover{transform:translateY(-6px)}}
 .nvz .vtb{position:absolute;right:14px;top:-23px;margin:0;background:var(--felt2);padding:0 6px;gap:6px}.vseg button{min-width:42px;padding:0 10px!important}.vstk{min-height:46px;border-radius:9px;border-color:var(--ln);color:var(--tx);font-weight:700}.vstk.on{background:var(--cr);color:var(--ink);border-color:transparent}
 .nvz .nvs{border-top:2px solid var(--ln);margin:26px -20px 0;padding:26px 20px 0;position:relative}.nvs>.vh{position:absolute;top:-14px;left:14px;margin:0;background:var(--felt2);padding:0 9px;border-radius:5px}
 .vl{display:grid;gap:28px}.vl>.vtb{margin:0}.nvl{display:grid;gap:28px;align-content:start;grid-template-columns:minmax(120px,236px) minmax(0,1fr)}.nvl .nvz:first-child{grid-row:1/3}
@@ -1063,7 +1060,7 @@ html body{padding-left:16px;padding-right:16px}
 @media (min-width:1200px){.vl:has(.nvl){grid-template-columns:236px minmax(0,1fr);gap:26px}.nvl{grid-template-columns:1fr}.nvl .nvz:first-child{grid-row:auto}.nvl .vg2{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:899px){.vhd.hg.hg .hcv{width:100%;height:170px}.hcv .hf{width:78px!important;height:109px!important}.hcv .hf0{right:54px!important}.hcv .hf1{right:8px!important}.hcv .hf2{right:104px!important}.vhd.hg.hg .hrt{flex:none;width:100%;flex-direction:column;align-items:stretch}.vhd.hg.hg .hrt>div:first-child{flex:none}.vhd.hg.hg .hrt .vtt{font-size:27px}
 .vhd .vbt,.vhd.hg.hg .hrt .vbt{display:grid!important;grid-template-columns:repeat(3,1fr);gap:8px;overflow:visible!important;padding:0!important;-webkit-mask-image:none!important;mask-image:none!important}.vhd .vbt .btn{width:auto!important;min-width:0;padding:6px 4px!important;white-space:normal;line-height:1.25}.vhd .vbt .btn[onclick^="loadDeck"]{order:-1}
-.nvl{grid-template-columns:38% minmax(0,1fr);gap:24px 12px}.nvz{padding:22px 12px 14px}.nvm{margin-right:-16px;border-right:0;border-radius:12px 0 0 12px}.nvm .nvs{margin:26px -12px 0;padding:26px 12px 0}.nvm .vtb{right:12px}.nvc{grid-auto-columns:104px;padding-top:16px}.nvz .vg2{grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px}}
+.nvl{grid-template-columns:38% minmax(0,1fr);gap:24px 12px}.nvz{padding:22px 12px 14px}.nvm{margin-right:-16px;border-right:0;border-radius:12px 0 0 12px}.nvm .nvs{margin:26px -12px 0;padding:26px 12px 0}.nvm .vtb{right:12px}.nvz .vg2{grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px}}
 /* 編輯牌組 */
 @media (min-width:900px){#edw.two{grid-template-columns:minmax(0,1fr) 420px;gap:0}#edw.two>#s2{border:0;border-radius:0;padding:0 20px}#edw.two>#s12{padding:18px 24px 30px var(--px)}#edw.two #s2 .dpt{margin:0 -20px 14px;padding:0 20px}}
 #edw.two{--gb:linear-gradient(180deg,#F0E6D2 0%,#C8AA6E 45%,#9B7A3C 100%)}:root[data-theme="light"] #edw.two{--gb:linear-gradient(180deg,#B88F45 0%,#8C6A2F 55%,#6E5120 100%)}
@@ -1109,6 +1106,12 @@ html .ptov .btn{min-height:0;white-space:normal}
 html body{max-width:none!important}
 @media (max-width:899px){html .btn.pgn.pgw{flex:0 0 auto!important;min-width:34px}.hm-fan{max-width:470px;width:100%;margin:0 auto}}
 @media (min-width:560px) and (max-width:899px){.hm-fan{height:330px}.hm-fan img{bottom:14px}.hm-hero{padding-top:20px}}
+/* 主牌組、備牌：整齊的格子，多張時右下露出牌邊 */
+.nvm .vg{grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:20px 18px;padding:4px 6px 6px 0}
+.nvm .vcd[data-n]:has(>.vp){box-shadow:3px 3px 0 -1px var(--bg),3px 3px 0 0 var(--ac),0 9px 14px rgba(0,5,15,.35)!important}
+.nvm .vcd[data-n]:has(>.vp):not([data-n="2"]){box-shadow:3px 3px 0 -1px var(--bg),3px 3px 0 0 var(--ac),6px 6px 0 -1px var(--bg),6px 6px 0 0 var(--ac),0 12px 16px rgba(0,5,15,.35)!important}
+@media (max-width:899px){.nvm .vg{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 13px;padding:6px 8px 6px 0}}
+@media (min-width:560px) and (max-width:899px){.nvm .vg{grid-template-columns:repeat(auto-fill,minmax(116px,1fr))}}
 </style>
 <script>/* 新設計目前只在測試網址（*.pages.dev）啟用；要上正式站時，把 NV 改成 true */
 (function(){var NV=/(\.pages\.dev|^localhost)$/i.test(location.hostname);if(!NV)return;document.documentElement.classList.add('nv');document.getElementById('nvcss').media='screen';var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Archivo:wght@700..800&family=Noto+Serif+TC:wght@900&display=swap';document.head.appendChild(l)})()</script><!--/nv-->
@@ -3370,7 +3373,7 @@ wrap('sbStat',function(){badge();var s=document.querySelector('.nvst'),o=$('sbst
 /* 首頁：牌組變成牌疊 */
 wrap('rhome',function(){var H=$('hmd');if(!H)return;H.querySelectorAll('.hm-lb').forEach(function(e){if(/^SAVED/.test(e.textContent)){e.textContent=zh_('我的牌組','My decks');e.insertAdjacentHTML('beforebegin','<div class="nvst">'+($('sbst')||{}).innerHTML+'</div>')}else if(/^CONT/.test(e.textContent))e.textContent=zh_('繼續編輯','Continue editing')});
  H.querySelectorAll('.hm-g .hm-f').forEach(function(e,i){var d=saved[i],c=d&&legend(d);if(!d||e.querySelector('.nvi'))return;var t=document.createElement('div');t.className='nvi';while(e.firstChild)t.appendChild(e.firstChild);if(c)t.insertAdjacentHTML('beforeend','<div class="nvd">'+c.dom.filter(function(x){return x!=='Colorless'}).map(function(x){return domIc(x,28)}).join('')+'</div>');e.appendChild(t);if(c)e.insertAdjacentHTML('afterbegin','<div class="nvp">'+im(c)+'</div>');e.setAttribute('onclick','viewDeck('+i+')')})});
-/* 牌組內容：桌面分區；開啟「堆疊」時主牌組按費用排成一落一落 */
+/* 牌組內容：桌面分區；同名卡合成一疊（×張數），每張卡都完整露出 */
 function zone(t,cls){var z=document.createElement('div');z.className='nvz'+(cls?' '+cls:'');t.forEach(function(x){if(x)z.appendChild(x)});return z}
 wrap('rview',function(){var vl=document.querySelector('#vw .vl');if(!vl)return;var n=document.querySelector('#vw .hbxg'),vs=document.querySelector('#vw .vs');
  if(n&&vs&&matchMedia('(min-width:900px)').matches){var cs=[].filter.call(vs.children,function(x){return x.querySelector('.vbars')}),a=cs[cs.length-1];if(a)a.after(n);else vs.prepend(n)}
@@ -3380,8 +3383,7 @@ wrap('rview',function(){var vl=document.querySelector('#vw .vl');if(!vl)return;v
  l.append(zone([].slice.call(vr.children[0].children)),zone([bh,vb]),zone([].slice.call(vr.children[1].children)));
  var m=zone([mh,vg[0]],'nvm');if(vg[1]){var s=document.createElement('div'),sh=vg[1].previousElementSibling;s.className='nvs';s.append(sh,vg[1]);m.appendChild(s)}if(tb)m.appendChild(tb);
  vr.remove();vl.append(l,m);if(on)vl.parentNode.before(on);
- if(VSK&&!(PHON&&!VSRC)){var g={},G=vg[0];[].slice.call(G.children).forEach(function(e){var c=nm(String(e.dataset.ph||'').replace(/^s:/,'')),v=Math.min(7,Number(c&&c.cost)||0);(g[v]=g[v]||[]).push(e)});
-  Object.keys(g).sort(function(a,b){return a-b}).forEach(function(v){var k=document.createElement('div'),t=0;g[v].forEach(function(e){t+=+e.dataset.n||1});k.innerHTML='<div class="nvk"><b>'+(v==='7'?'7+':v)+'</b>'+zh_(t+' 張',t)+'</div>';g[v].forEach(function(e){k.appendChild(e)});G.appendChild(k)});G.classList.add('nvc')}});
+});
 /* 賽場牌組：冠軍加金框 */
 wrap('rtour',function(){document.querySelectorAll('#tours>.c').forEach(function(e){var p=e.querySelector('.tplc');if(p&&tourRank(p.textContent)===1)e.classList.add('nv1')})});
 /* 戰績：加上使用牌組的傳奇圖 */
